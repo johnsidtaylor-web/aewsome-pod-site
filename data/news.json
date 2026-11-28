@@ -1,22 +1,70 @@
 {
-  "updated": "2026-11-28T16:49:35.854773+00:00",
+  "updated": "2026-11-28T22:45:27.989444+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (0 AEW items)",
-    "Wrestling Observer": "ok (6 AEW items)",
+    "Fightful": "ok (1 AEW items)",
+    "Wrestling Observer": "ok (4 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (4 AEW items)",
+    "POST Wrestling": "ok (2 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (6 AEW items)",
+    "Wrestling Inc": "ok (4 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
       "src": "Wrestling Inc",
+      "h": "AEW's MVP Explains Why He's Against Gambling On Pro Wrestling",
+      "p": "MVP believes corruption could run rampant if betting on pro wrestling was ever legalized in the United States.",
+      "link": "https://www.wrestlinginc.com/2327908/aew-mvp-explains-against-gambling-pro-wrestling/",
+      "t": "1h",
+      "dt": "2026-11-28T21:30:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Alisha Edwards And Gail Kim Hold Auction To Support AEW's Rebel",
+      "p": "Joining forces this Thursday, TNA stars Alisha Edwards and Gail Kim will hold an auction for AEW's Rebel.",
+      "link": "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel/",
+      "t": "1h",
+      "dt": "2026-11-28T20:58:46+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Watch: Countdown to WWE Survivor Series: WarGames: Nov. 28, 2026",
+      "p": "Watch: Countdown to WWE Survivor Series: WarGames: Nov. 28, 2026 The post Watch: Countdown to WWE Survivor Series: WarGames: Nov. 28, 2026 appeared first on Fightful | WWE News, AEW News, Pro...",
+      "link": "https://www.fightful.com/wrestling-news/watch-countdown-to-wwe-survivor-series-wargames-nov-28-2026/",
+      "t": "2h",
+      "dt": "2026-11-28T20:30:00+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW star MJF tells fans critical of Oba Femi to “grow up”",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW star MJF tells fans critical of Oba Femi to “grow up” appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/11/28/aew-star-mjf-tells-fans-critical-of-oba-femi-to-grow-up/",
+      "t": "2h",
+      "dt": "2026-11-28T20:07:53+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF defends Oba Femi from criticism over Bronson Reed’s death",
+      "p": "In the wake of Bronson Reed’s death, MJF is not happy with the behavior he’s seen some fans display on social media. Reed passed away on November 27 due to medical complications stemming from the...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-defends-oba-femi-from-criticism-over-bronson-reeds-death/",
+      "t": "3h",
+      "dt": "2026-11-28T19:33:13+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Clark Connors Reflects On First Year In AEW",
+      "p": "AEW star Clark Connors reflected on his first year in AEW, and how it compared to his first year in Japan.",
+      "link": "https://www.wrestlinginc.com/2327581/clark-connors-reflects-first-year-aew/",
+      "t": "3h",
+      "dt": "2026-11-28T19:30:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
       "h": "AEW & ROH Star Didn't Think He Could Be Successful Until He Saw Sami Zayn In WWE",
       "p": "This current AEW and ROH star names Sami Zayn and this ex-WWE/current AEW talent as his pro wrestling influencers.",
       "link": "https://www.wrestlinginc.com/2325832/aew-roh-mansoor-successful-sami-zayn-wwe-arabic/",
-      "t": "49m",
+      "t": "6h",
       "dt": "2026-11-28T16:00:00+00:00"
     },
     {
@@ -24,7 +72,7 @@
       "h": "Marina Shafir vs. Persephone, Hechicero makes history | CMLL Arena Mexico results",
       "p": "Hechicero became the first-ever two-time Torneo Leyenda Azul champion at Arena Mexico last night, and Persephone successfully defended her CMLL World Women’s title against AEW’s Marina Shafir....",
       "link": "https://www.f4wonline.com/news/other-wrestling/cmll-arena-mexico-results-marina-shafir-persephone-hechicero/",
-      "t": "3h",
+      "t": "9h",
       "dt": "2026-11-28T13:22:13+00:00"
     },
     {
@@ -32,7 +80,7 @@
       "h": "AEW 2026 PPV list & schedule: How to watch, start time, streaming options",
       "p": "AEW schedule of pay-per-views and special shows are always developing throughout the year. The following is the known/announced schedule for both AEW pay-per-views throughout 2026. Read More – How...",
       "link": "https://www.f4wonline.com/event-guides/aew-2026-ppv-schedule/",
-      "t": "12h",
+      "t": "18h",
       "dt": "2026-11-28T04:39:37+00:00"
     },
     {
@@ -40,7 +88,7 @@
       "h": "ROH Final Battle updates: New additions to Survival of the Fittest, Women’s TV title semifinals",
       "p": "Next Friday’s Ring of Honor Final Battle is starting to round into form with several new additions to the main event and a semifinal set for the Women’s TV title tournament. Friday’s special...",
       "link": "https://www.f4wonline.com/news/ring-of-honor/roh-final-battle-2026-card-updates-matt-sydal-hechicero-mina-dani-luna/",
-      "t": "12h",
+      "t": "18h",
       "dt": "2026-11-28T04:16:32+00:00"
     },
     {
@@ -48,64 +96,16 @@
       "h": "VIP PODCAST 11/27 – WKH – The News: Devastatingly sad news that Bronson Reed has died, Survivor Series attendance notes, Cody interested in creative role behind scenes, Collision notes, more (26 min.)",
       "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller covers the latest headlines and news topics: Breaking devastating news on death of Bronson Reed WWE Survivor...",
       "link": "https://www.pwtorch.com/site/2026/11/27/vip-podcast-11-27-wkh-the-news-devastatingly-sad-news-that-bronson-reed-has-died-survivor-series-attendance-notes-cody-interested-in-creative-role-behind-scenes-collision-notes-more-26-min/",
-      "t": "14h",
+      "t": "19h",
       "dt": "2026-11-28T02:46:57+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "WOR: Bill Watts stories, Survivor Series, AEW business notes",
-      "p": "NOTE: The news of Jermaine Haley, aka Bronson Reed, passing away happened right as we finished the show. We recorded a show right after to talk about the news. Dave Meltzer and I are back on...",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-bill-watts-stories-survivor-series-aew-business-notes/",
-      "t": "14h",
-      "dt": "2026-11-28T02:10:10+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "ROH Black Friday live results: Survival of the Fittest qualifiers, women’s TV title tournament",
-      "p": "Ring of Honor presents a special show on Black Friday tonight. There will be two Survival of the Fittest qualifiers for the ROH World Championship match at Final Battle. Matt Taven vs. Matt Sydal...",
-      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-results/roh-black-friday-live-results-survival-of-the-fittest-qualifiers-womens-tv-title-tournament/",
-      "t": "16h",
-      "dt": "2026-11-28T00:14:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Daily Update: Weekend show previews, Mercedes Mone vs. AZM, Bandido",
-      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Friday Update — Our weekend schedule will...",
-      "link": "https://www.f4wonline.com/news/aew/daily-update-weekend-show-previews-mercedes-mone-vs-azm-bandido/",
-      "t": "17h",
-      "dt": "2026-11-27T23:25:29+00:00"
     },
     {
       "src": "ProWrestling.net",
       "h": "11/27 Dot Net Weekly and PW Boom Combo Show (Episode 435): WWE Survivor Series predictions, Nick Dinsmore, Daniel Garcia, Thea Hail, TNA contracts, AEW Dynamite",
       "p": "By Jake Barnett (@jakebarnett) and Jason... The post 11/27 Dot Net Weekly and PW Boom Combo Show (Episode 435): WWE Survivor Series predictions, Nick Dinsmore, Daniel Garcia, Thea Hail, TNA...",
       "link": "https://prowrestling.net/site/2026/11/27/11-27-dot-net-weekly-and-pw-boom-combo-show-episode-435-wwe-survivor-series-predictions-nick-dinsmore-daniel-garcia-thea-hail-tna-contracts-aew-dynamite/",
-      "t": "19h",
+      "t": "1d",
       "dt": "2026-11-27T21:25:45+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "11/27 Powell’s AEW Collision audio review: Konosuke Takeshita vs. Bandido, Brody King vs. Ricochet, and Tommaso Ciampa vs. Nick Wayne in Continental Classic matches",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post 11/27 Powell’s AEW Collision audio review: Konosuke Takeshita vs. Bandido, Brody King vs. Ricochet, and Tommaso Ciampa vs. Nick Wayne in...",
-      "link": "https://prowrestling.net/site/2026/11/27/11-27-powells-aew-collision-audio-review-konosuke-takeshita-vs-bandido-brody-king-vs-ricochet-and-tommaso-ciampa-vs-nick-wayne-in-continental-classic-matches/",
-      "t": "19h",
-      "dt": "2026-11-27T21:05:33+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "RJ City Says Toni Storm 'Ran That Ship' During Timeless AEW Run",
-      "p": "During a recent interview. AEW's RJ City discussed working with \"Timeless\" Toni Storm and her year-long story arc that culminated in \"The Hollywood Ending\".",
-      "link": "https://www.wrestlinginc.com/2329625/rj-city-says-toni-storm-ran-ship-timeless-aew/",
-      "t": "23h",
-      "dt": "2026-11-27T17:34:48+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "AEW Continental Classic update and matches announced for next week’s shows",
-      "p": "AEW will present its latest three-hour broadcast next Wednesday, with a slew of match announcements released. The post AEW Continental Classic update and matches announced for next week’s shows...",
-      "link": "https://www.postwrestling.com/2026/11/27/aew-continental-classic-update-and-matches-announced-for-next-weeks-shows/",
-      "t": "23h",
-      "dt": "2026-11-27T17:10:06+00:00"
     }
   ]
 }

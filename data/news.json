@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-29T13:17:02.878687+00:00",
+  "updated": "2026-11-29T21:42:44.320283+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (1 AEW items)",
-    "Wrestling Observer": "ok (1 AEW items)",
+    "Fightful": "ok (0 AEW items)",
+    "Wrestling Observer": "ok (2 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (0 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
@@ -12,43 +12,43 @@
   },
   "items": [
     {
-      "src": "Fightful",
-      "h": "Watch: Survivor Series: WarGames Post-Show: Nov. 28, 2026",
-      "p": "Superstars react to all of the action and fallout at Survivor Series: WarGames! The post Watch: Survivor Series: WarGames Post-Show: Nov. 28, 2026 appeared first on Fightful | WWE News, AEW News,...",
-      "link": "https://www.fightful.com/wrestling-news/watch-survivor-series-wargames-post-show-nov-28-2026/",
-      "t": "9h",
-      "dt": "2026-11-29T03:19:22+00:00"
+      "src": "Wrestling Inc",
+      "h": "Matt Hardy: Frightening Spot With Sammy Guevara Was A 'Learning' Experience For AEW",
+      "p": "Matt Hardy thinks that AEW as a whole learned from his terrifying table spot with Sammy Guevera.",
+      "link": "https://www.wrestlinginc.com/2329852/aew-matt-hardy-sammy-guevara-frightening-spot-learning-experience/",
+      "t": "12m",
+      "dt": "2026-11-29T21:30:00+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "AEW Star MJF Speaks Out Against Tribalism In The Wake Of Bronson Reed's Death",
-      "p": "AEW's MJF spoke out on social media about tribalism in wrestling in the wake of Bronson Reed's death on Friday.",
-      "link": "https://www.wrestlinginc.com/2330125/aew-wwe-mjf-bronson-reed-speaks-out-against-tribalism-wake-death/",
-      "t": "14h",
-      "dt": "2026-11-28T22:45:26+00:00"
+      "h": "AEW's Kasper Brothers Respond To Fan Speculation Over Their Finishing Move",
+      "p": "New AEW stars The Kasper Brothers hit out at critics who think they're unsafe.",
+      "link": "https://www.wrestlinginc.com/2329807/aew-kasper-brothers-respond-fan-speculation-finishing-move/",
+      "t": "1h",
+      "dt": "2026-11-29T20:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Nick Wayne names Kenny Omega as his top dream opponent",
+      "p": "Nick Wayne beat Chris Jericho, but can he beat Kenny Omega? Recently, speaking to Joey Karni, Wayne opened up about his dream opponents and named Omega at the top of his list. “Kenny Omega is one...",
+      "link": "https://www.f4wonline.com/news/aew/nick-wayne-names-kenny-omega-as-his-top-dream-opponent/",
+      "t": "4h",
+      "dt": "2026-11-29T17:32:00+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "AEW's MVP Explains Why He's Against Gambling On Pro Wrestling",
-      "p": "MVP believes corruption could run rampant if betting on pro wrestling was ever legalized in the United States.",
-      "link": "https://www.wrestlinginc.com/2327908/aew-mvp-explains-against-gambling-pro-wrestling/",
-      "t": "15h",
-      "dt": "2026-11-28T21:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Alisha Edwards And Gail Kim Hold Auction To Support AEW's Rebel",
-      "p": "Joining forces this Thursday, TNA stars Alisha Edwards and Gail Kim will hold an auction for AEW's Rebel.",
-      "link": "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel/",
-      "t": "16h",
-      "dt": "2026-11-28T20:58:46+00:00"
+      "h": "Vince McMahon Worried About Matt & Jeff Hardy Facing Young Bucks Ahead Of WWE Return",
+      "p": "Matt Hardy has recalled Vince McMahon's anger after learning that he and Jeff would be wrestling the night before their iconic return at WrestleMania 33.",
+      "link": "https://www.wrestlinginc.com/2329063/wwe-roh-vince-mcmahon-matt-jeff-hardy-young-bucks-worried-return-ladder-match/",
+      "t": "6h",
+      "dt": "2026-11-29T15:30:00+00:00"
     },
     {
       "src": "ProWrestling.net",
       "h": "AEW star MJF tells fans critical of Oba Femi to “grow up”",
       "p": "By Jason Powell, ProWrestling.net Editor... The post AEW star MJF tells fans critical of Oba Femi to “grow up” appeared first on Pro Wrestling Dot Net.",
       "link": "https://prowrestling.net/site/2026/11/28/aew-star-mjf-tells-fans-critical-of-oba-femi-to-grow-up/",
-      "t": "17h",
+      "t": "1d",
       "dt": "2026-11-28T20:07:53+00:00"
     },
     {
@@ -56,7 +56,7 @@
       "h": "MJF defends Oba Femi from criticism over Bronson Reed’s death",
       "p": "In the wake of Bronson Reed’s death, MJF is not happy with the behavior he’s seen some fans display on social media. Reed passed away on November 27 due to medical complications stemming from the...",
       "link": "https://www.f4wonline.com/news/aew/mjf-defends-oba-femi-from-criticism-over-bronson-reeds-death/",
-      "t": "17h",
+      "t": "1d",
       "dt": "2026-11-28T19:33:13+00:00"
     },
     {
@@ -72,7 +72,7 @@
       "h": "11/27 Dot Net Weekly and PW Boom Combo Show (Episode 435): WWE Survivor Series predictions, Nick Dinsmore, Daniel Garcia, Thea Hail, TNA contracts, AEW Dynamite",
       "p": "By Jake Barnett (@jakebarnett) and Jason... The post 11/27 Dot Net Weekly and PW Boom Combo Show (Episode 435): WWE Survivor Series predictions, Nick Dinsmore, Daniel Garcia, Thea Hail, TNA...",
       "link": "https://prowrestling.net/site/2026/11/27/11-27-dot-net-weekly-and-pw-boom-combo-show-episode-435-wwe-survivor-series-predictions-nick-dinsmore-daniel-garcia-thea-hail-tna-contracts-aew-dynamite/",
-      "t": "1d",
+      "t": "2d",
       "dt": "2026-11-27T21:25:45+00:00"
     },
     {
@@ -80,7 +80,7 @@
       "h": "11/27 Powell’s AEW Collision audio review: Konosuke Takeshita vs. Bandido, Brody King vs. Ricochet, and Tommaso Ciampa vs. Nick Wayne in Continental Classic matches",
       "p": "By Jason Powell, ProWrestling.net Editor... The post 11/27 Powell’s AEW Collision audio review: Konosuke Takeshita vs. Bandido, Brody King vs. Ricochet, and Tommaso Ciampa vs. Nick Wayne in...",
       "link": "https://prowrestling.net/site/2026/11/27/11-27-powells-aew-collision-audio-review-konosuke-takeshita-vs-bandido-brody-king-vs-ricochet-and-tommaso-ciampa-vs-nick-wayne-in-continental-classic-matches/",
-      "t": "1d",
+      "t": "2d",
       "dt": "2026-11-27T21:05:33+00:00"
     },
     {
@@ -88,7 +88,7 @@
       "h": "AEW Collision lineup: The card for the December 5 live show",
       "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Collision lineup: The card for the December 5 live show appeared first on Pro Wrestling Dot Net.",
       "link": "https://prowrestling.net/site/2026/11/27/aew-collision-lineup-the-card-for-the-december-5-live-show/",
-      "t": "1d",
+      "t": "2d",
       "dt": "2026-11-27T14:40:30+00:00"
     },
     {
@@ -96,7 +96,7 @@
       "h": "AEW Dynamite/Collision preview: Wednesday’s three-hour block",
       "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite/Collision preview: Wednesday’s three-hour block appeared first on Pro Wrestling Dot Net.",
       "link": "https://prowrestling.net/site/2026/11/27/aew-dynamite-collision-preview-wednesdays-three-hour-block/",
-      "t": "1d",
+      "t": "2d",
       "dt": "2026-11-27T14:00:18+00:00"
     },
     {

@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-29T03:42:19.570315+00:00",
+  "updated": "2026-11-29T13:17:02.878687+00:00",
   "count": 12,
   "sources": {
     "Fightful": "ok (1 AEW items)",
     "Wrestling Observer": "ok (1 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (1 AEW items)",
+    "POST Wrestling": "ok (0 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (4 AEW items)",
+    "Wrestling Inc": "ok (3 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
@@ -16,7 +16,7 @@
       "h": "Watch: Survivor Series: WarGames Post-Show: Nov. 28, 2026",
       "p": "Superstars react to all of the action and fallout at Survivor Series: WarGames! The post Watch: Survivor Series: WarGames Post-Show: Nov. 28, 2026 appeared first on Fightful | WWE News, AEW News,...",
       "link": "https://www.fightful.com/wrestling-news/watch-survivor-series-wargames-post-show-nov-28-2026/",
-      "t": "22m",
+      "t": "9h",
       "dt": "2026-11-29T03:19:22+00:00"
     },
     {
@@ -24,7 +24,7 @@
       "h": "AEW Star MJF Speaks Out Against Tribalism In The Wake Of Bronson Reed's Death",
       "p": "AEW's MJF spoke out on social media about tribalism in wrestling in the wake of Bronson Reed's death on Friday.",
       "link": "https://www.wrestlinginc.com/2330125/aew-wwe-mjf-bronson-reed-speaks-out-against-tribalism-wake-death/",
-      "t": "4h",
+      "t": "14h",
       "dt": "2026-11-28T22:45:26+00:00"
     },
     {
@@ -32,7 +32,7 @@
       "h": "AEW's MVP Explains Why He's Against Gambling On Pro Wrestling",
       "p": "MVP believes corruption could run rampant if betting on pro wrestling was ever legalized in the United States.",
       "link": "https://www.wrestlinginc.com/2327908/aew-mvp-explains-against-gambling-pro-wrestling/",
-      "t": "6h",
+      "t": "15h",
       "dt": "2026-11-28T21:30:00+00:00"
     },
     {
@@ -40,7 +40,7 @@
       "h": "Alisha Edwards And Gail Kim Hold Auction To Support AEW's Rebel",
       "p": "Joining forces this Thursday, TNA stars Alisha Edwards and Gail Kim will hold an auction for AEW's Rebel.",
       "link": "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel/",
-      "t": "6h",
+      "t": "16h",
       "dt": "2026-11-28T20:58:46+00:00"
     },
     {
@@ -48,7 +48,7 @@
       "h": "AEW star MJF tells fans critical of Oba Femi to “grow up”",
       "p": "By Jason Powell, ProWrestling.net Editor... The post AEW star MJF tells fans critical of Oba Femi to “grow up” appeared first on Pro Wrestling Dot Net.",
       "link": "https://prowrestling.net/site/2026/11/28/aew-star-mjf-tells-fans-critical-of-oba-femi-to-grow-up/",
-      "t": "7h",
+      "t": "17h",
       "dt": "2026-11-28T20:07:53+00:00"
     },
     {
@@ -56,16 +56,8 @@
       "h": "MJF defends Oba Femi from criticism over Bronson Reed’s death",
       "p": "In the wake of Bronson Reed’s death, MJF is not happy with the behavior he’s seen some fans display on social media. Reed passed away on November 27 due to medical complications stemming from the...",
       "link": "https://www.f4wonline.com/news/aew/mjf-defends-oba-femi-from-criticism-over-bronson-reeds-death/",
-      "t": "8h",
+      "t": "17h",
       "dt": "2026-11-28T19:33:13+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Clark Connors Reflects On First Year In AEW",
-      "p": "AEW star Clark Connors reflected on his first year in AEW, and how it compared to his first year in Japan.",
-      "link": "https://www.wrestlinginc.com/2327581/clark-connors-reflects-first-year-aew/",
-      "t": "8h",
-      "dt": "2026-11-28T19:30:00+00:00"
     },
     {
       "src": "PWTorch",
@@ -92,20 +84,28 @@
       "dt": "2026-11-27T21:05:33+00:00"
     },
     {
-      "src": "POST Wrestling",
-      "h": "AEW Continental Classic update and matches announced for next week’s shows",
-      "p": "AEW will present its latest three-hour broadcast next Wednesday, with a slew of match announcements released. The post AEW Continental Classic update and matches announced for next week’s shows...",
-      "link": "https://www.postwrestling.com/2026/11/27/aew-continental-classic-update-and-matches-announced-for-next-weeks-shows/",
-      "t": "1d",
-      "dt": "2026-11-27T17:10:06+00:00"
-    },
-    {
       "src": "ProWrestling.net",
       "h": "AEW Collision lineup: The card for the December 5 live show",
       "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Collision lineup: The card for the December 5 live show appeared first on Pro Wrestling Dot Net.",
       "link": "https://prowrestling.net/site/2026/11/27/aew-collision-lineup-the-card-for-the-december-5-live-show/",
       "t": "1d",
       "dt": "2026-11-27T14:40:30+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW Dynamite/Collision preview: Wednesday’s three-hour block",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite/Collision preview: Wednesday’s three-hour block appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/11/27/aew-dynamite-collision-preview-wednesdays-three-hour-block/",
+      "t": "1d",
+      "dt": "2026-11-27T14:00:18+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "AEW COLLISION RESULTS (11/26): Nick Wayne vs. Ciampa, Takeshita vs. Bandido, and Ricochet vs. Brody King in C2 matches, Dangerous New Level defend trios titles, Aminata & Mina vs. Athena & Billie Starkz, and more",
+      "p": "AEW COLLISION REPORT NOVEMBER 26, 2026 (recorded 11/25) RALSTON, NEB. AT LIBERTY FIRST CREDIT UNION ARENA AIRED ON TBS & HBO MAX REPORT BY JOSHUA WHITE, PWTORCH CONTRIBUTOR Commentators: Nigel...",
+      "link": "https://www.pwtorch.com/site/2026/11/26/aew-collision-results-11-26-nick-wayne-vs-ciampa-takeshita-vs-bandido-and-ricochet-vs-brody-king-in-c2-matches-dangerous-new-level-defend-trios-titles-aminata-mina-vs-athena-bil/",
+      "t": "2d",
+      "dt": "2026-11-27T04:17:50+00:00"
     }
   ]
 }

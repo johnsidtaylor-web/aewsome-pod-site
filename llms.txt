@@ -1,0 +1,12 @@
+# The AEW-some Pod
+
+> An All Elite Wrestling podcast hosted by Johnny Taylor, Diana Prince, and Gringo Fantastico.
+
+The AEW-some Pod recaps AEW Dynamite, Collision, and pay-per-view events, and publishes a live wall of AEW news at aewsomepod.com.
+
+- Site: https://aewsomepod.com/
+- Latest episodes: https://aewsomepod.com/#episodes
+- Hosts: https://aewsomepod.com/johnny , https://aewsomepod.com/diana , https://aewsomepod.com/gringo
+- RSS feed: https://feeds.simplecast.com/nroyEyaj
+- Apple Podcasts: https://podcasts.apple.com/us/podcast/the-aew-some-pod-w-johnny-taylor-diana-prince-gringo/id1655190709
+- Spotify: https://open.spotify.com/show/7wOoXA1zgghRv25SbOSu7h

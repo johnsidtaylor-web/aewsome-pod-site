@@ -3,3 +3,6 @@
 
 /favicon.ico
   Content-Type: image/x-icon
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8

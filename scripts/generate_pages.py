@@ -212,13 +212,15 @@ def write_episode_page(ep, out_dir: Path):
         meta_desc = desc
     url = page_url(ep)
     img = SITE + "/og-image.jpg"
+    # Home, then this episode. Do not emit a #episodes or /episodes/ crumb:
+    # that URL 404s, and Google reports the hash target as an unnamed item.
+    crumb_name = title.strip() or "Episode"
     crumbs = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Episodes", "item": SITE + "/#episodes"},
-            {"@type": "ListItem", "position": 3, "name": title, "item": url},
+            {"@type": "ListItem", "position": 2, "name": crumb_name, "item": url},
         ],
     }
     ep_ld = {"@context": "https://schema.org", **episode_jsonld(ep)}

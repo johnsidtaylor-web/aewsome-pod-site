@@ -1,22 +1,70 @@
 {
-  "updated": "2026-11-30T15:17:32.047481+00:00",
+  "updated": "2026-12-01T06:46:59.456868+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (2 AEW items)",
-    "Wrestling Observer": "ok (4 AEW items)",
-    "PWTorch": "ok (6 AEW items)",
+    "Fightful": "ok (0 AEW items)",
+    "Wrestling Observer": "ok (6 AEW items)",
+    "PWTorch": "ok (3 AEW items)",
     "POST Wrestling": "ok (1 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (3 AEW items)",
+    "Wrestling Inc": "ok (0 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
+    {
+      "src": "Wrestling Observer",
+      "h": "Mick Foley says he’s busier now than during his WWE career",
+      "p": "Mick Foley has opened up about how he’s now busier than he was during his WWE days. Earlier this year, Foley parted ways with WWE and joined AEW. An on-screen presence during AEW shows, the...",
+      "link": "https://www.f4wonline.com/news/aew/mick-foley-says-hes-busier-now-than-during-his-wwe-career/",
+      "t": "31m",
+      "dt": "2026-12-01T06:15:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Swerve Strickland says WWE has gotten ‘a lot better’ at using Black talent",
+      "p": "AEW’s Swerve Strickland believes WWE has gotten better at using black talent. Recently, during an appearance on BagFuel, Strickland said WWE has improved at using Black talent over the last couple...",
+      "link": "https://www.f4wonline.com/news/wwe/swerve-strickland-says-wwe-has-gotten-a-lot-better-at-using-black-talent/",
+      "t": "2h",
+      "dt": "2026-12-01T04:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Swerve Strickland reflects on creative disagreements with Triple H in WWE",
+      "p": "Former AEW World Champion Swerve Strickland recently reflected on his creative disagreements with Triple H during his time in WWE. A former AEW World Champion and the current Trios Champion,...",
+      "link": "https://www.f4wonline.com/news/wwe/swerve-strickland-reflects-on-creative-disagreements-with-triple-h-in-wwe/",
+      "t": "3h",
+      "dt": "2026-12-01T02:59:36+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Daily Update: Ali Act passes Congress, WWE & AEW ticket sales, Raw",
+      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Monday Update — Bryan and I will be back...",
+      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-ali-act-passes-congress-wwe-aew-ticket-sales-raw/",
+      "t": "6h",
+      "dt": "2026-12-01T00:45:00+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "AEW COLLISION HITS & MISSES (11/26): Bandido vs. Takeshita, Ricochet vs. Brody King, Ciampa vs. Nick Wayne, and more",
+      "p": "To help add context, my “Hits” are ordered from best to worst. With that said, let’s move into the high points of this week’s episode. HIT — BANDIDO vs. KONOSUKE TAKESHITA Given their history, [...]",
+      "link": "https://www.pwtorch.com/site/2026/11/30/aew-collision-hits-misses-11-26-bandido-vs-takeshita-ricochet-vs-brody-king-ciampa-vs-nick-wayne-and-more/",
+      "t": "10h",
+      "dt": "2026-11-30T20:23:59+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "Defy Wrestling “All Heart – Live from Detroit” results: Vetter’s review of Jon Moxley, Daniel Garcia, Marina Shafir vs. The Infantry, Bryan Keith vs. Josh Bishop for the Defy Championship",
+      "p": "By Chris Vetter, ProWrestling.net Contributor... The post Defy Wrestling “All Heart – Live from Detroit” results: Vetter’s review of Jon Moxley, Daniel Garcia, Marina Shafir vs. The Infantry,...",
+      "link": "https://prowrestling.net/site/2026/11/30/defy-wrestling-all-heart-live-from-detroit-results-vetters-review-of-jon-moxley-daniel-garcia-marina-shafir-vs-the-infantry-bryan-keith-vs-josh-bishop-for-the-defy-championship/",
+      "t": "10h",
+      "dt": "2026-11-30T20:04:59+00:00"
+    },
     {
       "src": "ProWrestling.net",
       "h": "AEW Collision lineup: AEW Women’s Championship match, the Continental Classic continues on Saturday’s live show",
       "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Collision lineup: AEW Women’s Championship match, the Continental Classic continues on Saturday’s live show appeared first on Pro Wrestling...",
       "link": "https://prowrestling.net/site/2026/11/30/aew-collision-lineup-aew-womens-championship-match-the-continental-classic-continues-on-saturdays-live-show/",
-      "t": "17m",
+      "t": "15h",
       "dt": "2026-11-30T15:00:32+00:00"
     },
     {
@@ -24,39 +72,23 @@
       "h": "Brian Cage questions why he’s in AEW’s Don Callis Family in new video",
       "p": "Brian Cage has released a new video addressing the opportunities he’s been given in AEW. Cage made headlines recently when he published a video on November 23 expressing disappointment in not...",
       "link": "https://www.f4wonline.com/news/aew/brian-cage-questions-why-hes-in-aew-don-callis-family/",
-      "t": "33m",
+      "t": "16h",
       "dt": "2026-11-30T14:43:55+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Speedball Mike Bailey Reflects On Opening Match Loss In AEW Continental Classic",
-      "p": "AEW star Mike Bailey remained hopeful about progressing in the Continental Classic despite losing his opening match to Nick Wayne.",
-      "link": "https://www.wrestlinginc.com/2330409/speedball-mike-bailey-reflects-opening-match-loss-aew-continental-classic/",
-      "t": "47m",
-      "dt": "2026-11-30T14:30:00+00:00"
     },
     {
       "src": "ProWrestling.net",
       "h": "AEW Dynamite/Collision preview: Wednesday’s three-hour block",
       "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite/Collision preview: Wednesday’s three-hour block appeared first on Pro Wrestling Dot Net.",
       "link": "https://prowrestling.net/site/2026/11/30/aew-dynamite-collision-preview-wednesdays-three-hour-block-2/",
-      "t": "1h",
+      "t": "16h",
       "dt": "2026-11-30T14:15:15+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Nick Wayne On Why He Should Win The AEW Continental Classic: Because The Future Is Now, Baby",
-      "p": "Nick Wayne comments on the possibility of him winning the AEW Continental Classic and why he should win this year’s tournament. Wayne is currently a part of this year’s Continental Classic...",
-      "link": "https://www.fightful.com/wrestling-news/nick-wayne-on-why-he-should-win-the-aew-continental-classic-because-the-future-is-now-baby/",
-      "t": "1h",
-      "dt": "2026-11-30T13:23:34+00:00"
     },
     {
       "src": "Wrestling Observer",
       "h": "AEW Dynamite ticket update: Down over 50% compared to 2023 event from Sames Auto Arena",
       "p": "AEW Dynamite takes place on Wednesday from the Sames Auto Arena in Laredo, TX. According to the latest update from WrestleTix, only 1,424 tickets have been distributed for the event thus far,...",
       "link": "https://www.f4wonline.com/news/aew/aew-dynamite-ticket-update-as-show-down-sames-auto-arena-12-02-2026/",
-      "t": "2h",
+      "t": "17h",
       "dt": "2026-11-30T13:03:36+00:00"
     },
     {
@@ -64,48 +96,16 @@
       "h": "POST SCHEDULE: WCW Bash at the Beach 1994 & ROH Final Battle",
       "p": "John Pollock & Wai Ting return to 1994 and a review of Hulk Hogan's WCW debut on Rewind-A-Wai, plus ROH Final Battle coverage & more. Join at POSTWrestlingCafe.com. The post POST SCHEDULE: WCW...",
       "link": "https://www.postwrestling.com/2026/11/30/post-schedule-wcw-bash-at-the-beach-1994-roh-final-battle/",
-      "t": "3h",
+      "t": "18h",
       "dt": "2026-11-30T12:00:38+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Kasper Brothers: Our Music Is A Little Steiners, Hart Foundation, And Football",
-      "p": "At AEW Full Gear, the Kasper Brothers (Jacob Kasper & Drew Kasper) made their AEW debuts, much to the surprise of the audience. Their arrival was signified by the sirens in their music, and fans...",
-      "link": "https://www.fightful.com/wrestling-news/kasper-brothers-our-music-is-a-little-steiners-hart-foundation-and-football/",
-      "t": "3h",
-      "dt": "2026-11-30T11:50:38+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "ROH Final Battle 2026 Global Start Times: EST, PST, BST and more",
-      "p": "ROH Final Battle 2026 takes place at 7pm Eastern, 6pm Central and 4pm Pacific on Friday, December 4 from the Boeing Center at Tech Port in San Antonio, Texas. There are a ton of great matches...",
-      "link": "https://www.f4wonline.com/event-guides/roh-final-battle-2026-global-start-times-est-pst-bst/",
-      "t": "6h",
-      "dt": "2026-11-30T08:48:38+00:00"
     },
     {
       "src": "PWTorch",
       "h": "FREE PODCAST 11/29 – WKPWP AEW Dynamite Post-Show – 5 Yrs Ago: CM Punk-MJF verbal sparring, Cody vs. Andrade including fire spot, Bryan Danielson as a heel, Adam Cole utilization (133 min.)",
       "p": "SHOW SUMMARY: In this week’s 5 Yrs Ago Flashback episode of the Wade Keller Pro Wrestling Post-show (12-1-2021), PWTorch’s Zack Heydorn and Javier Machado discussed AEW Dynamite with callers and...",
       "link": "https://www.pwtorch.com/site/2026/11/29/free-podcast-11-29-wkpwp-aew-dynamite-post-show-5-yrs-ago-cm-punk-mjf-verbal-sparring-cody-vs-andrade-including-fire-spot-bryan-danielson-as-a-heel-adam-cole-utilization-133/",
-      "t": "10h",
+      "t": "1d",
       "dt": "2026-11-30T05:00:04+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Matt Hardy: Frightening Spot With Sammy Guevara Was A 'Learning' Experience For AEW",
-      "p": "Matt Hardy thinks that AEW as a whole learned from his terrifying table spot with Sammy Guevera.",
-      "link": "https://www.wrestlinginc.com/2329852/aew-matt-hardy-sammy-guevara-frightening-spot-learning-experience/",
-      "t": "17h",
-      "dt": "2026-11-29T21:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Kasper Brothers Respond To Fan Speculation Over Their Finishing Move",
-      "p": "New AEW stars The Kasper Brothers hit out at critics who think they're unsafe.",
-      "link": "https://www.wrestlinginc.com/2329807/aew-kasper-brothers-respond-fan-speculation-finishing-move/",
-      "t": "19h",
-      "dt": "2026-11-29T20:00:00+00:00"
     }
   ]
 }

@@ -1,54 +1,102 @@
 {
-  "updated": "2026-12-01T06:46:59.456868+00:00",
+  "updated": "2026-12-02T04:21:12.869635+00:00",
   "count": 12,
   "sources": {
     "Fightful": "ok (0 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
-    "PWTorch": "ok (3 AEW items)",
+    "PWTorch": "ok (2 AEW items)",
     "POST Wrestling": "ok (1 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (0 AEW items)",
-    "ProWrestling.net": "ok (6 AEW items)"
+    "Wrestling Inc": "ok (3 AEW items)",
+    "ProWrestling.net": "ok (5 AEW items)"
   },
   "items": [
+    {
+      "src": "Wrestling Observer",
+      "h": "Shane Taylor names four AEW locker room leaders",
+      "p": "AEW/ROH wrestler Shane Taylor has revealed the promotion’s four locker room leaders. Recently, speaking to Wombreezy, Taylor claimed that Will Ospreay, Swerve Strickland, Jon Moxley, and Samoa Joe...",
+      "link": "https://www.f4wonline.com/news/aew/shane-taylor-names-four-aew-locker-room-leaders/",
+      "t": "51m",
+      "dt": "2026-12-02T03:30:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Death Of Grandson Of AEW's Dustin Rhodes Currently Under Criminal Investigation",
+      "p": "The death of AEW star Dustin Rhodes' grandson is now under criminal investigation, according to a new report.",
+      "link": "https://www.wrestlinginc.com/2333104/death-aew-dustin-rhodes-grandson-currently-under-criminal-investigation/",
+      "t": "4h",
+      "dt": "2026-12-01T23:46:16+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Daily Update: Bronson Reed, Street Fighter, Crowbar",
+      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Tuesday Update WWE AEW & Other Wrestling",
+      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-bronson-reed-street-fighter-crowbar/",
+      "t": "5h",
+      "dt": "2026-12-01T23:15:32+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "McGuire’s Monthlies: Remembering Bronson Reed, WWE’s Survivor Series elimination match, Will Ospreay vs. MJF at AEW Worlds End, December predictions",
+      "p": "By Colin McGuire, ProWrestling.net Staffer... The post McGuire’s Monthlies: Remembering Bronson Reed, WWE’s Survivor Series elimination match, Will Ospreay vs. MJF at AEW Worlds End, December...",
+      "link": "https://prowrestling.net/site/2026/12/01/mcguires-monthlies-remembering-bronson-reed-wwes-survivor-series-elimination-match-will-ospreay-vs-mjf-at-aew-worlds-end-december-predictions/",
+      "t": "8h",
+      "dt": "2026-12-01T20:20:21+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Chris Jericho on his AEW schedule: ‘It’s more of an attraction’",
+      "p": "Chris Jericho is more than cool with how his AEW schedule has changed. While being interviewed by A List with Blake Haynes, Jericho discussed his growing acting career, calling his role as...",
+      "link": "https://www.f4wonline.com/news/aew/chris-jericho-on-his-aew-schedule-its-more-of-an-attraction/",
+      "t": "9h",
+      "dt": "2026-12-01T19:17:53+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW files new merchandise-related trademark",
+      "p": "This week, AEW made a new trademark filing related to merchandise. An application was submitted by AEW on Monday (November 30) seeking to trademark the term “Clotheslined Apparel” for...",
+      "link": "https://www.f4wonline.com/news/aew/aew-files-new-merchandise-related-trademark/",
+      "t": "10h",
+      "dt": "2026-12-01T17:50:50+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Taya Valkyrie Explains Decision To Leave AEW",
+      "p": "Former AEW star Taya Valkyrie has spoken about her decision to leave the promotion and explained why she has nothing bad to say about Tony Khan.",
+      "link": "https://www.wrestlinginc.com/2331897/aew-taya-valkyrie-explains-decision-leave/",
+      "t": "12h",
+      "dt": "2026-12-01T16:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Mick Foley Reveals He Suffered 'Mental Breakdown' In 2025",
+      "p": "Legendary pro wrestler Mick Foley has opened up about having a mental breakdown last year, extending his support to others facing similar challenges.",
+      "link": "https://www.wrestlinginc.com/2331864/aew-mick-foley-mental-breakdown-suffered-2025/",
+      "t": "13h",
+      "dt": "2026-12-01T15:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "ROH Final Battle 2026 Card",
+      "p": "ROH Final Battle 2026 takes place on Friday, December 4 from the Boeing Center at Tech Port in San Antonio, Texas, and the majority of the card has now been announced for the show. There are a ton...",
+      "link": "https://www.f4wonline.com/event-guides/roh-final-battle-2026-card/",
+      "t": "16h",
+      "dt": "2026-12-01T12:18:57+00:00"
+    },
     {
       "src": "Wrestling Observer",
       "h": "Mick Foley says he’s busier now than during his WWE career",
       "p": "Mick Foley has opened up about how he’s now busier than he was during his WWE days. Earlier this year, Foley parted ways with WWE and joined AEW. An on-screen presence during AEW shows, the...",
       "link": "https://www.f4wonline.com/news/aew/mick-foley-says-hes-busier-now-than-during-his-wwe-career/",
-      "t": "31m",
+      "t": "22h",
       "dt": "2026-12-01T06:15:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Swerve Strickland says WWE has gotten ‘a lot better’ at using Black talent",
-      "p": "AEW’s Swerve Strickland believes WWE has gotten better at using black talent. Recently, during an appearance on BagFuel, Strickland said WWE has improved at using Black talent over the last couple...",
-      "link": "https://www.f4wonline.com/news/wwe/swerve-strickland-says-wwe-has-gotten-a-lot-better-at-using-black-talent/",
-      "t": "2h",
-      "dt": "2026-12-01T04:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Swerve Strickland reflects on creative disagreements with Triple H in WWE",
-      "p": "Former AEW World Champion Swerve Strickland recently reflected on his creative disagreements with Triple H during his time in WWE. A former AEW World Champion and the current Trios Champion,...",
-      "link": "https://www.f4wonline.com/news/wwe/swerve-strickland-reflects-on-creative-disagreements-with-triple-h-in-wwe/",
-      "t": "3h",
-      "dt": "2026-12-01T02:59:36+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Daily Update: Ali Act passes Congress, WWE & AEW ticket sales, Raw",
-      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Monday Update — Bryan and I will be back...",
-      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-ali-act-passes-congress-wwe-aew-ticket-sales-raw/",
-      "t": "6h",
-      "dt": "2026-12-01T00:45:00+00:00"
     },
     {
       "src": "PWTorch",
       "h": "AEW COLLISION HITS & MISSES (11/26): Bandido vs. Takeshita, Ricochet vs. Brody King, Ciampa vs. Nick Wayne, and more",
       "p": "To help add context, my “Hits” are ordered from best to worst. With that said, let’s move into the high points of this week’s episode. HIT — BANDIDO vs. KONOSUKE TAKESHITA Given their history, [...]",
       "link": "https://www.pwtorch.com/site/2026/11/30/aew-collision-hits-misses-11-26-bandido-vs-takeshita-ricochet-vs-brody-king-ciampa-vs-nick-wayne-and-more/",
-      "t": "10h",
+      "t": "1d",
       "dt": "2026-11-30T20:23:59+00:00"
     },
     {
@@ -56,56 +104,8 @@
       "h": "Defy Wrestling “All Heart – Live from Detroit” results: Vetter’s review of Jon Moxley, Daniel Garcia, Marina Shafir vs. The Infantry, Bryan Keith vs. Josh Bishop for the Defy Championship",
       "p": "By Chris Vetter, ProWrestling.net Contributor... The post Defy Wrestling “All Heart – Live from Detroit” results: Vetter’s review of Jon Moxley, Daniel Garcia, Marina Shafir vs. The Infantry,...",
       "link": "https://prowrestling.net/site/2026/11/30/defy-wrestling-all-heart-live-from-detroit-results-vetters-review-of-jon-moxley-daniel-garcia-marina-shafir-vs-the-infantry-bryan-keith-vs-josh-bishop-for-the-defy-championship/",
-      "t": "10h",
-      "dt": "2026-11-30T20:04:59+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Collision lineup: AEW Women’s Championship match, the Continental Classic continues on Saturday’s live show",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Collision lineup: AEW Women’s Championship match, the Continental Classic continues on Saturday’s live show appeared first on Pro Wrestling...",
-      "link": "https://prowrestling.net/site/2026/11/30/aew-collision-lineup-aew-womens-championship-match-the-continental-classic-continues-on-saturdays-live-show/",
-      "t": "15h",
-      "dt": "2026-11-30T15:00:32+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Brian Cage questions why he’s in AEW’s Don Callis Family in new video",
-      "p": "Brian Cage has released a new video addressing the opportunities he’s been given in AEW. Cage made headlines recently when he published a video on November 23 expressing disappointment in not...",
-      "link": "https://www.f4wonline.com/news/aew/brian-cage-questions-why-hes-in-aew-don-callis-family/",
-      "t": "16h",
-      "dt": "2026-11-30T14:43:55+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Dynamite/Collision preview: Wednesday’s three-hour block",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite/Collision preview: Wednesday’s three-hour block appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/11/30/aew-dynamite-collision-preview-wednesdays-three-hour-block-2/",
-      "t": "16h",
-      "dt": "2026-11-30T14:15:15+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Dynamite ticket update: Down over 50% compared to 2023 event from Sames Auto Arena",
-      "p": "AEW Dynamite takes place on Wednesday from the Sames Auto Arena in Laredo, TX. According to the latest update from WrestleTix, only 1,424 tickets have been distributed for the event thus far,...",
-      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-ticket-update-as-show-down-sames-auto-arena-12-02-2026/",
-      "t": "17h",
-      "dt": "2026-11-30T13:03:36+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "POST SCHEDULE: WCW Bash at the Beach 1994 & ROH Final Battle",
-      "p": "John Pollock & Wai Ting return to 1994 and a review of Hulk Hogan's WCW debut on Rewind-A-Wai, plus ROH Final Battle coverage & more. Join at POSTWrestlingCafe.com. The post POST SCHEDULE: WCW...",
-      "link": "https://www.postwrestling.com/2026/11/30/post-schedule-wcw-bash-at-the-beach-1994-roh-final-battle/",
-      "t": "18h",
-      "dt": "2026-11-30T12:00:38+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "FREE PODCAST 11/29 – WKPWP AEW Dynamite Post-Show – 5 Yrs Ago: CM Punk-MJF verbal sparring, Cody vs. Andrade including fire spot, Bryan Danielson as a heel, Adam Cole utilization (133 min.)",
-      "p": "SHOW SUMMARY: In this week’s 5 Yrs Ago Flashback episode of the Wade Keller Pro Wrestling Post-show (12-1-2021), PWTorch’s Zack Heydorn and Javier Machado discussed AEW Dynamite with callers and...",
-      "link": "https://www.pwtorch.com/site/2026/11/29/free-podcast-11-29-wkpwp-aew-dynamite-post-show-5-yrs-ago-cm-punk-mjf-verbal-sparring-cody-vs-andrade-including-fire-spot-bryan-danielson-as-a-heel-adam-cole-utilization-133/",
       "t": "1d",
-      "dt": "2026-11-30T05:00:04+00:00"
+      "dt": "2026-11-30T20:04:59+00:00"
     }
   ]
 }

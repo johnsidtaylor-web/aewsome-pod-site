@@ -292,6 +292,7 @@ def write_episode_page(ep, out_dir: Path):
   <p class="back"><a href="/#episodes">&larr; All episodes of the AEW-some Pod</a></p>
 </article>
 {FOOTER}
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{{"token": "29a8579f502443fe8d0128cdfc183470"}}'></script>
 </body>
 </html>
 """

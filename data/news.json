@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-02T16:10:15.535598+00:00",
+  "updated": "2026-12-03T04:53:52.667522+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (0 AEW items)",
+    "Fightful": "ok (6 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
-    "PWTorch": "ok (3 AEW items)",
-    "POST Wrestling": "ok (1 AEW items)",
+    "PWTorch": "ok (6 AEW items)",
+    "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (1 AEW items)",
+    "Wrestling Inc": "ok (6 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Wrestling Observer",
-      "h": "AEW Dynamite TV ratings & 18-49 demo down for Thanksgiving Eve show",
-      "p": "The Thanksgiving Eve edition of AEW Dynamite saw significant declines in both total viewers and the 18-49 demo rating. The Wednesday, November 25 episode averaged 619,000 viewers on TBS, down...",
-      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-tv-ratings-18-49-demo-down-for-thanksgiving-eve-show/",
-      "t": "56m",
-      "dt": "2026-12-02T15:13:54+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Dynamite/Collision preview: AEW Women’s Championship match, Continental Classic matches set for tonight’s three-hour block",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite/Collision preview: AEW Women’s Championship match, Continental Classic matches set for tonight’s three-hour block appeared first...",
-      "link": "https://prowrestling.net/site/2026/12/02/aew-dynamite-collision-preview-aew-womens-championship-match-continental-classic-matches-set-for-tonights-three-hour-block/",
-      "t": "1h",
-      "dt": "2026-12-02T15:00:56+00:00"
+      "src": "Fightful",
+      "h": "Young Bucks vs. Motor City Machine Guns Official For AEW Worlds End",
+      "p": "The AEW Tag Team Title bout is official for AEW Worlds End. All Elite Wrestling announced that The Young Bucks (Matt Jackson & Nick Jackson) will defend the World Tag Team Titles against the Motor...",
+      "link": "https://www.fightful.com/wrestling-news/young-bucks-vs-motor-city-machine-guns-official-for-aew-worlds-end/",
+      "t": "3m",
+      "dt": "2026-12-03T04:50:45+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "AEW advertises Místico for more dates following Laredo ticket sales boost",
-      "p": "AEW wants fans to know that Místico will be at four of its upcoming shows. In a video published on AEW’s social media accounts on Wednesday, Místico revealed that, in addition to being at AEW’s...",
-      "link": "https://www.f4wonline.com/news/aew/aew-advertises-mistico-for-more-dates-following-laredo-ticket-sales-boost/",
-      "t": "1h",
-      "dt": "2026-12-02T14:55:32+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Dynamite/Collision and WWE Evolve coverage, WWE Main Event, last week’s Dynamite and Collision grade, Jinsei Shinzaiki, Ricky Vega, Mario Bokara, Chris Angel, Gypsy Joe, Pat Patterson, “Big Daddy” Shirley Crabtree",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite/Collision and WWE Evolve coverage, WWE Main Event, last week’s Dynamite and Collision grade, Jinsei Shinzaiki, Ricky Vega, Mario...",
-      "link": "https://prowrestling.net/site/2026/12/02/aew-dynamite-collision-and-wwe-evolve-coverage-wwe-main-event-last-weeks-dynamite-and-collision-grade-jinsei-shinzaiki-ricky-vega-mario-bokara-chris-angel-gypsy-joe-pat-patterson-big-dadd/",
-      "t": "3h",
-      "dt": "2026-12-02T13:00:02+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Will Ospreay wants to face Ilja Dragunov in AEW: ‘He’s one of the greatest wrestlers going today’",
-      "p": "Will Ospreay is keen to share the ring with Ilja Dragunov in AEW. In his interview on The Jessica Jinger Show, the AEW World Champion named Dragunov as a dream opponent due to the intensity and...",
-      "link": "https://www.f4wonline.com/news/aew/will-ospreay-wants-to-face-ilja-dragunov-in-aew-hes-one-of-the-greatest-wrestlers-going-today/",
-      "t": "3h",
-      "dt": "2026-12-02T12:34:51+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Will Ospreay reveals real reason behind AEW signing",
-      "p": "Will Ospreay credits Jon Moxley’s influence on his decision to sign with AEW in 2022. Speaking on The Jessica Jinger Show, Ospreay reflected on his wrestling journey and decision to join AEW. He...",
-      "link": "https://www.f4wonline.com/news/aew/will-ospreay-reveals-real-reason-behind-aew-signing/",
-      "t": "4h",
-      "dt": "2026-12-02T11:24:06+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Sting makes his debut – AEW Winter is Coming 2020 | WON Flashback",
-      "p": "December 2 2020 was the date of AEW’s Winter is Coming episode of Dynamite from Daily’s Place in Jacksonville. Florida, and it saw Sting make his debut for the company, appearing after Cody Rhodes...",
-      "link": "https://www.f4wonline.com/news/aew/sting-debut-aew-winter-is-coming-2020-won-flashback/",
-      "t": "4h",
-      "dt": "2026-12-02T11:13:43+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Dynamite ticket update for tonight as show surpasses 2k distributed",
-      "p": "AEW Dynamite takes place tonight from the Sames Auto Arena in Laredo, TX. We reported two days ago on how the show was struggling to sell, with only 1,424 tickets distributed as of Monday....",
-      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-ticket-update-tonight-show-surpasses-2k-distributed/",
-      "t": "7h",
-      "dt": "2026-12-02T08:59:52+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "FREE PODCAST 12/1 – WKPWP Tuesday Flagship: Keller & Fann with the very latest on Bronson Reed, what reporting is solid and not solid so far, NXT’s tribute, Raw’s lack of tribute, Oba’s future, AEW Continental Classic, War Games (154 min.)",
-      "p": "SHOW SUMMARY: PWTorch editor Wade Keller presents the Tuesday Flagship edition of the Wade Keller Pro Wrestling Podcast with PWTorch analyst Rich Fann. They discuss the very latest on Bronson Reed...",
-      "link": "https://www.pwtorch.com/site/2026/12/02/free-podcast-12-1-wkpwp-tuesday-flagship-keller-fann-with-the-very-latest-on-bronson-reed-what-reporting-is-solid-and-not-solid-so-far-nxts-tribute-raws-lack-of-tribute-obas-fut/",
-      "t": "9h",
-      "dt": "2026-12-02T06:32:23+00:00"
+      "h": "Three Continental Classic matches set for AEW Winter is Coming edition of Dynamite",
+      "p": "After an eight-man tag was initially scheduled for next Wednesday’s Winter is Coming edition of AEW Dynamite but then was moved up a week, the first three matches are officially set for AEW’s...",
+      "link": "https://www.f4wonline.com/news/aew/aew-winter-is-coming-dynamite-kevin-knight-vs-orange-cassidy/",
+      "t": "3m",
+      "dt": "2026-12-03T04:50:40+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "Death Of Grandson Of AEW's Dustin Rhodes Currently Under Criminal Investigation",
-      "p": "The death of AEW star Dustin Rhodes' grandson is now under criminal investigation, according to a new report.",
-      "link": "https://www.wrestlinginc.com/2333104/death-aew-dustin-rhodes-grandson-currently-under-criminal-investigation/",
-      "t": "16h",
-      "dt": "2026-12-01T23:46:16+00:00"
+      "h": "Queen Aminata Defends AEW TBS Title, Leading To Chaos",
+      "p": "Queen Aminata completed the fourth defense of her TBS Championship during \"AEW Dynamite/Collision.\"",
+      "link": "https://www.wrestlinginc.com/2334464/queen-aminata-defends-aew-tbs-title-leading-chaos/",
+      "t": "11m",
+      "dt": "2026-12-03T04:42:01+00:00"
     },
     {
-      "src": "ProWrestling.net",
-      "h": "McGuire’s Monthlies: Remembering Bronson Reed, WWE’s Survivor Series elimination match, Will Ospreay vs. MJF at AEW Worlds End, December predictions",
-      "p": "By Colin McGuire, ProWrestling.net Staffer... The post McGuire’s Monthlies: Remembering Bronson Reed, WWE’s Survivor Series elimination match, Will Ospreay vs. MJF at AEW Worlds End, December...",
-      "link": "https://prowrestling.net/site/2026/12/01/mcguires-monthlies-remembering-bronson-reed-wwes-survivor-series-elimination-match-will-ospreay-vs-mjf-at-aew-worlds-end-december-predictions/",
-      "t": "19h",
-      "dt": "2026-12-01T20:20:21+00:00"
+      "src": "POST Wrestling",
+      "h": "Kyle Fletcher to face MJF for vacant AEW World Title at Worlds End",
+      "p": "After Will Ospreay vacated the AEW World Championship, Kyle Fletcher and MJF will battle for the belt at Worlds End. The post Kyle Fletcher to face MJF for vacant AEW World Title at Worlds End...",
+      "link": "https://www.postwrestling.com/2026/12/02/kyle-fletcher-to-face-mjf-for-vacant-aew-world-title-at-worlds-end/",
+      "t": "22m",
+      "dt": "2026-12-03T04:31:39+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Women’s World title match official as part of AEW Collision card updates",
+      "p": "The AEW Women’s World title match for this Saturday’s live Collision is now official after Wednesday’s Dynamite. Thanks to The Cut, Mercedes Mone survived her no holds barred title defense against...",
+      "link": "https://www.f4wonline.com/news/aew/womens-world-title-match-official-aew-collision-card-updates/",
+      "t": "24m",
+      "dt": "2026-12-03T04:28:50+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "AEW Continental Classic Update: Hangman Adam Page stays alive in Blue League",
+      "p": "Hangman Adam Page scored his first AEW Continental Classic win on Saturday night, keeping his tournament run alive. The post AEW Continental Classic Update: Hangman Adam Page stays alive in Blue...",
+      "link": "https://www.postwrestling.com/2026/12/02/aew-continental-classic-update-hangman-adam-page-stays-alive-in-blue-league/",
+      "t": "25m",
+      "dt": "2026-12-03T04:28:45+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Continental Classic results & updated standings",
+      "p": "The AEW Continental Classic begins its final descent with Worlds End approaching with a bevy of matches taking place on Wednesday’s three-hour Dynamite & Collision. The opener featured Jon Moxley...",
+      "link": "https://www.f4wonline.com/news/aew/aew-continental-classic-results-updated-standings-4/",
+      "t": "35m",
+      "dt": "2026-12-03T04:17:53+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW Continental Classic 2026 Update: Night 5 - Dynamite/Collision",
+      "p": "Four matches on \"AEW Dynamite\" and \"AEW Collision\" saw some major changes in the standings of the AEW Continental Classic 2026 leagues.",
+      "link": "https://www.wrestlinginc.com/2334457/aew-continental-classic-2026-update-night-5-update-dyamite-collision/",
+      "t": "37m",
+      "dt": "2026-12-03T04:16:11+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Continental Classic Bouts Set For AEW Dynamite Winter Is Coming",
+      "p": "A new bout is set for AEW Dynamite Winter is Coming. All Elite Wrestling announced that Kevin Knight will face Orange Cassidy in a Continental Classic Gold League bout on December 9 episode of...",
+      "link": "https://www.fightful.com/wrestling-news/continental-classic-bout-set-for-aew-dynamite-winter-is-coming/",
+      "t": "37m",
+      "dt": "2026-12-03T04:16:07+00:00"
     },
     {
       "src": "PWTorch",
-      "h": "AEW COLLISION HITS & MISSES (11/26): Bandido vs. Takeshita, Ricochet vs. Brody King, Ciampa vs. Nick Wayne, and more",
-      "p": "To help add context, my “Hits” are ordered from best to worst. With that said, let’s move into the high points of this week’s episode. HIT — BANDIDO vs. KONOSUKE TAKESHITA Given their history, [...]",
-      "link": "https://www.pwtorch.com/site/2026/11/30/aew-collision-hits-misses-11-26-bandido-vs-takeshita-ricochet-vs-brody-king-ciampa-vs-nick-wayne-and-more/",
-      "t": "1d",
-      "dt": "2026-11-30T20:23:59+00:00"
+      "h": "AEW COLLISION RESULTS (11/2): Mercedes vs. Marina for women’s title, Orange Cassidy vs. Nick Wayne, Queen Aminata vs. Billie Starkz, FTR & Kasper Brothers vs. Young Guns",
+      "p": "AEW COLLISION REPORT DECEMBER 2, 2026 LAREDO, TEX. AT SAMES AUTO ARENA AIRED ON TBS & HBO MAX REPORT BY JOSHUA WHITE, PWTORCH CONTRIBUTOR Commentators: Excalibur, Tony Schiavone Ring Announcer:...",
+      "link": "https://www.pwtorch.com/site/2026/12/02/aew-collision-results-11-2-mercedes-vs-marina-for-womens-title-orange-cassidy-vs-nick-wayne-queen-aminata-vs-billie-starkz-ftr-kasper-brothers-vs-young-guns/",
+      "t": "40m",
+      "dt": "2026-12-03T04:13:19+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Two Continental Classic Matches, More Added To 12/5 AEW Collision",
+      "p": "Two more matches have been added to Saturday’s AEW Collision. All Elite Wrestling announced that Jon Moxley vs. “Speedball” Mike Bailey and Nick Wayne vs. Kevin Knight will take place on the...",
+      "link": "https://www.fightful.com/wrestling-news/two-continental-classic-matches-more-added-to-12-5-aew-collision/",
+      "t": "45m",
+      "dt": "2026-12-03T04:08:23+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Mercedes Mone Retains AEW Women's World Title Thanks To The Cut",
+      "p": "The lack of rules on \"AEW Dynamite\" aided Mercedes Mone in retaining her AEW Women's World Title against Marina Shafir in a No Holds Barred match.",
+      "link": "https://www.wrestlinginc.com/2334452/mercedes-money-retains-aew-womens-world-title-thanks-cut/",
+      "t": "46m",
+      "dt": "2026-12-03T04:07:47+00:00"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-04T14:43:09.661609+00:00",
+  "updated": "2026-12-04T22:28:14.363356+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (3 AEW items)",
+    "Fightful": "ok (1 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -13,99 +13,99 @@
   "items": [
     {
       "src": "Fightful",
-      "h": "Tony Khan: Darby Allin Is A Big Candidate To Be Jumping Off Very High Surfaces And Doing Crazy Stuff At SoFi Stadium",
-      "p": "Tony Khan is looking forward to Darby Allin’s return. Allin hasn’t been on AEW TV since competing in a Blood & Guts match in early November. After the conclusion of that match, Wardlow pushed...",
-      "link": "https://www.fightful.com/wrestling-news/tony-khan-darby-allin-is-a-big-candidate-to-be-jumping-off-very-high-surfaces-and-doing-crazy-stuff-at-sofi-stadium/",
-      "t": "20m",
-      "dt": "2026-12-04T14:22:29+00:00"
+      "h": "ROH Final Battle Results (12/4/2026): Athena vs. Hyan, Survival of the Fittest, Sky Team vs. DCF, THEKLA, Deonna Purrazzo, More",
+      "p": "Full results for ROH Final Battle on Honor Club on December 4, 2026, featuring Athena vs. Maya World and more. Ring of Honor aired Final Battle 2026 on December 4, 2026. The event aired on...",
+      "link": "https://www.fightful.com/wrestling-news/roh-final-battle-results-12-4-2026-athena-vs-hyan-survival-of-the-fittest-sky-team-vs-dcf-thekla-deonna-purrazzo-more/",
+      "t": "13m",
+      "dt": "2026-12-04T22:15:00+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "ROH Final Battle lineup: Survival of the Fittest match for the ROH Championship and more on tonight’s HonorClub event",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post ROH Final Battle lineup: Survival of the Fittest match for the ROH Championship and more on tonight’s HonorClub event appeared first on Pro...",
+      "link": "https://prowrestling.net/site/2026/12/04/roh-final-battle-lineup-survival-of-the-fittest-match-for-the-roh-championship-and-more-on-tonights-honorclub-event/",
+      "t": "57m",
+      "dt": "2026-12-04T21:30:16+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "WOL: WWE’s SoFi counterstrategy, AEW ticket expectations, Rey Mysterio’s final match",
+      "p": "Wrestling Observer Live with Bryan Alvarez and Lance Storm is back with tons to talk about including lots of details on what was being discussed inside WWE yesterday regarding how to counter the...",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-wwes-sofi-counterstrategy-aew-ticket-expectations-rey-mysterios-final-match/",
+      "t": "1h",
+      "dt": "2026-12-04T21:05:34+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Tony Khan Confirms Skydance Partners Will Be In Attendance At AEW Revolution 2027",
+      "p": "With AEW Revolution 2027 set for SoFi Stadium in Los Angeles County, Tony Khan confirmed that Skydance partners will be attendance.",
+      "link": "https://www.wrestlinginc.com/2336530/aew-revolution-2027-tony-khan-skydance-partners-attendance/",
+      "t": "3h",
+      "dt": "2026-12-04T19:23:21+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Tony Khan explains why AEW Revolution 2027 location is ‘perfect’",
+      "p": "AEW is taking a big swing with Revolution 2027, but Tony Khan believes SoFi Stadium is the perfect venue for a gamble like this. Revolution 2027 will be held at SoFi Stadium on Saturday, April 10,...",
+      "link": "https://www.f4wonline.com/news/aew/tony-khan-explains-why-aew-revolution-2027-location-is-perfect/",
+      "t": "3h",
+      "dt": "2026-12-04T19:12:12+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Tony Khan Talks AEW Revolution 2027 At SoFi Stadium",
+      "p": "AEW President Tony Khan explains his decision to host the 2027 Revolution pay-per-view event at SoFi Stadium.",
+      "link": "https://www.wrestlinginc.com/2336449/tony-khan-aew-revolution-2027-sofi-stadium-la/",
+      "t": "3h",
+      "dt": "2026-12-04T18:57:58+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "AEW files for voluntarily dismissal of its case involving Ryan Nemeth",
+      "p": "AEW (All Elite Wrestling) and Tony Khan have filed a voluntary dismissal notice in the case against Ryan Nemeth. The post AEW files for voluntarily dismissal of its case involving Ryan Nemeth...",
+      "link": "https://www.postwrestling.com/2026/12/04/aew-files-for-voluntarily-dismissal-of-its-case-involving-ryan-nemeth/",
+      "t": "4h",
+      "dt": "2026-12-04T18:09:33+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Will Ospreay On Injury, Vacating AEW World Title: 'I Just Lost Some Brain Cells'",
+      "p": "On \"Dynamite\", Will Ospreay surprised everyone when he had to relinquish the AEW Men's World Championship. He shared more thoughts on Instagram.",
+      "link": "https://www.wrestlinginc.com/2336278/will-ospreay-injury-vacating-aew-world-title-lost-brain-cells/",
+      "t": "4h",
+      "dt": "2026-12-04T17:43:15+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Tony Khan ROH Final Battle media call audio: Supercard of Honor, Zayda Steel & more",
+      "p": "AEW head Tony Khan spoke to the media for an hour Thursday afternoon about tonight’s Final Battle which included his thoughts on honoring Bronson Reed, Will Ospreay’s injury, and a lot about AEW...",
+      "link": "https://www.f4wonline.com/news/ring-of-honor/tony-khan-roh-final-battle-media-call-audio-supercard-of-honor-zayda-steel-more/",
+      "t": "6h",
+      "dt": "2026-12-04T16:01:30+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "Weekend TV Guide: ROH presents Final Battle, NJPW’s tag league rolls on, Moné vs. AZM & more!",
+      "p": "A preview of this weekend's top professional wrestling events on TV & streaming, including shows from AEW, WWE, NJPW, NOAH and more. The post Weekend TV Guide: ROH presents Final Battle, NJPW’s...",
+      "link": "https://www.postwrestling.com/2026/12/04/weekend-tv-guide-roh-presents-final-battle-njpws-tag-league-rolls-on-mone-vs-azm-more/",
+      "t": "6h",
+      "dt": "2026-12-04T15:54:47+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "December 7, 2026 Observer Newsletter: Bronson Reed passes away & WWE’s muted response, AEW takes massive swing with Revolution, Survivor Series review",
+      "p": "Here’s a preview of what’s inside this week’s Wrestling Observer Newsletter. A subscription is needed to read the full stories. Top Stories Bronson Reed Dies at 38 Bronson Reed, one of the top...",
+      "link": "https://www.f4wonline.com/newsletters/wrestling-observer-newsletter/december-7-2026-won-bronson-reed-survivor-series-aew-revolution-2027/",
+      "t": "6h",
+      "dt": "2026-12-04T15:32:20+00:00"
     },
     {
       "src": "ProWrestling.net",
       "h": "ROH on HonorClub results (12/3): Marcus Mathers vs. Mance Warner and The Beast Mortos vs. Gravity in Survival of the Fittest qualifiers, Dani Luna vs. Mina Shirakawa in an ROH Women’s TV Title tournament semifinal match",
       "p": "By Jason Powell, ProWrestling.net Editor... The post ROH on HonorClub results (12/3): Marcus Mathers vs. Mance Warner and The Beast Mortos vs. Gravity in Survival of the Fittest qualifiers, Dani...",
       "link": "https://prowrestling.net/site/2026/12/04/roh-on-honorclub-results-12-3-marcus-mathers-vs-mance-warner-and-the-beast-mortos-vs-gravity-in-survival-of-the-fittest-qualifiers-dani-luna-vs-mina-shirakawa-in-an-roh-womens-tv-title-tourna/",
-      "t": "42m",
+      "t": "8h",
       "dt": "2026-12-04T14:00:19+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Tony Khan says AEW locker room paying tribute to Bronson Reed was ‘very moving’",
-      "p": "Tony Khan expressed he was moved by tributes that poured in from AEW and NJPW for Bronson Reed. During the Ring of Honor Final Battle media call, Khan addressed the tributes paid to Reed, citing...",
-      "link": "https://www.f4wonline.com/news/aew/tony-khan-says-aew-locker-room-paying-tribute-to-bronson-reed-was-very-moving/",
-      "t": "51m",
-      "dt": "2026-12-04T13:51:53+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Anthony Bowens Says The Acclaimed Nearly Reunited Former WWE Tag Team",
-      "p": "An AEW segment with The Acclaimed and Billy Gunn, nearly reunited a pair of WWE World Tag Team Champions",
-      "link": "https://www.wrestlinginc.com/2331599/aew-anthony-bowens-acclaimed-wwe-billy-chuck-reunited/",
-      "t": "1h",
-      "dt": "2026-12-04T13:30:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Tony Khan: I Hope And Pray Will Ospreay Is Back In Time For AEW Revolution",
-      "p": "Tony Khan is pulling for Will Ospreay. Ospreay stunned fans on the December 2 episode of AEW Dynamite by relinquishing the AEW World Championship due to injury. As of publish time, there is no...",
-      "link": "https://www.fightful.com/wrestling-news/tony-khan-i-hope-and-pray-will-ospreay-is-back-in-time-for-aew-revolution/",
-      "t": "1h",
-      "dt": "2026-12-04T13:20:55+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Tony Khan says Will Ospreay injury is ‘devastating’ but is grateful he was checked thoroughly",
-      "p": "Even though Tony Khan said the injury to Will Ospreay was “devastating,” he also found something to be grateful about: that Ospreay got checked thoroughly. Ospreay was forced to relinquish the AEW...",
-      "link": "https://www.f4wonline.com/news/aew/tony-khan-will-ospreay-devastating-injury-is-devastating-grateful-aew-medical/",
-      "t": "1h",
-      "dt": "2026-12-04T13:08:07+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "ROH Final Battle 2026 Preview, Start Time, How To Watch, Location (12/4)",
-      "p": "Viewership information and lineup for ROH Final Battle on December 4, 2026 ROH Final Battle (December 4, 2026) Venue: Boeing Center at Tech Port City: San Antonio, TX Time: 7 pm ET How To Watch:...",
-      "link": "https://www.fightful.com/wrestling-news/roh-final-battle-2026-preview-start-time-how-to-watch-location-12-4/",
-      "t": "2h",
-      "dt": "2026-12-04T12:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "ROH Final Battle 2026 ticket update: Show surpasses 1k distributed",
-      "p": "ROH Final Battle 2026 takes place tonight (Friday, December 4) from the Boeing Center at Tech Port in San Antonio, Texas. According to the latest update from WrestleTix, 1,018 tickets have been...",
-      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-final-battle-2026-ticket-update-1k-distributed/",
-      "t": "2h",
-      "dt": "2026-12-04T11:54:33+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "WWE considering additional events opposite AEW Revolution | For subscribers",
-      "p": "WWE is considering running additional events over WrestleMania 43 weekend. Our own Bryan Alvarez has an exclusive article available now for subscribers.",
-      "link": "https://www.f4wonline.com/news/wwe/wwe-considering-additional-events-opposite-aew-revolution-for-subscribers/",
-      "t": "2h",
-      "dt": "2026-12-04T11:44:15+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "‘We’re still all capable’ – Matt Hardy on possibly facing Adam Copeland and Christian Cage at AEW Revolution 2027",
-      "p": "It was recently confirmed that AEW Revolution 2027 would be taking place on April 10, 2027, at SoFi Stadium in Inglewood, California, and Matt Hardy has suggested a big time match for the event....",
-      "link": "https://www.f4wonline.com/news/aew/matt-hardy-adam-copeland-christian-cage-aew-revolution-2027-match/",
-      "t": "3h",
-      "dt": "2026-12-04T11:37:14+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Dynamite Winter is Coming ticket update as show surpasses 4,500 distributed",
-      "p": "AEW Dynamite Winter is Coming will be taking place on Wednesday, December 9 from Arena Monterrey in Monterrey, MX. According to the latest update from WrestleTix, there have been around 4,653...",
-      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-winter-is-coming-ticket-update-show-surpasses-4500-distributed/",
-      "t": "6h",
-      "dt": "2026-12-04T08:38:13+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/3 – The Fix Mailbag w/Todd & Wade (pt. 2 of 2): Several topics related to Bronson Reed, plus Cody’s AEW departure, Wardlow, what if HBK & Hunter jumped instead of Hall & Nash, Watts, 946, more (119 min.)",
-      "p": "SHOW SUMMARY: In this week’s The Fix Mailbag with PWTorch VIP analyst Todd Martin and host PWTorch editor Wade Keller, they answer emails from VIP members on the following topics: AEW factions and...",
-      "link": "https://www.pwtorch.com/site/2026/12/03/vip-podcast-12-3-the-fix-mailbag-w-todd-wade-pt-2-of-2-several-topics-related-to-bronson-reed-plus-codys-aew-departure-wardlow-what-if-hbk-hunter-jumped-instead-of-hall-nash/",
-      "t": "9h",
-      "dt": "2026-12-04T05:22:46+00:00"
     }
   ]
 }

@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-05T04:16:41.358993+00:00",
+  "updated": "2026-12-05T14:16:30.016465+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (5 AEW items)",
+    "Fightful": "ok (4 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (4 AEW items)",
+    "Wrestling Inc": "ok (5 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Wrestling Observer",
-      "h": "New champions crowned at ROH Final Battle 2026",
-      "p": "Adam Priest and Mina Shirakawa won ROH Television titles at Friday’s Final Battle in San Antonio. Priest pinned El Phantasmo to win the ROH Television Championship in a three-way match that also...",
-      "link": "https://www.f4wonline.com/news/ring-of-honor/new-champions-crowned-at-roh-final-battle-2026/",
-      "t": "5m",
-      "dt": "2026-12-05T04:11:20+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "Tony Khan says AEW will have presence at and around Super Bowl LXI weekend to create synergy with Revolution PPV in April",
-      "p": "AEW booker and COO Tony Khan said that AEW will have a presence in and around the Super Bowl in Los Angeles during Super Bowl LXI weekend, which takes place a couple of months before [...]",
-      "link": "https://www.pwtorch.com/site/2026/12/04/tony-khan-says-aew-will-have-presence-at-and-around-super-bowl-lxi-weekend-to-create-synergy-with-revolution-ppv-in-april/",
-      "t": "13m",
-      "dt": "2026-12-05T04:03:07+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "FREE PODCAST 12/4 – PWTorch Dailycast – All Elite Conversation Club with Dehnel & Kanner: AEW running Revolution at SoFi Stadium, Ospreay relinquishes World Title, more + Tony Khan Media Q&A (160 min.)",
-      "p": "SHOW SUMMARY: In this week’s episode of All Elite Conversation Club, PWTorch contributors Joel Dehnel and Gregg Kanner analyze the announcement and possibilities of AEW running Revolution at SoFi...",
-      "link": "https://www.pwtorch.com/site/2026/12/04/free-podcast-12-4-pwtorch-dailycast-all-elite-conversation-club-with-dehnel-kanner-aew-running-revolution-at-sofi-stadium-ospreay-relinquishes-world-title-more-tony-khan-med/",
-      "t": "14m",
-      "dt": "2026-12-05T04:02:09+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Mina Shirakawa becomes ROH Women’s Television Champion at Final Battle",
-      "p": "Mina Shirakawa became the new ROH Women’s Television Champion as she defeated Zayda Steel in the final of the tournament. The post Mina Shirakawa becomes ROH Women’s Television Champion at Final...",
-      "link": "https://www.postwrestling.com/2026/12/04/mina-shirakawa-becomes-roh-womens-television-champion-at-final-battle/",
-      "t": "22m",
-      "dt": "2026-12-05T03:54:29+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Red Velvet announces she is expecting a child, relinquishes ROH Women’s Television Title",
-      "p": "Red Velvet appeared at ROH Final Battle and announced that she was expecting a child and thus will be stepping away. The post Red Velvet announces she is expecting a child, relinquishes ROH...",
-      "link": "https://www.postwrestling.com/2026/12/04/red-velvet-announces-she-is-expecting-a-child-relinquishes-roh-womens-television-title/",
-      "t": "42m",
-      "dt": "2026-12-05T03:33:45+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "AEW owner Tony Khan says its important for executives from Skydance/Paramount+ to see Revolution in-person",
-      "p": "AEW owner and COO Tony Khan said that he is bringing Revolution to Sofi Stadium in April because it is the right time and right place. “To me, it’s the right time and the right [...]",
-      "link": "https://www.pwtorch.com/site/2026/12/04/aew-owner-tony-khan-says-its-important-for-executives-from-skydance-paramount-to-see-revolution-in-person/",
-      "t": "1h",
-      "dt": "2026-12-05T03:16:23+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Mina Shirakawa Becomes ROH Women’s World TV Champion At Final Battle 2026",
-      "p": "Mina Shirakawa comes out on top. The tournament final for the vacant ROH Women’s World Television Championship took place at the 2026 Final Battle pay-per-view. The now-former champion Red Velvet...",
-      "link": "https://www.fightful.com/wrestling-news/mina-shirakawa-becomes-roh-womens-world-tv-champion-at-final-battle-2026/",
-      "t": "1h",
-      "dt": "2026-12-05T03:16:03+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "GoFundMe Set Up To Help Support Jermaine Haley’s (Bronson Reed) Family",
-      "p": "Steph de Lander asks fans to support Jermaine Haley’s (Bronson Reed) family. On November 27, the wrestling world learned about Reed’s passing. Promotions such as WWE, AEW and TNA as well as...",
-      "link": "https://www.fightful.com/wrestling-news/gofundme-set-up-to-help-support-jermaine-haleys-bronson-reed-family/",
-      "t": "1h",
-      "dt": "2026-12-05T03:04:34+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Steve Maclin debuts in ROH at Final Battle, aligns with group",
-      "p": "Steve Maclin arrived in Ring of Honor and was introduced during Friday’s Final Battle event. The post Steve Maclin debuts in ROH at Final Battle, aligns with group appeared first on POST Wrestling...",
-      "link": "https://www.postwrestling.com/2026/12/04/steve-maclin-debuts-in-roh-at-final-battle-aligns-with-group/",
-      "t": "1h",
-      "dt": "2026-12-05T03:03:22+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Red Velvet Announces She Is Expecting Child",
-      "p": "Red Velvet makes a major announcement. It was stated that, due to injury, Red Velvet had to relinquish the ROH Women’s World Television Championship. A tournament took place to determine a new...",
-      "link": "https://www.fightful.com/wrestling-news/red-velvet-announces-she-is-expecting-child/",
-      "t": "1h",
-      "dt": "2026-12-05T03:03:14+00:00"
+      "src": "Wrestling Inc",
+      "h": "Taya Valkyrie Says AEW Should Have All-Women Pay-Per-View",
+      "p": "Former AEW/ROH star, Taya Valkyrie recently weighed in on the topic of the promotion having an all women's pay-per-view as other promotions have done.",
+      "link": "https://www.wrestlinginc.com/2331143/aew-taya-valkyrie-should-have-all-women-pay-per-view/",
+      "t": "16m",
+      "dt": "2026-12-05T14:00:00+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "Red Velvet announces pregnancy at ROH Final Battle 2026",
-      "p": "Red Velvet has a bun in the oven. The former ROH Women’s Television Champion made a surprise appearance at Final Battle on Friday in San Antonio, announcing that she’s pregnant. Velvet came out...",
-      "link": "https://www.f4wonline.com/news/ring-of-honor/red-velvet-announces-pregnancy-at-roh-final-battle-2026/",
-      "t": "1h",
-      "dt": "2026-12-05T03:02:19+00:00"
+      "h": "AEW files for ‘Sickochella’ trademark ahead of Revolution 2027",
+      "p": "AEW’s latest trademark filing relates to the big pro wrestling weekend the company is planning for April 2027. On Friday (December 4), AEW applied to trademark the term “Sickochella” for...",
+      "link": "https://www.f4wonline.com/news/aew/aew-files-for-sickochella-trademark-ahead-of-revolution-2027/",
+      "t": "33m",
+      "dt": "2026-12-05T13:43:20+00:00"
     },
     {
       "src": "Fightful",
-      "h": "Mercedes Moné Attacks AZM; Triangle Of Madness Retains Artist Of Stardom Titles At ROH Final Battle 2026",
-      "p": "Mercedes Moné attacked AZM. The Artist of Stardom Championship was on the line at the 2026 Ring of Honor Final Battle pay-per-view. Triangle of Madness (Thekla, Julia Hart & Skye Blue) put the...",
-      "link": "https://www.fightful.com/wrestling-news/mercedes-mone-attacks-azm-triangle-of-madness-retains-artist-of-stardom-titles-at-roh-final-battle-2026/",
+      "h": "AEW Collision Preview, Start Time, How To Watch, Location (12/5)",
+      "p": "Viewing information and lineup for AEW Collision on December 5, 2026 AEW Collision (December 5, 2026) Venue: Boeing Center at Tech Port City: San Antonio, TX Time: 8 pm ET Channel: TNT, HBO Max...",
+      "link": "https://www.fightful.com/wrestling-news/aew-collision-preview-start-time-how-to-watch-location-12-5/",
       "t": "1h",
-      "dt": "2026-12-05T02:55:50+00:00"
+      "dt": "2026-12-05T13:00:00+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW Collision lineup: Continental Classic matches and an AEW Women’s Championship match set for tonight’s live show",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Collision lineup: Continental Classic matches and an AEW Women’s Championship match set for tonight’s live show appeared first on Pro...",
+      "link": "https://prowrestling.net/site/2026/12/05/aew-collision-lineup-continental-classic-matches-and-an-aew-womens-championship-match-set-for-tonights-live-show/",
+      "t": "2h",
+      "dt": "2026-12-05T12:00:04+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "ROH Final Battle media scrum notes: Likely date for Supercard of Honor, Mark Davis on Bronson Reed tribute",
+      "p": "Notes from the ROH Final Battle media scrum. Tony Khan confirmed that Steve Maclin has signed with AEW and ROH and said Supercard of Honor will likely take place on April 9 during AEW Revolution...",
+      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-final-battle-media-scrum-notes-supercard-of-honor-date-mark-davis-on-bronson-reed-tribute/",
+      "t": "5h",
+      "dt": "2026-12-05T08:30:07+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Mark Davis Opens Up About Using Jermaine Haley’s ‘Tsunami’ Finisher To Win ROH World Championship",
+      "p": "Mark Davis states that he’ll always keep Jermaine Haley with him. The final two participants in the Survival of the Fittest match at the 2026 Ring of Honor Final Battle pay-per-view were Mark...",
+      "link": "https://www.fightful.com/wrestling-news/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship/",
+      "t": "7h",
+      "dt": "2026-12-05T06:51:35+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Steve Maclin Comments On His ROH Debut, Deonna Purrazzo Also Weighs In",
+      "p": "Steve Maclin officially joined ROH at ROH Final Battle, saying that he was now part of where the best wrestle. Maclin departed TNA Wrestling earlier this year, making him a free agent before now...",
+      "link": "https://www.fightful.com/wrestling-news/steve-maclin-comments-on-his-roh-debut-deonna-purrazzo-also-weighs-in/",
+      "t": "8h",
+      "dt": "2026-12-05T06:06:36+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Celebration Of Athena Reaching Four Years As ROH Women’s World Champion Set For 12/10 ROH on HonorClub",
+      "p": "A big celebration for Athena. At the 2026 Ring of Honor Final Battle pay-per-view, Athena bested Hyan to retain the ROH Women’s World Championship. Athena, Diamante, and Billie Starkz joined Tony...",
+      "link": "https://www.fightful.com/wrestling-news/celebration-of-athena-reaching-four-years-as-roh-womens-world-champion-set-for-12-10-roh-on-honorclub/",
+      "t": "8h",
+      "dt": "2026-12-05T06:01:08+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "ROH Final Battle 2026 Results: Mark Davis becomes ROH World Champion after Survival of the Fittest",
+      "p": "Mark Davis is the new ROH World Champion after winning the Survival of the Fittest main event at Final Battle. The post ROH Final Battle 2026 Results: Mark Davis becomes ROH World Champion after...",
+      "link": "https://www.postwrestling.com/2026/12/05/roh-final-battle-2026-results-mark-davis-becomes-roh-world-champion-after-survival-of-the-fittest/",
+      "t": "8h",
+      "dt": "2026-12-05T05:48:44+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "ROH Final Battle results: Vetter’s review of a Survival of the Fittest match for the ROH Championship, Athena vs. Hyan for the ROH Women’s Championship",
+      "p": "By Chris Vetter, ProWrestling.net Contributor... The post ROH Final Battle results: Vetter’s review of a Survival of the Fittest match for the ROH Championship, Athena vs. Hyan for the ROH Women’s...",
+      "link": "https://prowrestling.net/site/2026/12/04/roh-final-battle-results-vetters-review-of-a-survival-of-the-fittest-match-for-the-roh-championship-athena-vs-hyan-for-the-roh-womens-championship/",
+      "t": "8h",
+      "dt": "2026-12-05T05:37:30+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "ROH Final Battle 2026 Review: Athena vs Hyan | Bandido Defends in Survival of the Fittest",
+      "p": "Bruce Lord & Kate from MTL review ROH Final Battle 2026 w/ Athena vs. Hyan and Bandido's Survival of the Fittest title defense. The post ROH Final Battle 2026 Review: Athena vs Hyan | Bandido...",
+      "link": "https://www.postwrestling.com/2026/12/05/roh-final-battle-2026-review-live-tonight/",
+      "t": "8h",
+      "dt": "2026-12-05T05:30:54+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Mark Davis wins ROH World title at Final Battle 2026",
+      "p": "Mark Davis is the new ROH World Champion. Davis pinned Bandido to win the Survival of the Fittest match in the main event of Friday’s Final Battle in San Antonio, Texas. Bandido kicked out of the...",
+      "link": "https://www.f4wonline.com/news/ring-of-honor/mark-davis-wins-roh-world-title-at-final-battle-2026/",
+      "t": "9h",
+      "dt": "2026-12-05T05:15:21+00:00"
     }
   ]
 }

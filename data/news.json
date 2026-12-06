@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:54:15.243271+00:00",
+  "updated": "2026-12-06T13:22:02.587881+00:00",
   "count": 12,
   "sources": {
     "Fightful": "ok (6 AEW items)",
@@ -13,10 +13,50 @@
   "items": [
     {
       "src": "Wrestling Observer",
+      "h": "Young Bucks tease dream match with The New Level at AEW Revolution 2027",
+      "p": "Matt and Nick Jackson, the Young Bucks, are teasing that they could wrestle Austin Creed and Kofi (The New Level) when AEW presents Revolution at SoFi Stadium in Los Angeles on April 10, 2027. The...",
+      "link": "https://www.f4wonline.com/news/aew/young-bucks-tease-new-level-dream-match-aew-revolution-2027/",
+      "t": "18m",
+      "dt": "2026-12-06T13:03:31+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "Tony Khan says Bill Watt’s downfall as a promoter was ignoring wrestling while he was away from it",
+      "p": "Tony Khan said he learned a lot form watching Bill Watts’s Mid-South wrestling. “And part of that legacy of pro wrestling is Cowboy Bill Watts, who I think did some of the best wrestling...",
+      "link": "https://www.pwtorch.com/site/2026/12/06/tony-khan-said-bill-watts-downfall-was-ignoring-wrestling-while-he-was-away-from-it/",
+      "t": "7h",
+      "dt": "2026-12-06T06:04:11+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW Collision results (12/5): Murphy’s review of Kevin Knight vs. Nick Wayne, Jon Moxley vs. Mike Bailey, and Bandido vs. Ricochet in C2 matches, Mercedes Mone vs. AZM for the AEW Women’s Championship",
+      "p": "By Don Murphy, ProWrestling.net Contributor... The post AEW Collision results (12/5): Murphy’s review of Kevin Knight vs. Nick Wayne, Jon Moxley vs. Mike Bailey, and Bandido vs. Ricochet in C2...",
+      "link": "https://prowrestling.net/site/2026/12/05/aew-collision-results-12-5-murphys-review-of-kevin-knight-vs-nick-wayne-jon-moxley-vs-mike-bailey-and-bandido-vs-ricochet-in-c2-matches-mercedes-mone-vs-azm-for-the-aew-womens-championsh/",
+      "t": "8h",
+      "dt": "2026-12-06T05:21:05+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF discusses plans to eventually transition from wrestling to acting",
+      "p": "Already a few films into his Hollywood career, former AEW World Champion MJF recently revealed his plan to transition from wrestling to acting. Speaking to Brandon Davis ahead of Violent Night 2’s...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-discusses-plans-to-eventually-transition-from-wrestling-to-acting/",
+      "t": "8h",
+      "dt": "2026-12-06T05:15:00+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "Tony Khan says “having excellent events” is key to growing AEW business in 2027",
+      "p": "AEW president and COO Tony Khan said that the best way for AEW to grow its business in 2027 is to keep on putting on excellent events. Khan did not indicate that he had any [...]",
+      "link": "https://www.pwtorch.com/site/2026/12/05/tony-khan-says-having-excellent-events-is-key-to-growing-aew-business-in-2027/",
+      "t": "9h",
+      "dt": "2026-12-06T03:57:08+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
       "h": "AEW Continental Classic results & updated standings",
       "p": "Jon Moxley, Ricochet, and Nick Wayne picked up wins in the Continental Classic on Saturday. With Tommaso Ciampa’s withdrawal from the tournament due to injury, Moxley needed to win his match...",
       "link": "https://www.f4wonline.com/news/aew/aew-continental-classic-results-updated-standings-5/",
-      "t": "0m",
+      "t": "9h",
       "dt": "2026-12-06T03:54:01+00:00"
     },
     {
@@ -24,7 +64,7 @@
       "h": "AEW Collision Results (12/5): Nick Wayne vs. Kevin Knight, Ricochet vs. Bandido, & Speedball vs. Moxley in C2 matches, Mercedes defends the women’s title against AZM, and more",
       "p": "AEW COLLISION REPORT DECEMBER 5, 2026 SAN ANTONIO, TEX. AT BOEING CENTER AIRED ON TNT & HBO MAX REPORT BY JOSHUA WHITE, PWTORCH CONTRIBUTOR Commentators: Tony Schiavone, Nigel McGuinness, Paul...",
       "link": "https://www.pwtorch.com/site/2026/12/05/aew-collision-results-12-5-nick-wayne-vs-kevin-knight-ricochet-vs-bandido-speedball-vs-moxley-in-c2-matches-mercedes-defends-the-womens-title-against-azm-and-more/",
-      "t": "13m",
+      "t": "9h",
       "dt": "2026-12-06T03:40:44+00:00"
     },
     {
@@ -32,15 +72,23 @@
       "h": "Mercedes Moné & The Cut vs. Death Riders set for AEW Winter is Coming after Collision brawl",
       "p": "Mercedes Moné and The Cut will face the Death Riders in a 10-person “Mixed Mayhem in Mexico” match at AEW Winter is Coming. The post Mercedes Moné & The Cut vs. Death Riders set for AEW Winter is...",
       "link": "https://www.postwrestling.com/2026/12/05/mercedes-mone-the-cut-vs-death-riders-set-for-aew-winter-is-coming-after-collision-brawl/",
-      "t": "31m",
+      "t": "9h",
       "dt": "2026-12-06T03:22:40+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "AEW Collision 12/5/26 Review",
+      "p": "Kate from Montreal & Jey Lacey review AEW Collision w/ Mercedes Moné vs. AZM for the Women's World title, plus Jon Moxley vs. Speedball Mike Bailey and Bandido vs. Ricochet in the Continental...",
+      "link": "https://www.postwrestling.com/2026/12/05/aew-collision-12-5-26-review-live-1015pm-et/",
+      "t": "10h",
+      "dt": "2026-12-06T03:15:47+00:00"
     },
     {
       "src": "Wrestling Observer",
       "h": "Mixed Mayhem in Mexico match part of updated AEW Dynamite Winter is Coming lineup",
       "p": "A Mixed Mayhem in Mexico match is set for Wednesday’s Dynamite. Mercedes Mone will team with The Cut to take on the Death Riders as part of AEW’s upcoming Winter is Coming event in Monterrey. The...",
       "link": "https://www.f4wonline.com/news/aew/mixed-mayhem-in-mexico-match-part-of-updated-aew-dynamite-winter-is-coming-lineup/",
-      "t": "39m",
+      "t": "10h",
       "dt": "2026-12-06T03:15:01+00:00"
     },
     {
@@ -48,7 +96,7 @@
       "h": "Mixed Mayhem In Mexico, MJF And Kyle Fletcher Added To AEW Dynamite Winter Is Coming",
       "p": "Updated lineup for AEW Dynamite Winter is Coming. With Kyle Fletcher winning a three-way bout on the 12/2 AEW Dynamite, he has earned himself a ladder match against MJF for the AEW World...",
       "link": "https://www.fightful.com/wrestling-news/mixed-mayhem-in-mexico-mjf-and-kyle-fletcher-added-to-aew-dynamite-winter-is-coming/",
-      "t": "43m",
+      "t": "10h",
       "dt": "2026-12-06T03:10:38+00:00"
     },
     {
@@ -56,56 +104,8 @@
       "h": "AEW Continental Classic Night Six Recap",
       "p": "Night six of the AEW Continental Classic took place on the December 5 edition of AEW Collision. Jon Moxley and Speedball Mike Bailey kicked off the show in a Gold League matchup. Moxley defeated...",
       "link": "https://www.fightful.com/wrestling-news/aew-continental-classic-night-six-recap/",
-      "t": "47m",
+      "t": "10h",
       "dt": "2026-12-06T03:06:35+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Darby Allin And Steven Borden Return On 12/5 AEW Collision",
-      "p": "Darby Allin and Steven Borden are back on AEW programming. On the 12/5 AEW Collision, the Don Callis Family hosted an Adam Copeland Retirement Celebration segment. The segment saw Trent Beretta...",
-      "link": "https://www.fightful.com/wrestling-news/darby-allin-and-steven-borden-return-on-12-5-aew-collision/",
-      "t": "1h",
-      "dt": "2026-12-06T02:15:41+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Tommaso Ciampa out of AEW Continental Classic with nose injury, Gold League standings reshuffled",
-      "p": "Tommaso Ciampa has been removed from the AEW Continental Classic after suffering a nose injury, prompting a significant reshuffling of the Gold League standings. The post Tommaso Ciampa out of AEW...",
-      "link": "https://www.postwrestling.com/2026/12/05/tommaso-ciampa-out-of-aew-continental-classic-with-nose-injury-gold-league-standings-reshuffled/",
-      "t": "2h",
-      "dt": "2026-12-06T01:45:56+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Steve Maclin Has Signed Full-Time, Multi-Year Contract With AEW",
-      "p": "Steve Maclin has signed a multi-year contract with AEW. Maclin arrived at Ring of Honor during the Final Battle event and aligned himself with Dalton Castle & The Outrunners. Fightful Select...",
-      "link": "https://www.fightful.com/wrestling-news/steve-maclin-has-signed-full-time-multi-year-contract-with-aew/",
-      "t": "2h",
-      "dt": "2026-12-06T01:44:53+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Watch: FULL EPISODE: Lucha Libre AAA, December 5, 2026",
-      "p": "FULL EPISODE: Lucha Libre AAA, December 5, 2026 The post Watch: FULL EPISODE: Lucha Libre AAA, December 5, 2026 appeared first on Fightful | WWE News, AEW News, Pro Wrestling Backstage News.",
-      "link": "https://www.fightful.com/wrestling-news/watch-full-episode-lucha-libre-aaa-december-5-2026/",
-      "t": "2h",
-      "dt": "2026-12-06T01:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Paul Wight teases in-ring return at AEW Revolution 2027",
-      "p": "AEW’s Paul Wight, aka, WWE legend Big Show, recently teased his in-ring return for next year’s Revolution PPV 2027. With WWE heading to Saudi Arabia for WrestleMania 43, AEW has booked SoFi...",
-      "link": "https://www.f4wonline.com/news/aew/paul-wight-teases-in-ring-return-at-aew-revolution-2027/",
-      "t": "2h",
-      "dt": "2026-12-06T01:30:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Tommaso Ciampa Out Of AEW Continental Classic Due To Injury",
-      "p": "Tommaso Ciampa isn’t medically cleared to wrestle. The 12/5 edition of AEW Collision began with the commentary team announcing that Tommaso Ciampa isn’t medically cleared to continue in the...",
-      "link": "https://www.fightful.com/wrestling-news/tommaso-ciampa-unable-to-compete-in-aew-continental-classic-after-injury/",
-      "t": "2h",
-      "dt": "2026-12-06T01:23:03+00:00"
     }
   ]
 }

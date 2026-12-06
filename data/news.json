@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T17:56:10.790277+00:00",
+  "updated": "2026-12-06T21:48:46.833322+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (0 AEW items)",
+    "Fightful": "ok (3 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -12,100 +12,100 @@
   },
   "items": [
     {
+      "src": "Wrestling Observer",
+      "h": "Update on Tommaso Ciampa’s AEW injury status | For subscribers",
+      "p": "Our own Bryan Alvarez has an update on Tommaso Ciampa’s injury situation following his withdrawal from the AEW Continental Classic.",
+      "link": "https://www.f4wonline.com/news/aew/update-tommaso-ciampa-aew-injury-status/",
+      "t": "9m",
+      "dt": "2026-12-06T21:39:07+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "MJF Recalls Meeting John Cena For The First Time While Doing Extra Work For WWE, Cena Commenting On His Outfit",
+      "p": "MJF recalls meeting John Cena for the first time. One of the people MJF grew up idolizing was John Cena. He’s previously called Cena his “first love” and a “great human being.” Speaking with...",
+      "link": "https://www.fightful.com/wrestling-news/mjf-recalls-meeting-john-cena-for-the-first-time-while-doing-extra-work-for-wwe-cena-commenting-on-his-outfit/",
+      "t": "49m",
+      "dt": "2026-12-06T20:58:49+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Tony Khan Offers More Detail On Will Ospreay Relinquishing Title Due To Injury",
+      "p": "AEW President Tony Khan offers more details on the recent events surrounding the AEW World Championship.",
+      "link": "https://www.wrestlinginc.com/2337374/aew-tony-khan-will-ospreay-offers-more-detail-relinquishing-title-injury/",
+      "t": "1h",
+      "dt": "2026-12-06T20:46:12+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Defy Wrestling Added To GCW The Collective",
+      "p": "Another promotion is heading to The Collective. Game Changer Wrestling announced that next year’s Collective will take place from April 9 to April 11 next year during AEW Revolution week in Los...",
+      "link": "https://www.fightful.com/wrestling-news/defy-wrestling-added-to-gcw-the-collective/",
+      "t": "1h",
+      "dt": "2026-12-06T20:25:03+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Mick Foley Has Retirement Plan In Mind",
+      "p": "AEW personality Mick Foley has a plan for retirement at the age of 65, just a few years from now.",
+      "link": "https://www.wrestlinginc.com/2336459/aew-mick-foley-retirement-plan-mind/",
+      "t": "1h",
+      "dt": "2026-12-06T20:00:00+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "12/06 Pruett’s AEW Collision audio review: Kevin Knight vs. Nick Wayne, Bandido vs. Ricochet, and Jon Moxley vs. Mike Bailey in C2 matches, Mercedes Mone vs. AZM for the AEW Women’s Championship",
+      "p": "By Will Pruett, ProWrestling.net Co-Senior... The post 12/06 Pruett’s AEW Collision audio review: Kevin Knight vs. Nick Wayne, Bandido vs. Ricochet, and Jon Moxley vs. Mike Bailey in C2 matches,...",
+      "link": "https://prowrestling.net/site/2026/12/06/12-06-pruetts-aew-collision-audio-review-kevin-knight-vs-nick-wayne-bandido-vs-ricochet-and-jon-moxley-vs-mike-bailey-in-c2-matches-mercedes-mone-vs-azm-for-the-aew-womens-championship/",
+      "t": "2h",
+      "dt": "2026-12-06T18:52:39+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "Tommaso Ciampa says nose broken in three places, surgery expected in days",
+      "p": "Tommaso Ciampa says his nose was broken in three places during his match with Jon Moxley and will require surgery. The post Tommaso Ciampa says nose broken in three places, surgery expected in...",
+      "link": "https://www.postwrestling.com/2026/12/06/tommaso-ciampa-says-nose-broken-in-three-places-surgery-expected-in-days/",
+      "t": "3h",
+      "dt": "2026-12-06T18:38:36+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Mercedes Mone Retains AEW Women's Title On Collision",
+      "p": "Mercedes Mone marks the fifth successful title defense of her AEW Women's World Championship reign with a win over AZM on \"Collision.\"",
+      "link": "https://www.wrestlinginc.com/2337334/mercedes-mone-retains-aew-womens-title-collision/",
+      "t": "3h",
+      "dt": "2026-12-06T18:31:56+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Tommaso Ciampa Says He Broke His Nose In Three Different Places, Expects Surgery",
+      "p": "Tommaso Ciampa provides an update on his injury. On the 12/5 edition of AEW Collision, the promotion announced that Tommaso Ciampa is out of the Continental Classic tournament due to an injury he...",
+      "link": "https://www.fightful.com/wrestling-news/tommaso-ciampa-says-he-broke-his-nose-in-three-different-places-set-for-surgery/",
+      "t": "3h",
+      "dt": "2026-12-06T18:03:42+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Tommaso Ciampa reveals nose is broken in three places, expects to undergo surgery",
+      "p": "Tommaso Ciampa’s nose is broken in multiple places. AEW announced on Saturday’s episode of Collision that Ciampa will have to withdraw from the Continental Classic after suffering a broken nose in...",
+      "link": "https://www.f4wonline.com/news/aew/tommaso-ciampa-reveals-nose-is-broken-in-three-places-expects-to-undergo-surgery/",
+      "t": "3h",
+      "dt": "2026-12-06T17:59:49+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW Continental Classic 2026 Update: Night 6 - Collision 12/5",
+      "p": "Three matches and a major injury on \"AEW Collision\" saw big changes in the AEW Continental Classic 2026 standings.",
+      "link": "https://www.wrestlinginc.com/2337322/aew-continental-classic-2026-update-night-6-collision-december-5/",
+      "t": "3h",
+      "dt": "2026-12-06T17:57:49+00:00"
+    },
+    {
       "src": "Wrestling Inc",
       "h": "Update On Steve Maclin's AEW Contract",
       "p": "A new report shares contract details on the newest arrival to the AEW-ROH family: former TNA World Champion Steve Maclin.",
       "link": "https://www.wrestlinginc.com/2337316/update-steve-maclin-aew-contract/",
-      "t": "18m",
+      "t": "4h",
       "dt": "2026-12-06T17:37:11+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW posts backstage comments from Ricochet, Bandido and Mike Bailey following Collision",
-      "p": "AEW posted backstage comments from Mike Bailey, Bandido and Ricochet following AEW Collision on Saturday from the Boeing Center at Tech Port in San Antonio, Texas. Ricochet defeated Bandido on the...",
-      "link": "https://www.f4wonline.com/news/aew/aew-collision-backstage-comments-ricochet-bandido-mike-bailey/",
-      "t": "1h",
-      "dt": "2026-12-06T16:56:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "ROH TV spoilers from San Antonio, Texas",
-      "p": "Several matches for Ring of Honor were taped on Saturday night at the Boeing Center at Tech Port in San Antonio, Texas. AEW presented Collision from the venue on Saturday night, one night after...",
-      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-tv-spoilers-from-san-antonio-texas-december-5-2026/",
-      "t": "1h",
-      "dt": "2026-12-06T16:41:19+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Tommaso Ciampa Injured, Out Of AEW Continental Classic",
-      "p": "The AEW Continental Classic 2026 has claimed another victim as Tommaso Ciampa has withdrawn due to a broken nose.",
-      "link": "https://www.wrestlinginc.com/2337298/tommaso-ciampa-injured-out-aew-continental-classic/",
-      "t": "2h",
-      "dt": "2026-12-06T15:50:22+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Mina Shirakawa Claims ROH Women's World Television Championship At Final Battle 2026",
-      "p": "Mina Shirakawa went to war with Zayda Steel at Ring of Honor Final Battle to determine a new Women's Television Champion.",
-      "link": "https://www.wrestlinginc.com/2337287/roh-final-battle-2026-mina-shirakawa-womens-television-championship/",
-      "t": "2h",
-      "dt": "2026-12-06T15:20:14+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Tony Khan says Ilja Dragunov approached him about joining AEW",
-      "p": "Tony Khan says Ilja Dragunov had approached him about joining AEW. Speaking on the recent episode of TMZ’s Inside the Ring, Khan shared that Dragunov wanted to join AEW and approached him about...",
-      "link": "https://www.f4wonline.com/news/aew/tony-khan-says-ilja-dragunov-approached-him-about-joining-aew/",
-      "t": "3h",
-      "dt": "2026-12-06T14:50:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Adam Priest Wins ROH Men's World Television Championship At Final Battle 2026",
-      "p": "ROH Final Battle 2026 kicked off with Adam Priest becoming the new ROH World Television Champion, with a little bit of help from Lio Rush.",
-      "link": "https://www.wrestlinginc.com/2337267/roh-final-battle-2026-adam-priest-mens-world-television-championship/",
-      "t": "3h",
-      "dt": "2026-12-06T14:40:10+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Zayda Steel Believes The Industry Would Benefit From Old-School Mentality",
-      "p": "AEW's Zayda Steel thinks that a lot of the wrestling industry has come up through the ranks without being toughened up.",
-      "link": "https://www.wrestlinginc.com/2335594/aew-zayda-steel-believes-industry-benefit-old-school-mentality-wrestlers-court/",
-      "t": "3h",
-      "dt": "2026-12-06T14:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "WOR: AEW Revolution at SoFi, more on Bronson Reed",
-      "p": "Dave Meltzer and I are back on Wrestling Observer Radio discussing the major stories from Friday’s issue of the Wrestling Observer Newsletter. We talked about the following: Click here to listen...",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-aew-revolution-at-sofi-more-on-bronson-reed/",
-      "t": "4h",
-      "dt": "2026-12-06T13:25:50+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Young Bucks tease dream match with The New Level at AEW Revolution 2027",
-      "p": "Matt and Nick Jackson, the Young Bucks, are teasing that they could wrestle Austin Creed and Kofi (The New Level) when AEW presents Revolution at SoFi Stadium in Los Angeles on April 10, 2027. The...",
-      "link": "https://www.f4wonline.com/news/aew/young-bucks-tease-new-level-dream-match-aew-revolution-2027/",
-      "t": "4h",
-      "dt": "2026-12-06T13:03:31+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "Tony Khan says Bill Watt’s downfall as a promoter was ignoring wrestling while he was away from it",
-      "p": "Tony Khan said he learned a lot form watching Bill Watts’s Mid-South wrestling. “And part of that legacy of pro wrestling is Cowboy Bill Watts, who I think did some of the best wrestling...",
-      "link": "https://www.pwtorch.com/site/2026/12/06/tony-khan-said-bill-watts-downfall-was-ignoring-wrestling-while-he-was-away-from-it/",
-      "t": "11h",
-      "dt": "2026-12-06T06:04:11+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Collision results (12/5): Murphy’s review of Kevin Knight vs. Nick Wayne, Jon Moxley vs. Mike Bailey, and Bandido vs. Ricochet in C2 matches, Mercedes Mone vs. AZM for the AEW Women’s Championship",
-      "p": "By Don Murphy, ProWrestling.net Contributor... The post AEW Collision results (12/5): Murphy’s review of Kevin Knight vs. Nick Wayne, Jon Moxley vs. Mike Bailey, and Bandido vs. Ricochet in C2...",
-      "link": "https://prowrestling.net/site/2026/12/05/aew-collision-results-12-5-murphys-review-of-kevin-knight-vs-nick-wayne-jon-moxley-vs-mike-bailey-and-bandido-vs-ricochet-in-c2-matches-mercedes-mone-vs-azm-for-the-aew-womens-championsh/",
-      "t": "12h",
-      "dt": "2026-12-06T05:21:05+00:00"
     }
   ]
 }

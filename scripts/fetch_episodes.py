@@ -371,6 +371,11 @@ def main():
         target["spotify_episode_id"] = spotify["episode_id"]
 
     uniquify_slugs(episodes)
+    # Slugs are already assigned. Copy fixes must not run before that, or a
+    # title change (F— ICE -> F*ck ICE) would rebuild the URL.
+    from generate_pages import fix_episode_numbers, normalize_episode_fields
+    fix_episode_numbers(episodes)
+    normalize_episode_fields(episodes)
 
     payload = {
         "updated": datetime.now(timezone.utc).isoformat(),

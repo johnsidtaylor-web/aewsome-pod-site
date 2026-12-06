@@ -80,6 +80,201 @@ def esc(s):
     return html.escape(str(s or ""), quote=True)
 
 
+# Feed copy uses em dashes. Public pages use a comma, colon, period, or parentheses.
+# " - " is only for a title that is separating a name from a subtitle.
+_EM_DASH = re.compile(r"(?:—|&mdash;|&#8212;|&#x2014;)", re.I)
+
+# These episodes repeat a number that show notes also use. The replacement is the
+# unused number that sits between the dated neighbors (see fix_episode_numbers).
+EPISODE_NUMBER_FIXES = {
+    "continental-classic-confrontations": 211,  # 2025-11-28, between 210 (11-26) and 212 (12-12)
+    "sac-town-chain-hangings-cowboy-ultimatums-willows-world": 221,  # 2026-02-20, between 220 and 222
+    "coffin-drops-false-idols-a-two-minute-miracle": 228,  # 2026-04-17, between 227 and 229
+    "the-many-opponents-of-darby-allin": 229,  # 2026-04-24, between 228 and 230
+}
+
+_STATED_EP_NUM = re.compile(r"\b(episode|ep\.?)\s+#?\s*(\d{1,4})\b", re.I)
+
+
+def fix_episode_numbers(episodes):
+    """Give each duplicated episode the number its publish date occupies.
+
+    Slugs are left alone so existing URLs stay valid. Episode 76 stays
+    duplicated: the title sequence has no unused number between 75 and 77,
+    and the feed's itunes:episode values there are not usable.
+    """
+    for ep in episodes:
+        correct = EPISODE_NUMBER_FIXES.get(ep.get("slug") or "")
+        if not correct:
+            continue
+        stated = ep.get("num")
+        try:
+            stated_n = int(stated) if stated is not None else None
+        except (TypeError, ValueError):
+            stated_n = None
+        ep["num"] = correct
+        if stated_n is None or stated_n == correct:
+            continue
+
+        def repl(m, old=stated_n, new=correct):
+            if int(m.group(2)) != old:
+                return m.group(0)
+            return f"{m.group(1)} {new}"
+
+        for field in ("title", "blurb", "blurb_full"):
+            val = ep.get(field)
+            if val:
+                ep[field] = _STATED_EP_NUM.sub(repl, val)
+
+
+def _cap_first(text):
+    if text and text[0].isalpha() and text[0].islower():
+        return text[0].upper() + text[1:]
+    return text
+
+
+def _word_of(text):
+    m = re.match(r"[A-Za-z0-9'’*-]+", text or "")
+    if not m:
+        return ""
+    return m.group(0).replace("’", "'").replace("‘", "'").casefold()
+
+
+def _dash_join(left, right):
+    """Choose punctuation for one remaining em dash and return (left+punct, rest)."""
+    left_clean = left.rstrip()
+    right = right.lstrip()
+    if not right:
+        return left_clean, ""
+    word = _word_of(right)
+    low = right.replace("’", "'").replace("‘", "'").casefold()
+    left_end = left_clean.casefold()
+
+    def comma():
+        return left_clean + ", ", right
+
+    def colon():
+        return left_clean + ": ", right
+
+    def period():
+        return left_clean + ". ", _cap_first(right)
+
+    def aside_word():
+        # "shut the champ up—temporarily." -> "shut the champ up (temporarily)."
+        m = re.match(r"([A-Za-z'’]+)", right)
+        token = m.group(1) if m else right
+        return left_clean + " (" + token + ")", right[len(token):]
+
+    if low.startswith("just another") or low.startswith("only on"):
+        return period()
+    if word in {"temporarily"}:
+        return aside_word()
+    if word == "classic":
+        return period()
+    if word == "this":
+        if low.startswith("this is") or low.startswith("this one's"):
+            return period()
+        return comma()
+    if word in {
+        "don't", "didn't", "check", "subscribe", "tune", "rate", "expect", "what",
+    } or low.startswith("no stone"):
+        return period()
+    if word == "unlike":
+        return period()
+    if left_end.endswith("yes"):
+        return comma()
+    if word in {
+        "and", "or", "plus", "so", "where", "with", "before", "whether",
+        "because", "though", "measured", "served", "not", "both", "returning",
+        "yes", "only",
+    }:
+        return comma()
+    # "is back: Diana Prince..." introduces the hosts. "hold back. Perfect..." does not.
+    if left_end.endswith("back") and right[:1].isupper():
+        return colon()
+    if left_end.endswith("back"):
+        return period()
+    if word in {"from", "big", "self-sabotaging", "a", "anarchy"}:
+        return colon()
+    if right[0].islower():
+        return comma()
+    # A capital that opens a list or a name we are introducing.
+    head = right[:120]
+    if "," in head.split(".")[0] and word in {
+        "michael", "darby", "house", "christian", "episode", "diana", "big",
+    }:
+        return colon()
+    if word in {"michael", "darby", "house", "episode"}:
+        return colon()
+    return period()
+
+
+_ABBREV = ("Jr.", "Sr.", "Dr.", "Mr.", "Mrs.", "Ms.", "St.", "vs.", "U.S.", "a.m.", "p.m.", "i.e.", "e.g.")
+
+
+def _aside_is_one_sentence(inner):
+    """True when the text between two em dashes does not cross a sentence."""
+    scrub = inner
+    for abbr in _ABBREV:
+        scrub = scrub.replace(abbr, abbr[:-1])
+    return re.search(r"[.!?]\s", scrub) is None
+
+
+def _replace_em_dash_asides(text):
+    """Turn 'the gang—Diana, Johnny, and Gringo—heads' into parentheses.
+
+    Only the next dash counts, and only when what follows it continues the
+    sentence in lowercase. A period between the dashes means they are separate.
+    """
+    idxs = [i for i, ch in enumerate(text) if ch == "—"]
+    if len(idxs) < 2:
+        return text
+    used = set()
+    spans = []
+    for n, i in enumerate(idxs):
+        if n in used or n + 1 >= len(idxs):
+            continue
+        j = idxs[n + 1]
+        inner = text[i + 1:j]
+        after = text[j + 1:]
+        if re.match(r"\s*[a-z]", after) and _aside_is_one_sentence(inner) and len(inner) <= 500:
+            spans.append((i, j + 1, " (" + inner.strip() + ") "))
+            used.add(n)
+            used.add(n + 1)
+    for start, end, repl in reversed(spans):
+        text = text[:start] + repl + text[end:]
+    return text
+
+
+def normalize_public_copy(text):
+    """Replace em dashes in public copy. Idempotent once none remain."""
+    if not text or not _EM_DASH.search(text):
+        return text
+    s = _EM_DASH.sub("—", str(text))
+    # Censor, matching the site's other titles (F*ck, Sh*t). The dash is not punctuation.
+    s = re.sub(r"F—(?=\s*ICE\b)", "F*ck", s)
+    s = _replace_em_dash_asides(s)
+    out = []
+    while "—" in s:
+        i = s.index("—")
+        joined, rest = _dash_join(s[:i], s[i + 1:])
+        out.append(joined)
+        s = rest
+    out.append(s)
+    result = "".join(out)
+    result = re.sub(r" {2,}", " ", result)
+    result = re.sub(r" +\n", "\n", result)
+    return result
+
+
+def normalize_episode_fields(episodes):
+    for ep in episodes:
+        for field in ("title", "blurb", "blurb_full"):
+            val = ep.get(field)
+            if val:
+                ep[field] = normalize_public_copy(val)
+
+
 def apple_url(ep):
     tid = ep.get("apple_track_id")
     if not tid:
@@ -205,7 +400,7 @@ def write_episode_page(ep, out_dir: Path):
     title_tag = f"{title}{f' ({num_label})' if num else ''} | The AEW-some Pod"
     desc = (ep.get("blurb_full") or ep.get("blurb") or "").strip()
     if not desc:
-        desc = f"{title} — an episode of the AEW-some Pod, an All Elite Wrestling podcast hosted by Johnny Taylor, Diana Prince, and Gringo Fantastico."
+        desc = f"{title}, an episode of the AEW-some Pod, an All Elite Wrestling podcast hosted by Johnny Taylor, Diana Prince, and Gringo Fantastico."
     if len(desc) > 160:
         meta_desc = desc[:157].rsplit(" ", 1)[0] + "..."
     else:
@@ -252,12 +447,12 @@ def write_episode_page(ep, out_dir: Path):
 <meta property="og:image" content="{img}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The AEW-some Pod logo — an All Elite Wrestling podcast">
+<meta property="og:image:alt" content="The AEW-some Pod logo, an All Elite Wrestling podcast">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title_tag)}">
 <meta name="twitter:description" content="{esc(meta_desc)}">
 <meta name="twitter:image" content="{img}">
-<meta name="twitter:image:alt" content="The AEW-some Pod logo — an All Elite Wrestling podcast">
+<meta name="twitter:image:alt" content="The AEW-some Pod logo, an All Elite Wrestling podcast">
 <script type="application/ld+json">
 {json.dumps(ep_ld, indent=2, ensure_ascii=False)}
 </script>
@@ -374,6 +569,8 @@ def prune_episode_dirs(out_dir: Path, keep_slugs: set[str]):
 
 def generate(payload: dict):
     episodes = payload.get("episodes") or []
+    fix_episode_numbers(episodes)
+    normalize_episode_fields(episodes)
     out_dir = ROOT / "episodes"
     out_dir.mkdir(parents=True, exist_ok=True)
     written = 0

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-07T03:24:18.404905+00:00",
+  "updated": "2026-12-07T15:08:15.597793+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (3 AEW items)",
+    "Fightful": "ok (2 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -12,11 +12,75 @@
   },
   "items": [
     {
+      "src": "Fightful",
+      "h": "Santino Marella Reflects On Making His Pro Wrestling Debut On The Same Day As Owen Hart’s Passing",
+      "p": "Santino Marella reflects on making his pro wrestling debut on the same day as Owen Hart’s passing and how that felt for him. Marella is a pro wrestling veteran of over 25 years and while he would...",
+      "link": "https://www.fightful.com/wrestling-news/santino-marella-reflects-on-making-his-pro-wrestling-debut-on-the-same-day-as-owen-harts-passing/",
+      "t": "17m",
+      "dt": "2026-12-07T14:50:20+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW Dynamite preview: The Winter is Coming edition",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite preview: The Winter is Coming edition appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/07/aew-dynamite-preview-the-winter-is-coming-edition-4/",
+      "t": "52m",
+      "dt": "2026-12-07T14:15:35+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW bringing popular match format to The Onion Holiday Bowl",
+      "p": "Following the surprise announcement that AEW would be participiating in a holiday bowl game comes exactly what they are doing: a familiar match for longtime fans. Announced via a podcast...",
+      "link": "https://www.f4wonline.com/news/aew/aew-onion-holiday-bowl-stadium-stampede/",
+      "t": "54m",
+      "dt": "2026-12-07T14:13:37+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Onion CEO Says AEW Will Do Stadium Stampede Match At Holiday Bowl",
+      "p": "On December 3, it was announced that there would be an Onion and AEW crossover for the Onion Holiday Bowl, which will take place on December 28. The Onion, a satirical news website, is the sponsor...",
+      "link": "https://www.fightful.com/wrestling-news/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl/",
+      "t": "2h",
+      "dt": "2026-12-07T13:02:42+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Bryan Alvarez’s AEW Collision December 5 report for subscribers",
+      "p": "Bryan Alvarez’s report on the December 5 edition of AEW Collision is now available for subscribers.",
+      "link": "https://www.f4wonline.com/news/aew/bryan-alvarezs-aew-collision-december-5-report-for-subscribers/",
+      "t": "2h",
+      "dt": "2026-12-07T12:32:15+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "FREE PODCAST 12/6 – WKPWP AEW Dynamite Post-Show – 5 Yrs Ago: MJF cheered and CM Punk booed, Dynamite Diamond Battle Royale, Dante double-crosses Team Taz, on-site report (137 min.)",
+      "p": "SHOW SUMMARY: In this week’s 5 Yrs Ago Flashback episode of the Wade Keller Pro Wrestling Post-show (12-8-2021), PWTorch.com contributor Patrick Moynahan to review AEW Dynamite with live callers,...",
+      "link": "https://www.pwtorch.com/site/2026/12/06/free-podcast-12-6-wkpwp-aew-dynamite-post-show-5-yrs-ago-mjf-cheered-and-cm-punk-booed-dynamite-diamond-battle-royale-dante-double-crosses-team-taz-on-site-report-137-min/",
+      "t": "10h",
+      "dt": "2026-12-07T05:00:25+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "Tony Khan reveals AEW paid tribute to Bronson Reed on Dynamite due to so many wrestlers on the roster having a connection to him",
+      "p": "AEW COO and booker Tony Khan said he paid tribute to the late Bronson Reed (Jermaine Haley) even though he didn’t know him personally on Dynamite because so many people in the AEW locker room [...]",
+      "link": "https://www.pwtorch.com/site/2026/12/06/tony-khan-reveals-aew-paid-tribute-to-bronson-reed-on-dynamite-due-to-so-many-wrestlers-on-the-roster-having-a-connection-to-him/",
+      "t": "10h",
+      "dt": "2026-12-07T04:48:01+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "VIP PODCAST 12/6 – Can They Coexist: Adam Kidd & Josh White discuss Bronson Reed follow-up, AEW’s stadium show announcement, Ospreay vacating World Title, more (147 min.)",
+      "p": "SHOW SUMMARY: In the current events PWTorch VIP podcast “Can They Coexist,” Adam Kidd and Josh White take a look at the week that was in professional wrestling. This week, Josh and Adam discussed...",
+      "link": "https://www.pwtorch.com/site/2026/12/06/vip-podcast-12-6-can-they-coexist-adam-kidd-josh-white-discuss-bronson-reed-follow-up-aews-stadium-show-announcement-ospreay-vacating-world-title-more-min/",
+      "t": "10h",
+      "dt": "2026-12-07T04:09:44+00:00"
+    },
+    {
       "src": "Wrestling Observer",
       "h": "Young Bucks share their thoughts on what makes a good match",
       "p": "The Young Bucks say they put more stock in how a live crowd reacts than in how a clip plays online. Asked what makes a good wrestling match on TMZ’s Inside the Ring, Matt Jackson pointed to clips...",
       "link": "https://www.f4wonline.com/news/aew/young-bucks-share-their-thoughts-on-what-makes-a-good-match/",
-      "t": "46m",
+      "t": "12h",
       "dt": "2026-12-07T02:37:57+00:00"
     },
     {
@@ -24,39 +88,15 @@
       "h": "Will Ospreay ‘very unlikely’ for Wrestle Kingdom 21, plan for checkups",
       "p": "With Will Ospreay out of AEW for the foreseeable future with a concussion suffered at November’s Full Gear comes another date he will likely have to miss: January’s Wrestle Kingdom 21 for NJPW. On...",
       "link": "https://www.f4wonline.com/news/new-japan/will-ospreay-very-unlikely-for-wrestle-kingdom-plan-for-checkups/",
-      "t": "52m",
+      "t": "12h",
       "dt": "2026-12-07T02:31:54+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "MJF Names His Top Five Jewish Holiday Foods",
-      "p": "Maxwell Jacob Friedman reveals his top five Jewish holiday foods. MJF has shared his opinions about numerous things over the years. He even calls himself the greatest Jewish wrestler of all time,...",
-      "link": "https://www.fightful.com/wrestling-news/mjf-names-his-top-five-jewish-holiday-foods/",
-      "t": "59m",
-      "dt": "2026-12-07T02:24:48+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "AEW Had Been Hopeful Will Ospreay Would Be Cleared For AEW Worlds End",
-      "p": "More details on Will Ospreay. On the 12/2 AEW Dynamite, Will Ospreay announced that he would have to relinquish the AEW World Championship as he wasn’t medically cleared. Ospreay had been...",
-      "link": "https://www.fightful.com/wrestling-news/aew-had-been-hopeful-will-ospreay-would-be-cleared-for-aew-worlds-end/",
-      "t": "1h",
-      "dt": "2026-12-07T02:01:09+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Stokely Hathaway Pushed To Work With The Kasper Brothers",
-      "p": "Details on Stokely Hathaway and The Kasper Brothers working in AEW. During the AEW Full Gear pay-per-view, The Kasper Brothers (Jacob Kasper & Drew Kasper) made their AEW debut. They wrestled...",
-      "link": "https://www.fightful.com/wrestling-news/stokely-hathaway-pushed-to-work-with-the-kasper-brothers/",
-      "t": "1h",
-      "dt": "2026-12-07T01:43:46+00:00"
     },
     {
       "src": "Wrestling Inc",
       "h": "Dave Meltzer Speculates On Venue For AEW All In 2027",
       "p": "There might be two AEW stadium shows in 2027, with Dave Meltzer speculating where All In could take place next year.",
       "link": "https://www.wrestlinginc.com/2337397/aew-all-in-2027-dave-meltzer-speculates-venue-rogers-centre-toronto-ontario-canada/",
-      "t": "2h",
+      "t": "13h",
       "dt": "2026-12-07T01:22:55+00:00"
     },
     {
@@ -64,48 +104,8 @@
       "h": "DEFY Wrestling joins GCW’s The Collective during AEW Revolution week",
       "p": "DEFY Wrestling is headed to GCW’s The Collective. The Seattle-based promotion announced Sunday that it will run a show on Friday, April 9, 2027 at the Ukrainian Cultural Center in Los Angeles....",
       "link": "https://www.f4wonline.com/news/other-wrestling/defy-wrestling-joins-gcws-the-collective-during-aew-revolution-week/",
-      "t": "2h",
+      "t": "14h",
       "dt": "2026-12-07T00:54:21+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Collision TV ratings for Thanksgiving episode",
-      "p": "On a different night and on a huge American holiday, especially for watching the NFL, AEW Collision TV ratings saw a significant drop for their Thanksgiving episode. The two-hour taped show on TNT...",
-      "link": "https://www.f4wonline.com/news/aew/aew-collision-tv-ratings-thanksgiving-2026/",
-      "t": "5h",
-      "dt": "2026-12-06T21:49:40+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Tommaso Ciampa Provides Update After C2-Ending Injury",
-      "p": "AEW's Tommaso Ciampa provided more details on his nose injury, which took his Continental Classic journey to a screeching halt.",
-      "link": "https://www.wrestlinginc.com/2337378/aew-tommaso-ciampa-provides-update-c2-ending-injury/",
-      "t": "5h",
-      "dt": "2026-12-06T21:43:39+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Update on Tommaso Ciampa’s AEW injury status | For subscribers",
-      "p": "Our own Bryan Alvarez has an update on Tommaso Ciampa’s injury situation following his withdrawal from the AEW Continental Classic.",
-      "link": "https://www.f4wonline.com/news/aew/update-tommaso-ciampa-aew-injury-status/",
-      "t": "5h",
-      "dt": "2026-12-06T21:39:07+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Kofi & Austin Creed Recall Desire To Break Stereotypes With New Day In WWE",
-      "p": "Before they were The New Level, Austin Creed and Kofi tried to break stereotypes in WWE.",
-      "link": "https://www.wrestlinginc.com/2334900/aew-wwe-kofi-austin-creed-new-day-desire-break-stereotypes/",
-      "t": "6h",
-      "dt": "2026-12-06T21:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Tony Khan Offers More Detail On Will Ospreay Relinquishing Title Due To Injury",
-      "p": "AEW President Tony Khan offers more details on the recent events surrounding the AEW World Championship.",
-      "link": "https://www.wrestlinginc.com/2337374/aew-tony-khan-will-ospreay-offers-more-detail-relinquishing-title-injury/",
-      "t": "6h",
-      "dt": "2026-12-06T20:46:12+00:00"
     }
   ]
 }

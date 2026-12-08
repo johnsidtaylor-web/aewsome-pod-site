@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-07T15:08:15.597793+00:00",
+  "updated": "2026-12-08T04:18:29.076055+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (2 AEW items)",
+    "Fightful": "ok (1 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (6 AEW items)",
+    "POST Wrestling": "ok (5 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (6 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Fightful",
-      "h": "Santino Marella Reflects On Making His Pro Wrestling Debut On The Same Day As Owen Hart’s Passing",
-      "p": "Santino Marella reflects on making his pro wrestling debut on the same day as Owen Hart’s passing and how that felt for him. Marella is a pro wrestling veteran of over 25 years and while he would...",
-      "link": "https://www.fightful.com/wrestling-news/santino-marella-reflects-on-making-his-pro-wrestling-debut-on-the-same-day-as-owen-harts-passing/",
-      "t": "17m",
-      "dt": "2026-12-07T14:50:20+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Dynamite preview: The Winter is Coming edition",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite preview: The Winter is Coming edition appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/07/aew-dynamite-preview-the-winter-is-coming-edition-4/",
-      "t": "52m",
-      "dt": "2026-12-07T14:15:35+00:00"
-    },
-    {
       "src": "Wrestling Observer",
-      "h": "AEW bringing popular match format to The Onion Holiday Bowl",
-      "p": "Following the surprise announcement that AEW would be participiating in a holiday bowl game comes exactly what they are doing: a familiar match for longtime fans. Announced via a podcast...",
-      "link": "https://www.f4wonline.com/news/aew/aew-onion-holiday-bowl-stadium-stampede/",
-      "t": "54m",
-      "dt": "2026-12-07T14:13:37+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Onion CEO Says AEW Will Do Stadium Stampede Match At Holiday Bowl",
-      "p": "On December 3, it was announced that there would be an Onion and AEW crossover for the Onion Holiday Bowl, which will take place on December 28. The Onion, a satirical news website, is the sponsor...",
-      "link": "https://www.fightful.com/wrestling-news/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl/",
-      "t": "2h",
-      "dt": "2026-12-07T13:02:42+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Bryan Alvarez’s AEW Collision December 5 report for subscribers",
-      "p": "Bryan Alvarez’s report on the December 5 edition of AEW Collision is now available for subscribers.",
-      "link": "https://www.f4wonline.com/news/aew/bryan-alvarezs-aew-collision-december-5-report-for-subscribers/",
-      "t": "2h",
-      "dt": "2026-12-07T12:32:15+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "FREE PODCAST 12/6 – WKPWP AEW Dynamite Post-Show – 5 Yrs Ago: MJF cheered and CM Punk booed, Dynamite Diamond Battle Royale, Dante double-crosses Team Taz, on-site report (137 min.)",
-      "p": "SHOW SUMMARY: In this week’s 5 Yrs Ago Flashback episode of the Wade Keller Pro Wrestling Post-show (12-8-2021), PWTorch.com contributor Patrick Moynahan to review AEW Dynamite with live callers,...",
-      "link": "https://www.pwtorch.com/site/2026/12/06/free-podcast-12-6-wkpwp-aew-dynamite-post-show-5-yrs-ago-mjf-cheered-and-cm-punk-booed-dynamite-diamond-battle-royale-dante-double-crosses-team-taz-on-site-report-137-min/",
-      "t": "10h",
-      "dt": "2026-12-07T05:00:25+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "Tony Khan reveals AEW paid tribute to Bronson Reed on Dynamite due to so many wrestlers on the roster having a connection to him",
-      "p": "AEW COO and booker Tony Khan said he paid tribute to the late Bronson Reed (Jermaine Haley) even though he didn’t know him personally on Dynamite because so many people in the AEW locker room [...]",
-      "link": "https://www.pwtorch.com/site/2026/12/06/tony-khan-reveals-aew-paid-tribute-to-bronson-reed-on-dynamite-due-to-so-many-wrestlers-on-the-roster-having-a-connection-to-him/",
-      "t": "10h",
-      "dt": "2026-12-07T04:48:01+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/6 – Can They Coexist: Adam Kidd & Josh White discuss Bronson Reed follow-up, AEW’s stadium show announcement, Ospreay vacating World Title, more (147 min.)",
-      "p": "SHOW SUMMARY: In the current events PWTorch VIP podcast “Can They Coexist,” Adam Kidd and Josh White take a look at the week that was in professional wrestling. This week, Josh and Adam discussed...",
-      "link": "https://www.pwtorch.com/site/2026/12/06/vip-podcast-12-6-can-they-coexist-adam-kidd-josh-white-discuss-bronson-reed-follow-up-aews-stadium-show-announcement-ospreay-vacating-world-title-more-min/",
-      "t": "10h",
-      "dt": "2026-12-07T04:09:44+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Young Bucks share their thoughts on what makes a good match",
-      "p": "The Young Bucks say they put more stock in how a live crowd reacts than in how a clip plays online. Asked what makes a good wrestling match on TMZ’s Inside the Ring, Matt Jackson pointed to clips...",
-      "link": "https://www.f4wonline.com/news/aew/young-bucks-share-their-thoughts-on-what-makes-a-good-match/",
-      "t": "12h",
-      "dt": "2026-12-07T02:37:57+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Will Ospreay ‘very unlikely’ for Wrestle Kingdom 21, plan for checkups",
-      "p": "With Will Ospreay out of AEW for the foreseeable future with a concussion suffered at November’s Full Gear comes another date he will likely have to miss: January’s Wrestle Kingdom 21 for NJPW. On...",
-      "link": "https://www.f4wonline.com/news/new-japan/will-ospreay-very-unlikely-for-wrestle-kingdom-plan-for-checkups/",
-      "t": "12h",
-      "dt": "2026-12-07T02:31:54+00:00"
+      "h": "Young Bucks hope AEW Revolution becomes a gathering point for the wrestling industry",
+      "p": "The Young Bucks have high hopes for AEW Revolution for the pro-wrestling industry. With WWE heading to Saudi Arabia in April 2027 for WrestleMania 43, AEW recently revealed its surprise move and...",
+      "link": "https://www.f4wonline.com/news/aew/young-bucks-hope-aew-revolution-becomes-a-gathering-point-for-the-wrestling-industry/",
+      "t": "18m",
+      "dt": "2026-12-08T04:00:00+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "Dave Meltzer Speculates On Venue For AEW All In 2027",
-      "p": "There might be two AEW stadium shows in 2027, with Dave Meltzer speculating where All In could take place next year.",
-      "link": "https://www.wrestlinginc.com/2337397/aew-all-in-2027-dave-meltzer-speculates-venue-rogers-centre-toronto-ontario-canada/",
-      "t": "13h",
-      "dt": "2026-12-07T01:22:55+00:00"
+      "h": "Biggest Winners And Losers Of The Week — 12/7/2026",
+      "p": "From WWE and WrestleMania 43 to GCW and the new ROH World Champion, here are your WINC winners and losers for the week of 12/7/2026!",
+      "link": "https://www.wrestlinginc.com/2338887/biggest-winners-losers-week-december-7-2026/",
+      "t": "3h",
+      "dt": "2026-12-08T00:58:51+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "AEW COLLISION HITS & MISSES (12/5): Mercedes vs. AZM, Moxley vs. Speedball, Ricochet vs. Bandido, Knight vs. Wayne, more",
+      "p": "To help add context, my “Hits” are ordered from best to worst. With that said, let’s move into the high points of this week’s episode. HIT — MERCEDES MONÉ vs. AZM Mercedes Mone seems to [...]",
+      "link": "https://www.pwtorch.com/site/2026/12/07/aew-collision-hits-misses-12-5-mercedes-vs-azm-moxley-vs-speedball-ricochet-vs-bandido-knight-vs-wayne-more/",
+      "t": "3h",
+      "dt": "2026-12-08T00:34:10+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Trailer Released For ‘Dynamite Kid’ Movie",
+      "p": "Trailer released for the Dynamite Kid movie. Merican Films released a trailer for a movie about the late Dynamite Kid. Below is the description from the movie trailer: “Follow the film and join...",
+      "link": "https://www.fightful.com/wrestling-news/trailer-released-for-dynamite-kid-movie/",
+      "t": "4h",
+      "dt": "2026-12-08T00:11:25+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "VIP PODCAST 12/7 – WKH – The News: Bronson Reed updates including Go Fund Me, Oba Femi ramifications, TKO exec speaks about dangers of going to Saudi Arabia, Ciampa broken nose changes Continental Classic (33 min.)",
+      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller covers these topics: Bronson Reed Go Fund Me launched with WWE wrestlers donating, but why is this even...",
+      "link": "https://www.pwtorch.com/site/2026/12/07/vip-podcast-12-7-wkh-the-news-bronson-reed-updates-including-go-fund-me-oba-femi-ramifications-tko-exec-speaks-about-dangers-of-going-to-saudi-arabia-ciampa-broken-nose-changes-continental-cla/",
+      "t": "6h",
+      "dt": "2026-12-07T21:50:07+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "DEFY Wrestling joins GCW’s The Collective during AEW Revolution week",
-      "p": "DEFY Wrestling is headed to GCW’s The Collective. The Seattle-based promotion announced Sunday that it will run a show on Friday, April 9, 2027 at the Ukrainian Cultural Center in Los Angeles....",
-      "link": "https://www.f4wonline.com/news/other-wrestling/defy-wrestling-joins-gcws-the-collective-during-aew-revolution-week/",
-      "t": "14h",
-      "dt": "2026-12-07T00:54:21+00:00"
+      "h": "WOL: Safety vs. profits in WWE, Shapiro stupidity, AEW running major match on NXT’s network, Royce Isaacs returns!",
+      "p": "Wrestling Observer Live with Bryan Alvarez and Filthy Tom Lawlor is back with tons to talk about including Mark Shapiro’s email to talent and presentation Monday in which he made no mention...",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-safety-versus-profits-in-wwe-shapiro-stupidity-aew-running-major-match-on-nxts-network-royce-isaacs-returns/",
+      "t": "7h",
+      "dt": "2026-12-07T21:08:10+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Teaser trailer released for ‘Dynamite Kid’ movie, Bret Hart involved",
+      "p": "Mercian Films, a small independent production company from the United Kingdom, has released a teaser trailer for their movie on “Dynamite Kid” Tom Billington that’s in the works. It’s noted that...",
+      "link": "https://www.f4wonline.com/news/wwe/teaser-trailer-released-for-dynamite-kid-movie-bret-hart-involved/",
+      "t": "8h",
+      "dt": "2026-12-07T19:59:07+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW Star Reportedly Working Through Continental Classic Tournament With Injury",
+      "p": "Following Daniel Garcia and Tommaso Ciampa dropping out, another AEW star is reportedly working through the Continental Classic with an injury of his own",
+      "link": "https://www.wrestlinginc.com/2338402/aew-hangman-adam-page-continental-classic-working-injury-broken-nose/",
+      "t": "9h",
+      "dt": "2026-12-07T19:08:12+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW To Bring Stadium Stampede Match To Onion Holiday Bowl",
+      "p": "The Onion's Ben Collins announces that AEW is bringing the wild Stadium Stampede match to The Onion Holiday Bowl's halftime show on December 28",
+      "link": "https://www.wrestlinginc.com/2338184/aew-onion-holiday-bowl-stadium-stampede/",
+      "t": "10h",
+      "dt": "2026-12-07T17:52:37+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "GCW Promoter Predicts Massive Turnout For AEW Revolution 2027 At SoFi Stadium",
+      "p": "On X, GCW's Brett Lauderdale weighed in on AEW Revolution 2027 at SoFi Stadium and explained his prediction of high ticket sales for the event.",
+      "link": "https://www.wrestlinginc.com/2338156/gcw-brett-lauderdale-aew-revolution-2027-sofi-stadium/",
+      "t": "10h",
+      "dt": "2026-12-07T17:38:56+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "AEW will do Stadium Stampede at Onion Bowl, Onion’s CEO says",
+      "p": "The Onion's Ben Collins said in a recent interview that the Holiday Bowl halftime show will be an AEW Stadium Stampede match. The post AEW will do Stadium Stampede at Onion Bowl, Onion’s CEO says...",
+      "link": "https://www.postwrestling.com/2026/12/07/aew-will-do-stadium-stampede-at-onion-bowl-onions-ceo-says/",
+      "t": "11h",
+      "dt": "2026-12-07T16:59:09+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Tony Khan: ROH Supercard Of Honor Will Run In LA Alongside Revolution",
+      "p": "During the ROH Final Battle media call, Tony Khan also announced that Supercard of Honor will run alongside AEW Revolution 2027 in Los Angeles.",
+      "link": "https://www.wrestlinginc.com/2338005/aews-tony-khan-roh-supercard-of-honor-will-run-in-la-alongside-revolution/",
+      "t": "11h",
+      "dt": "2026-12-07T16:29:33+00:00"
     }
   ]
 }

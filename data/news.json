@@ -1,22 +1,94 @@
 {
-  "updated": "2026-12-08T04:18:29.076055+00:00",
+  "updated": "2026-12-08T16:37:02.262384+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (1 AEW items)",
+    "Fightful": "ok (3 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (5 AEW items)",
+    "POST Wrestling": "ok (2 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (6 AEW items)",
+    "Wrestling Inc": "ok (4 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
       "src": "Wrestling Observer",
+      "h": "AEW star Chris Jericho addresses social media hate for achievements beyond wrestling: ‘I don’t take any of this for granted’",
+      "p": "Chris Jericho opened up about the work and perseverance behind his success across wrestling, acting and the music space. He also talked about dealing with setbacks and appreciating the moments of...",
+      "link": "https://www.f4wonline.com/news/aew/aew-star-chris-jericho-addresses-social-media-hate-for-achievements-beyond-wrestling-i-dont-take-any-of-this-for-granted/",
+      "t": "24m",
+      "dt": "2026-12-08T16:12:01+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Tony Khan On AEW Tribute To WWE Star Bronson Reed: 'Some Things Are Bigger Than Work'",
+      "p": "AEW's Tony Khan has elaborated on his decision to air a video package in honor of late WWE star Bronson Reed.",
+      "link": "https://www.wrestlinginc.com/2339318/aew-wwe-tony-khan-bronson-reed-tribute-some-things-bigger-work/",
+      "t": "47m",
+      "dt": "2026-12-08T15:49:57+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Dynamite TV ratings rebound for near three-hour broadcast",
+      "p": "Following a dip for their Thanksgiving eve edition of AEW Dynamite on TBS, the show rebounded in viewers and the 18-49 demo despite a 40-minute overrun. The Wednesday, December 2 show averaged...",
+      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-tv-ratings-rebound-for-near-three-hour-broadcast/",
+      "t": "51m",
+      "dt": "2026-12-08T15:45:48+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Chris Sabin Says Motor City Machine Guns vs The Young Bucks At AEW Worlds End ‘Means Everything’",
+      "p": "Chris Sabin says that the Motor City Machine Guns’ match with The Young Bucks at AEW Worlds End ‘means everything.’ At AEW Worlds End later this month, The Motor City Machine Guns will challenge...",
+      "link": "https://www.fightful.com/wrestling-news/chris-sabin-says-motor-city-machine-guns-vs-the-young-bucks-at-aew-worlds-end-means-everything/",
+      "t": "1h",
+      "dt": "2026-12-08T15:30:00+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Chris Jericho: There Are Stadiums In The United States That Will Ospreay Could Headline And Sell Out With The Right Opponents And Stories",
+      "p": "Chris Jericho believes that there are stadiums in the US that Will Ospreay could headline and sell out with the right opponents and stories. Ospreay and Jericho notably had a rivalry in 2023...",
+      "link": "https://www.fightful.com/wrestling-news/chris-jericho-there-are-stadiums-in-the-united-states-that-will-ospreay-could-headline-and-sell-out-with-the-right-opponents-and-stories/",
+      "t": "1h",
+      "dt": "2026-12-08T14:51:45+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Chris Jericho: I Still Do Enjoy Wrestling And I Can Still Contribute At A Fairly High Level And We Saw That With The Nick Wayne Angle",
+      "p": "Chris Jericho reflects on working with Nick Wayne, noting that he believes he can still contribute at a fairly high level. Jericho has not been on AEW television since losing to Nick Wayne in...",
+      "link": "https://www.fightful.com/wrestling-news/chris-jericho-i-still-do-enjoy-wrestling-and-i-can-still-contribute-at-a-fairly-high-level-and-we-saw-that-with-the-nick-wayne-angle/",
+      "t": "2h",
+      "dt": "2026-12-08T14:25:23+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "‘I think it’s pretty desperate’ – Eric Bischoff on AEW Revolution 2027 at SoFi Stadium",
+      "p": "Former WCW President (and Chief Media Officer of Real American Freestyle) Eric Bischoff recently discussed AEW Revolution being announced for April 2027. Speaking on the 83 Weeks podcast, co-host...",
+      "link": "https://www.f4wonline.com/news/aew/eric-bischoff-aew-revolution-2027-desperate-wwe-wrestlemania/",
+      "t": "3h",
+      "dt": "2026-12-08T13:06:56+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Dynamite Winter is Coming ticket update as show surpasses 5,300 distributed",
+      "p": "AEW Dynamite Winter is Coming takes place on Wednesday from Arena Monterrey in Monterrey, MX. According to the latest update from WrestleTix, 5,330 tickets have been distributed for the event thus...",
+      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-winter-is-coming-ticket-update-show-surpasses-5300-distributed/",
+      "t": "8h",
+      "dt": "2026-12-08T08:36:37+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MVP says Tony Khan told him he could be in AEW for another 10 years",
+      "p": "MVP recently claimed that Tony Khan believes he could be in AEW for another decade. Following a successful run in WWE, MVP parted ways with the promotion and joined AEW in 2024, where he soon...",
+      "link": "https://www.f4wonline.com/news/aew/mvp-says-tony-khan-told-him-he-could-be-in-aew-for-another-10-years/",
+      "t": "10h",
+      "dt": "2026-12-08T06:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
       "h": "Young Bucks hope AEW Revolution becomes a gathering point for the wrestling industry",
       "p": "The Young Bucks have high hopes for AEW Revolution for the pro-wrestling industry. With WWE heading to Saudi Arabia in April 2027 for WrestleMania 43, AEW recently revealed its surprise move and...",
       "link": "https://www.f4wonline.com/news/aew/young-bucks-hope-aew-revolution-becomes-a-gathering-point-for-the-wrestling-industry/",
-      "t": "18m",
+      "t": "12h",
       "dt": "2026-12-08T04:00:00+00:00"
     },
     {
@@ -24,7 +96,7 @@
       "h": "Biggest Winners And Losers Of The Week — 12/7/2026",
       "p": "From WWE and WrestleMania 43 to GCW and the new ROH World Champion, here are your WINC winners and losers for the week of 12/7/2026!",
       "link": "https://www.wrestlinginc.com/2338887/biggest-winners-losers-week-december-7-2026/",
-      "t": "3h",
+      "t": "15h",
       "dt": "2026-12-08T00:58:51+00:00"
     },
     {
@@ -32,80 +104,8 @@
       "h": "AEW COLLISION HITS & MISSES (12/5): Mercedes vs. AZM, Moxley vs. Speedball, Ricochet vs. Bandido, Knight vs. Wayne, more",
       "p": "To help add context, my “Hits” are ordered from best to worst. With that said, let’s move into the high points of this week’s episode. HIT — MERCEDES MONÉ vs. AZM Mercedes Mone seems to [...]",
       "link": "https://www.pwtorch.com/site/2026/12/07/aew-collision-hits-misses-12-5-mercedes-vs-azm-moxley-vs-speedball-ricochet-vs-bandido-knight-vs-wayne-more/",
-      "t": "3h",
+      "t": "16h",
       "dt": "2026-12-08T00:34:10+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Trailer Released For ‘Dynamite Kid’ Movie",
-      "p": "Trailer released for the Dynamite Kid movie. Merican Films released a trailer for a movie about the late Dynamite Kid. Below is the description from the movie trailer: “Follow the film and join...",
-      "link": "https://www.fightful.com/wrestling-news/trailer-released-for-dynamite-kid-movie/",
-      "t": "4h",
-      "dt": "2026-12-08T00:11:25+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/7 – WKH – The News: Bronson Reed updates including Go Fund Me, Oba Femi ramifications, TKO exec speaks about dangers of going to Saudi Arabia, Ciampa broken nose changes Continental Classic (33 min.)",
-      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller covers these topics: Bronson Reed Go Fund Me launched with WWE wrestlers donating, but why is this even...",
-      "link": "https://www.pwtorch.com/site/2026/12/07/vip-podcast-12-7-wkh-the-news-bronson-reed-updates-including-go-fund-me-oba-femi-ramifications-tko-exec-speaks-about-dangers-of-going-to-saudi-arabia-ciampa-broken-nose-changes-continental-cla/",
-      "t": "6h",
-      "dt": "2026-12-07T21:50:07+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "WOL: Safety vs. profits in WWE, Shapiro stupidity, AEW running major match on NXT’s network, Royce Isaacs returns!",
-      "p": "Wrestling Observer Live with Bryan Alvarez and Filthy Tom Lawlor is back with tons to talk about including Mark Shapiro’s email to talent and presentation Monday in which he made no mention...",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-safety-versus-profits-in-wwe-shapiro-stupidity-aew-running-major-match-on-nxts-network-royce-isaacs-returns/",
-      "t": "7h",
-      "dt": "2026-12-07T21:08:10+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Teaser trailer released for ‘Dynamite Kid’ movie, Bret Hart involved",
-      "p": "Mercian Films, a small independent production company from the United Kingdom, has released a teaser trailer for their movie on “Dynamite Kid” Tom Billington that’s in the works. It’s noted that...",
-      "link": "https://www.f4wonline.com/news/wwe/teaser-trailer-released-for-dynamite-kid-movie-bret-hart-involved/",
-      "t": "8h",
-      "dt": "2026-12-07T19:59:07+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW Star Reportedly Working Through Continental Classic Tournament With Injury",
-      "p": "Following Daniel Garcia and Tommaso Ciampa dropping out, another AEW star is reportedly working through the Continental Classic with an injury of his own",
-      "link": "https://www.wrestlinginc.com/2338402/aew-hangman-adam-page-continental-classic-working-injury-broken-nose/",
-      "t": "9h",
-      "dt": "2026-12-07T19:08:12+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW To Bring Stadium Stampede Match To Onion Holiday Bowl",
-      "p": "The Onion's Ben Collins announces that AEW is bringing the wild Stadium Stampede match to The Onion Holiday Bowl's halftime show on December 28",
-      "link": "https://www.wrestlinginc.com/2338184/aew-onion-holiday-bowl-stadium-stampede/",
-      "t": "10h",
-      "dt": "2026-12-07T17:52:37+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "GCW Promoter Predicts Massive Turnout For AEW Revolution 2027 At SoFi Stadium",
-      "p": "On X, GCW's Brett Lauderdale weighed in on AEW Revolution 2027 at SoFi Stadium and explained his prediction of high ticket sales for the event.",
-      "link": "https://www.wrestlinginc.com/2338156/gcw-brett-lauderdale-aew-revolution-2027-sofi-stadium/",
-      "t": "10h",
-      "dt": "2026-12-07T17:38:56+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "AEW will do Stadium Stampede at Onion Bowl, Onion’s CEO says",
-      "p": "The Onion's Ben Collins said in a recent interview that the Holiday Bowl halftime show will be an AEW Stadium Stampede match. The post AEW will do Stadium Stampede at Onion Bowl, Onion’s CEO says...",
-      "link": "https://www.postwrestling.com/2026/12/07/aew-will-do-stadium-stampede-at-onion-bowl-onions-ceo-says/",
-      "t": "11h",
-      "dt": "2026-12-07T16:59:09+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Tony Khan: ROH Supercard Of Honor Will Run In LA Alongside Revolution",
-      "p": "During the ROH Final Battle media call, Tony Khan also announced that Supercard of Honor will run alongside AEW Revolution 2027 in Los Angeles.",
-      "link": "https://www.wrestlinginc.com/2338005/aews-tony-khan-roh-supercard-of-honor-will-run-in-la-alongside-revolution/",
-      "t": "11h",
-      "dt": "2026-12-07T16:29:33+00:00"
     }
   ]
 }

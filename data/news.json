@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-08T16:37:02.262384+00:00",
+  "updated": "2026-12-09T02:32:31.885325+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (3 AEW items)",
+    "Fightful": "ok (4 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (2 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (4 AEW items)",
-    "ProWrestling.net": "ok (6 AEW items)"
+    "Wrestling Inc": "ok (6 AEW items)",
+    "ProWrestling.net": "ok (5 AEW items)"
   },
   "items": [
     {
-      "src": "Wrestling Observer",
-      "h": "AEW star Chris Jericho addresses social media hate for achievements beyond wrestling: ‘I don’t take any of this for granted’",
-      "p": "Chris Jericho opened up about the work and perseverance behind his success across wrestling, acting and the music space. He also talked about dealing with setbacks and appreciating the moments of...",
-      "link": "https://www.f4wonline.com/news/aew/aew-star-chris-jericho-addresses-social-media-hate-for-achievements-beyond-wrestling-i-dont-take-any-of-this-for-granted/",
-      "t": "24m",
-      "dt": "2026-12-08T16:12:01+00:00"
+      "src": "Fightful",
+      "h": "Persephone To Face Johnnie Robbie At AEW Dynamite Winter Is Coming",
+      "p": "Johnnie Robbie is coming to AEW Dynamite Winter is Coming. Tony Khan announced that Robbie will take on CMLL World Women’s Champion Persephone at Winter is Coming on December 9. This will be...",
+      "link": "https://www.fightful.com/wrestling-news/persephone-to-face-johnnie-robbie-at-aew-dynamite-winter-is-coming/",
+      "t": "22m",
+      "dt": "2026-12-09T02:10:14+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Hangman Adam Page vs. Ricochet Continental Classic Match Added To AEW Dynamite: Winter Is Coming",
+      "p": "Hangman Adam Page and Ricochet to clash. The December 9th edition of AEW Dynamite is the Winter is Coming episode of the broadcast. Joining the lineup is a Continental Classic match between...",
+      "link": "https://www.fightful.com/wrestling-news/hangman-adam-page-vs-ricochet-continental-classic-match-added-to-aew-dynamite-winter-is-coming/",
+      "t": "57m",
+      "dt": "2026-12-09T01:34:57+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "AEW To Honor Jim Ross On 12/16 AEW Dynamite, Sting & Mick Foley To Appear",
+      "p": "Jim Ross to be honored on Dynamite. All Elite Wrestling pushed out the announcement that on the December 16th AEW Dynamite at the OG&E Coliseum in Oklahoma City, Oklahoma, they’ll be honoring Jim...",
+      "link": "https://www.fightful.com/wrestling-news/aew-to-honor-jim-ross-on-12-16-aew-dynamite-sting-mick-foley-to-appear/",
+      "t": "1h",
+      "dt": "2026-12-09T01:16:33+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Wrestling Contract Expiration Dates: WWE, AEW, NJPW, TNA, Misc.",
+      "p": "Fightful has compiled an ongoing list featuring confirmed Wrestling Contract Expiration Dates: WWE, AEW, NJPW, TNA, Misc. reported by respected news outlets or the talent. You can also find...",
+      "link": "https://www.fightful.com/wrestling-news/confirmed-wrestling-contract-expirations/",
+      "t": "1h",
+      "dt": "2026-12-09T00:55:00+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "Tony Khan On AEW Tribute To WWE Star Bronson Reed: 'Some Things Are Bigger Than Work'",
-      "p": "AEW's Tony Khan has elaborated on his decision to air a video package in honor of late WWE star Bronson Reed.",
-      "link": "https://www.wrestlinginc.com/2339318/aew-wwe-tony-khan-bronson-reed-tribute-some-things-bigger-work/",
-      "t": "47m",
-      "dt": "2026-12-08T15:49:57+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Dynamite TV ratings rebound for near three-hour broadcast",
-      "p": "Following a dip for their Thanksgiving eve edition of AEW Dynamite on TBS, the show rebounded in viewers and the 18-49 demo despite a 40-minute overrun. The Wednesday, December 2 show averaged...",
-      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-tv-ratings-rebound-for-near-three-hour-broadcast/",
-      "t": "51m",
-      "dt": "2026-12-08T15:45:48+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Chris Sabin Says Motor City Machine Guns vs The Young Bucks At AEW Worlds End ‘Means Everything’",
-      "p": "Chris Sabin says that the Motor City Machine Guns’ match with The Young Bucks at AEW Worlds End ‘means everything.’ At AEW Worlds End later this month, The Motor City Machine Guns will challenge...",
-      "link": "https://www.fightful.com/wrestling-news/chris-sabin-says-motor-city-machine-guns-vs-the-young-bucks-at-aew-worlds-end-means-everything/",
-      "t": "1h",
-      "dt": "2026-12-08T15:30:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Chris Jericho: There Are Stadiums In The United States That Will Ospreay Could Headline And Sell Out With The Right Opponents And Stories",
-      "p": "Chris Jericho believes that there are stadiums in the US that Will Ospreay could headline and sell out with the right opponents and stories. Ospreay and Jericho notably had a rivalry in 2023...",
-      "link": "https://www.fightful.com/wrestling-news/chris-jericho-there-are-stadiums-in-the-united-states-that-will-ospreay-could-headline-and-sell-out-with-the-right-opponents-and-stories/",
-      "t": "1h",
-      "dt": "2026-12-08T14:51:45+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Chris Jericho: I Still Do Enjoy Wrestling And I Can Still Contribute At A Fairly High Level And We Saw That With The Nick Wayne Angle",
-      "p": "Chris Jericho reflects on working with Nick Wayne, noting that he believes he can still contribute at a fairly high level. Jericho has not been on AEW television since losing to Nick Wayne in...",
-      "link": "https://www.fightful.com/wrestling-news/chris-jericho-i-still-do-enjoy-wrestling-and-i-can-still-contribute-at-a-fairly-high-level-and-we-saw-that-with-the-nick-wayne-angle/",
-      "t": "2h",
-      "dt": "2026-12-08T14:25:23+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "‘I think it’s pretty desperate’ – Eric Bischoff on AEW Revolution 2027 at SoFi Stadium",
-      "p": "Former WCW President (and Chief Media Officer of Real American Freestyle) Eric Bischoff recently discussed AEW Revolution being announced for April 2027. Speaking on the 83 Weeks podcast, co-host...",
-      "link": "https://www.f4wonline.com/news/aew/eric-bischoff-aew-revolution-2027-desperate-wwe-wrestlemania/",
+      "h": "Reports Differ On Indie Promotions Running AEW Revolution Weekend Amidst WWE Concerns",
+      "p": "Different reports have emerged regarding whether some indie promotions are worried about running AEW Revolution weekend over concerns of upsetting WWE",
+      "link": "https://www.wrestlinginc.com/2340326/aew-wwe-report-some-promotions-hesitant-worry-relationship/",
       "t": "3h",
-      "dt": "2026-12-08T13:06:56+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Dynamite Winter is Coming ticket update as show surpasses 5,300 distributed",
-      "p": "AEW Dynamite Winter is Coming takes place on Wednesday from Arena Monterrey in Monterrey, MX. According to the latest update from WrestleTix, 5,330 tickets have been distributed for the event thus...",
-      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-winter-is-coming-ticket-update-show-surpasses-5300-distributed/",
-      "t": "8h",
-      "dt": "2026-12-08T08:36:37+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MVP says Tony Khan told him he could be in AEW for another 10 years",
-      "p": "MVP recently claimed that Tony Khan believes he could be in AEW for another decade. Following a successful run in WWE, MVP parted ways with the promotion and joined AEW in 2024, where he soon...",
-      "link": "https://www.f4wonline.com/news/aew/mvp-says-tony-khan-told-him-he-could-be-in-aew-for-another-10-years/",
-      "t": "10h",
-      "dt": "2026-12-08T06:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Young Bucks hope AEW Revolution becomes a gathering point for the wrestling industry",
-      "p": "The Young Bucks have high hopes for AEW Revolution for the pro-wrestling industry. With WWE heading to Saudi Arabia in April 2027 for WrestleMania 43, AEW recently revealed its surprise move and...",
-      "link": "https://www.f4wonline.com/news/aew/young-bucks-hope-aew-revolution-becomes-a-gathering-point-for-the-wrestling-industry/",
-      "t": "12h",
-      "dt": "2026-12-08T04:00:00+00:00"
+      "dt": "2026-12-08T23:08:15+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "Biggest Winners And Losers Of The Week — 12/7/2026",
-      "p": "From WWE and WrestleMania 43 to GCW and the new ROH World Champion, here are your WINC winners and losers for the week of 12/7/2026!",
-      "link": "https://www.wrestlinginc.com/2338887/biggest-winners-losers-week-december-7-2026/",
-      "t": "15h",
-      "dt": "2026-12-08T00:58:51+00:00"
+      "h": "Independent Women's Wrestling Promotion Announces AEW Revolution 2027 Weekend Event",
+      "p": "With the announcement of AEW Revolution 2027 on April 10, independent wrestling promotions have been announcing their own shows around the big show.",
+      "link": "https://www.wrestlinginc.com/2339971/aew-revolution-2027-weekend-kitsune-womens-wrestling-event/",
+      "t": "6h",
+      "dt": "2026-12-08T20:03:22+00:00"
     },
     {
-      "src": "PWTorch",
-      "h": "AEW COLLISION HITS & MISSES (12/5): Mercedes vs. AZM, Moxley vs. Speedball, Ricochet vs. Bandido, Knight vs. Wayne, more",
-      "p": "To help add context, my “Hits” are ordered from best to worst. With that said, let’s move into the high points of this week’s episode. HIT — MERCEDES MONÉ vs. AZM Mercedes Mone seems to [...]",
-      "link": "https://www.pwtorch.com/site/2026/12/07/aew-collision-hits-misses-12-5-mercedes-vs-azm-moxley-vs-speedball-ricochet-vs-bandido-knight-vs-wayne-more/",
-      "t": "16h",
-      "dt": "2026-12-08T00:34:10+00:00"
+      "src": "Wrestling Inc",
+      "h": "AEW Voluntarily Drops Petition Against TNA Star Ryan Nemeth In Lawsuit Update",
+      "p": "AEW voluntarily drops their petition against TNA star Ryan Nemeth as it appears the lawsuit between the two is finally set to go to arbitration",
+      "link": "https://www.wrestlinginc.com/2339869/aew-voluntarily-drops-petition-tna-ryan-nemeth-lawsuit/",
+      "t": "7h",
+      "dt": "2026-12-08T19:30:52+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "Film on Tom “Dynamite Kid” Billington in development, filmmakers release scene and trailer",
+      "p": "A film on the life of Tom “Dynamite Kid” Billington is in pre-production, with the producers releasing a trailer and a scene from the project. The post Film on Tom “Dynamite Kid” Billington in...",
+      "link": "https://www.postwrestling.com/2026/12/08/film-on-tom-dynamite-kid-in-development-filmmakers-release-scene-and-trailer/",
+      "t": "7h",
+      "dt": "2026-12-08T19:09:42+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Collision & TNA Impact TV ratings updates",
+      "p": "Here are some TV ratings updates on recent editions of AEW Collision and TNA Impact: The post-Dynamite episode of Collision last Wednesday on TBS brought in 375,000 viewers and a 0.08 18-49 demo...",
+      "link": "https://www.f4wonline.com/news/aew/aew-collision-tna-impact-tv-ratings-updates/",
+      "t": "7h",
+      "dt": "2026-12-08T19:08:01+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Tony Khan Comments On Will Ospreay's Recovery Timeline",
+      "p": "Will Ospreay suffered an injury that's forced him to give up the AEW World title, and Tony Khan has shared what he knows about the wrestler's return timeline.",
+      "link": "https://www.wrestlinginc.com/2339799/aew-tony-khan-will-ospreay-recovery-timeline/",
+      "t": "7h",
+      "dt": "2026-12-08T18:53:48+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Jeff Jarrett Says WWE Presentation Undermines Talent Of Seth Rollins",
+      "p": "AEW's Jeff Jarrett holds the belief that the in-ring style of WWE doesn't always maximize the talent of its performers, with Seth Rollins as a prime example.",
+      "link": "https://www.wrestlinginc.com/2339661/wwe-jeff-jarrett-seth-rollins-presentation-undermines-talent/",
+      "t": "8h",
+      "dt": "2026-12-08T17:57:36+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW Collision rating (12/2): How did the one-hour show perform following a lengthy AEW Dynamite",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Collision rating (12/2): How did the one-hour show perform following a lengthy AEW Dynamite appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/08/aew-collision-rating-12-2-how-did-the-one-hour-show-perform-following-a-lengthy-aew-dynamite/",
+      "t": "8h",
+      "dt": "2026-12-08T17:51:51+00:00"
     }
   ]
 }

@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-09T02:32:31.885325+00:00",
+  "updated": "2026-12-09T16:29:01.728162+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (4 AEW items)",
+    "Fightful": "ok (1 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
-    "PWTorch": "ok (6 AEW items)",
+    "PWTorch": "FAILED (HTTP Error 403: Forbidden)",
     "POST Wrestling": "ok (2 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (6 AEW items)",
-    "ProWrestling.net": "ok (5 AEW items)"
+    "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Fightful",
-      "h": "Persephone To Face Johnnie Robbie At AEW Dynamite Winter Is Coming",
-      "p": "Johnnie Robbie is coming to AEW Dynamite Winter is Coming. Tony Khan announced that Robbie will take on CMLL World Women’s Champion Persephone at Winter is Coming on December 9. This will be...",
-      "link": "https://www.fightful.com/wrestling-news/persephone-to-face-johnnie-robbie-at-aew-dynamite-winter-is-coming/",
-      "t": "22m",
-      "dt": "2026-12-09T02:10:14+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Hangman Adam Page vs. Ricochet Continental Classic Match Added To AEW Dynamite: Winter Is Coming",
-      "p": "Hangman Adam Page and Ricochet to clash. The December 9th edition of AEW Dynamite is the Winter is Coming episode of the broadcast. Joining the lineup is a Continental Classic match between...",
-      "link": "https://www.fightful.com/wrestling-news/hangman-adam-page-vs-ricochet-continental-classic-match-added-to-aew-dynamite-winter-is-coming/",
-      "t": "57m",
-      "dt": "2026-12-09T01:34:57+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "AEW To Honor Jim Ross On 12/16 AEW Dynamite, Sting & Mick Foley To Appear",
-      "p": "Jim Ross to be honored on Dynamite. All Elite Wrestling pushed out the announcement that on the December 16th AEW Dynamite at the OG&E Coliseum in Oklahoma City, Oklahoma, they’ll be honoring Jim...",
-      "link": "https://www.fightful.com/wrestling-news/aew-to-honor-jim-ross-on-12-16-aew-dynamite-sting-mick-foley-to-appear/",
-      "t": "1h",
-      "dt": "2026-12-09T01:16:33+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Wrestling Contract Expiration Dates: WWE, AEW, NJPW, TNA, Misc.",
-      "p": "Fightful has compiled an ongoing list featuring confirmed Wrestling Contract Expiration Dates: WWE, AEW, NJPW, TNA, Misc. reported by respected news outlets or the talent. You can also find...",
-      "link": "https://www.fightful.com/wrestling-news/confirmed-wrestling-contract-expirations/",
-      "t": "1h",
-      "dt": "2026-12-09T00:55:00+00:00"
-    },
-    {
       "src": "Wrestling Inc",
-      "h": "Reports Differ On Indie Promotions Running AEW Revolution Weekend Amidst WWE Concerns",
-      "p": "Different reports have emerged regarding whether some indie promotions are worried about running AEW Revolution weekend over concerns of upsetting WWE",
-      "link": "https://www.wrestlinginc.com/2340326/aew-wwe-report-some-promotions-hesitant-worry-relationship/",
-      "t": "3h",
-      "dt": "2026-12-08T23:08:15+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Independent Women's Wrestling Promotion Announces AEW Revolution 2027 Weekend Event",
-      "p": "With the announcement of AEW Revolution 2027 on April 10, independent wrestling promotions have been announcing their own shows around the big show.",
-      "link": "https://www.wrestlinginc.com/2339971/aew-revolution-2027-weekend-kitsune-womens-wrestling-event/",
-      "t": "6h",
-      "dt": "2026-12-08T20:03:22+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW Voluntarily Drops Petition Against TNA Star Ryan Nemeth In Lawsuit Update",
-      "p": "AEW voluntarily drops their petition against TNA star Ryan Nemeth as it appears the lawsuit between the two is finally set to go to arbitration",
-      "link": "https://www.wrestlinginc.com/2339869/aew-voluntarily-drops-petition-tna-ryan-nemeth-lawsuit/",
-      "t": "7h",
-      "dt": "2026-12-08T19:30:52+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Film on Tom “Dynamite Kid” Billington in development, filmmakers release scene and trailer",
-      "p": "A film on the life of Tom “Dynamite Kid” Billington is in pre-production, with the producers releasing a trailer and a scene from the project. The post Film on Tom “Dynamite Kid” Billington in...",
-      "link": "https://www.postwrestling.com/2026/12/08/film-on-tom-dynamite-kid-in-development-filmmakers-release-scene-and-trailer/",
-      "t": "7h",
-      "dt": "2026-12-08T19:09:42+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Collision & TNA Impact TV ratings updates",
-      "p": "Here are some TV ratings updates on recent editions of AEW Collision and TNA Impact: The post-Dynamite episode of Collision last Wednesday on TBS brought in 375,000 viewers and a 0.08 18-49 demo...",
-      "link": "https://www.f4wonline.com/news/aew/aew-collision-tna-impact-tv-ratings-updates/",
-      "t": "7h",
-      "dt": "2026-12-08T19:08:01+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Tony Khan Comments On Will Ospreay's Recovery Timeline",
-      "p": "Will Ospreay suffered an injury that's forced him to give up the AEW World title, and Tony Khan has shared what he knows about the wrestler's return timeline.",
-      "link": "https://www.wrestlinginc.com/2339799/aew-tony-khan-will-ospreay-recovery-timeline/",
-      "t": "7h",
-      "dt": "2026-12-08T18:53:48+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Jeff Jarrett Says WWE Presentation Undermines Talent Of Seth Rollins",
-      "p": "AEW's Jeff Jarrett holds the belief that the in-ring style of WWE doesn't always maximize the talent of its performers, with Seth Rollins as a prime example.",
-      "link": "https://www.wrestlinginc.com/2339661/wwe-jeff-jarrett-seth-rollins-presentation-undermines-talent/",
-      "t": "8h",
-      "dt": "2026-12-08T17:57:36+00:00"
+      "h": "AEW Collision Viewership & Ratings Report, 11/26/2026",
+      "p": "AEW Collision's average viewership fell for its preempted edition, which aired on Thanksgiving night, November 26, 2026.",
+      "link": "https://www.wrestlinginc.com/2340482/aew-collision-viewership-ratings-report-november-26-2026/",
+      "t": "28m",
+      "dt": "2026-12-09T16:00:00+00:00"
     },
     {
       "src": "ProWrestling.net",
-      "h": "AEW Collision rating (12/2): How did the one-hour show perform following a lengthy AEW Dynamite",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Collision rating (12/2): How did the one-hour show perform following a lengthy AEW Dynamite appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/08/aew-collision-rating-12-2-how-did-the-one-hour-show-perform-following-a-lengthy-aew-dynamite/",
+      "h": "AEW Collision lineup: Winter Is Coming night two",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Collision lineup: Winter Is Coming night two appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/09/aew-collision-lineup-winter-is-coming-night-two/",
+      "t": "1h",
+      "dt": "2026-12-09T15:00:06+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW Dynamite preview: The Winter is Coming edition",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite preview: The Winter is Coming edition appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/09/aew-dynamite-preview-the-winter-is-coming-edition-5/",
+      "t": "1h",
+      "dt": "2026-12-09T14:30:09+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW Dynamite Viewership & Ratings Report: 11/25/2026",
+      "p": "Both average viewership and key demographic ratings for AEW Dynamite fell for the show's Thanksgiving Eve edition, which aired on November 25.",
+      "link": "https://www.wrestlinginc.com/2340447/aew-dynamite-viewership-ratings-november-25-2026/",
+      "t": "2h",
+      "dt": "2026-12-09T14:00:00+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW Dynamite coverage, AEW Collision taping, WWE in Melbourne (reports needed), WWE Evolve coverage, WWE Main Event, last week’s Dynamite and Collision grades, Kurt Angle, Carlie Bravo, Tom Zenk, Mike Mazurki, Steven Dunn, Earl McCready",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite coverage, AEW Collision taping, WWE in Melbourne (reports needed), WWE Evolve coverage, WWE Main Event, last week’s Dynamite and...",
+      "link": "https://prowrestling.net/site/2026/12/09/aew-dynamite-coverage-aew-collision-taping-wwe-in-melbourne-reports-needed-wwe-evolve-coverage-wwe-main-event-last-weeks-dynamite-and-collision-grades-kurt-angle-carlie-bravo-tom-zenk-mik/",
+      "t": "3h",
+      "dt": "2026-12-09T13:00:17+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "AEW Dynamite Winter Is Coming Preview, Start Time, How To Watch, Location (12/9)",
+      "p": "Viewing information and lineup for AEW Dynamite Winter Is Coming on December 9, 2026 AEW Dynamite Winter Is Coming (December 9, 2026) Venue: Arena Monterrey City: Monterrey, MX Time: 8pm ET...",
+      "link": "https://www.fightful.com/wrestling-news/aew-dynamite-winter-is-coming-preview-start-time-how-to-watch-location-12-9/",
+      "t": "3h",
+      "dt": "2026-12-09T13:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Dynamite Winter is Coming ticket update ahead of tonight’s show (09-12-2026)",
+      "p": "AEW Dynamite takes place tonight from Arena Monterrey in Monterrey, MX. According to the latest update from WrestleTix, there have been around 5,334 tickets distributed for the event thus far,...",
+      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-winter-is-coming-ticket-update-tonight-show-09-12-2026/",
+      "t": "7h",
+      "dt": "2026-12-09T09:00:07+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Dynamite Start Time Tonight (12-09-2026)",
+      "p": "AEW Dynamite takes place tonight from Arena Monterrey in Monterrey, MX with a start time of 8pm Eastern, 7pm Central and 5pm Pacific. The Continental Classic continues with Kevin Knight vs. Orange...",
+      "link": "https://www.f4wonline.com/event-guides/aew-dynamite-start-time-tonight-12-09-2026/",
+      "t": "7h",
+      "dt": "2026-12-09T08:40:37+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Dynamite Preview: Confirmed matches and segments (12-09-2026)",
+      "p": "AEW Dynamite takes place tonight from Arena Monterrey in Monterrey, MX, and several matches and segments have been confirmed for the Winter is Coming episode of the show. The Continental Classic...",
+      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-preview-confirmed-matches-segments-12-09-2026/",
       "t": "8h",
-      "dt": "2026-12-08T17:51:51+00:00"
+      "dt": "2026-12-09T08:26:27+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Three new matches announced for AEW Winter is Coming Dynamite & Collision",
+      "p": "Three new matches have been added to the already stacked AEW Winter is Coming Dynamite & Collision episodes. With less than 24 hours left for the AEW Winter is Coming Dynamite episode, the...",
+      "link": "https://www.f4wonline.com/news/aew/three-new-matches-announced-for-aew-winter-is-coming-dynamite-collision/",
+      "t": "12h",
+      "dt": "2026-12-09T03:58:21+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF says WWE is the reason an AEW crossover event will never happen",
+      "p": "MJF has shared his thoughts on a possible WWE x AEW crossover event. Speaking to Dan Soder on the Soder Podcast, MJF claimed that AEW is a “listening company” and that WWE is the reason why an AEW...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-says-wwe-is-the-reason-an-aew-crossover-event-will-never-happen/",
+      "t": "12h",
+      "dt": "2026-12-09T03:30:00+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "AEW to celebrate Jim Ross at Dec. 16 Dynamite in Oklahoma City",
+      "p": "AEW plans to celebrate the career of commentator Jim Ross as part of next week's Dynamite in Oklahoma City. The post AEW to celebrate Jim Ross at Dec. 16 Dynamite in Oklahoma City appeared first...",
+      "link": "https://www.postwrestling.com/2026/12/08/aew-to-celebrate-jim-ross-at-dec-16-dynamite-in-oklahoma-city/",
+      "t": "13h",
+      "dt": "2026-12-09T03:19:50+00:00"
     }
   ]
 }

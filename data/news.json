@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-10T06:48:09.147149+00:00",
+  "updated": "2026-12-11T00:01:59.258400+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (6 AEW items)",
+    "Fightful": "ok (3 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (5 AEW items)",
+    "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (6 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "ProWrestling.net",
-      "h": "12/09 Powell’s AEW Dynamite audio review: Hangman Page vs. Ricochet, Bandido vs. Brody King, Konosuke Takeshita vs. Jay White, Orange Cassidy vs. Kevin Knight in Continental Classic matches",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post 12/09 Powell’s AEW Dynamite audio review: Hangman Page vs. Ricochet, Bandido vs. Brody King, Konosuke Takeshita vs. Jay White, Orange Cassidy...",
-      "link": "https://prowrestling.net/site/2026/12/10/12-09-powells-aew-dynamite-audio-review-hangman-page-vs-ricochet-bandido-vs-brody-king-konosuke-takeshita-vs-jay-white-orange-cassidy-vs-kevin-knight-in-continental-classic-matches/",
-      "t": "0m",
-      "dt": "2026-12-10T06:47:24+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "WWE was high on AEW’s new signing, Julissa Mexa | Exclusive",
-      "p": "Julissa Mexa is now All Elite. After the latest episode of AEW Dynamite Winter is Coming went off the air, Tony Khan announced that Mexican wrestler Julissa Mexa has signed with AEW. He introduced...",
-      "link": "https://www.f4wonline.com/news/aew/wwe-was-high-on-aews-new-signing-julissa-mexa-exclusive/",
-      "t": "12m",
-      "dt": "2026-12-10T06:35:41+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Earl Hebner critical of refereeing in WWE, AEW, and TNA",
-      "p": "Veteran referee Earl Hebner recently expressed his criticism of refereeing in WWE, AEW, and TNA. Speaking on Straight Outta JerZey – Joe Zapata, Hebner claimed that modern wrestling referees just...",
-      "link": "https://www.f4wonline.com/news/wwe/earl-hebner-critical-of-refereeing-in-wwe-aew-and-tna/",
-      "t": "48m",
-      "dt": "2026-12-10T06:00:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Athena Hits Four Years As ROH Women’s Champion",
-      "p": "Athena remains the forever champion. Athena has now hit four years as ROH Women’s Champion. She won the title on December 10, 2022, defeating Mercedes Martinez at ROH Final Battle. She has...",
-      "link": "https://www.fightful.com/wrestling-news/athena-hits-four-years-as-roh-womens-champion/",
-      "t": "1h",
-      "dt": "2026-12-10T05:01:00+00:00"
-    },
-    {
       "src": "PWTorch",
-      "h": "VIP PODCAST 12/9 – Radican Worldwide: Radican & Fann talk Mark Shapiro’s comments about WWE traveling to Saudi Arabia, how Bronson’s Reed’s death will affect Oba Femi and other wrestlers, what can Tony Khan do to make Revolution a success, more (57 min.)",
-      "p": "SHOW SUMMARY: PWTorch columnist Sean Radican is joined by PWTorch columnist Rich Fann for another blockbuster edition of Radican Worldwide. The show starts with an in-depth look at TKO COO Mark...",
-      "link": "https://www.pwtorch.com/site/2026/12/09/vip-podcast-12-9-radican-worldwide-radican-fann-talk-mark-shapiros-comments-about-wwe-traveling-to-saudi-arabia-how-bronsons-reeds-death-will-affect-oba-femi-a/",
-      "t": "1h",
-      "dt": "2026-12-10T04:54:59+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW Dynamite Winter Is Coming 2026: 3 Things We Hated & 3 Things We Loved",
-      "p": "The latest iteration of AEW's Winter Is Coming special featured four Continental Classic matches, and was bookended by a pair of MJF backstage segments.",
-      "link": "https://www.wrestlinginc.com/2341760/aew-dynamite-winter-coming-december-9-2026-hated-loved-opinion-review/",
-      "t": "2h",
-      "dt": "2026-12-10T04:40:06+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "FREE PODCAST 12/9 – WKPWP Flagship from 5 Yrs Ago: Keller & Powell discuss Owens and Bray potential in AEW, the Cody Conundrum with fans, McMahon’s odd interest in Austin Theory, CM Punk-MJF, Lesnar as a face (135 min.)",
-      "p": "SHOW SUMMARY: In this week’s 5 Yrs Ago Flashback episode of the Wade Keller Pro Wrestling Podcast “Flagship” episode (12-7-2021), PWTorch editor Wade Keller was joined by co-host Jason Powell from...",
-      "link": "https://www.pwtorch.com/site/2026/12/09/free-podcast-12-9-wkpwp-flagship-from-5-yrs-ago-keller-powell-discuss-owens-and-bray-potential-in-aew-the-cody-conundrum-with-fans-mcmahons-odd-interest-in-austin-theory-cm-punk-mjf/",
-      "t": "2h",
-      "dt": "2026-12-10T04:00:04+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW Continental Classic 2026 Update: Night 7",
-      "p": "The Continental Classic traveled south of the border for the first time on the Winter is Coming edition of \"AEW Dynamite\" with four league matches.",
-      "link": "https://www.wrestlinginc.com/2341754/aew-dynamite-continental-classic-update-night-7/",
-      "t": "2h",
-      "dt": "2026-12-10T03:56:31+00:00"
+      "h": "VIP PODCAST 12/10 – WKH – The News: Rhea Ripley p.r. interview doesn’t mention Bronson, Logan Paul tribute to Bronson, attendance and ratings updates, new Dynamite Kid biopic details (18 min.)",
+      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller covers these topics: Notes on a Rhea Ripley media interview in Australia that didn’t bring up Bronson Reed...",
+      "link": "https://www.pwtorch.com/site/2026/12/10/vip-podcast-12-10-wkh-the-news-rhea-ripley-p-r-interview-doesnt-mention-bronson-logan-paul-tribute-to-bronson-attendance-and-ratings-updates-new-dynamite-kid-biopic-details-18-min/",
+      "t": "40m",
+      "dt": "2026-12-10T23:21:01+00:00"
     },
     {
       "src": "POST Wrestling",
-      "h": "Four title bouts set for Winter is Coming edition of AEW Collision",
-      "p": "Numerous championship showdowns have been confirmed for AEW Collision, including Ilja Dragunov vs. Josh Alexander. The post Four title bouts set for Winter is Coming edition of AEW Collision...",
-      "link": "https://www.postwrestling.com/2026/12/09/four-title-bouts-set-for-winter-is-coming-edition-of-aew-collision/",
+      "h": "POST NEWS: Hardy’s sign TNA extension, Rey Mysterio’s final MSG match set & Continental Classic heads into final week",
+      "p": "John Kleinchester recaps the news, including Matt Hardy confirming an extension with TNA & Rey Mysterio's final match at MSG & more. Available for Double Double & Espresso members at...",
+      "link": "https://www.postwrestling.com/2026/12/10/post-news-hardys-sign-tna-extension-rey-mysterios-final-msg-match-set-continental-classic-heads-into-final-week/",
       "t": "2h",
-      "dt": "2026-12-10T03:54:50+00:00"
+      "dt": "2026-12-10T22:01:51+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "AEW Continental Classic results & updated standings",
-      "p": "The 2026 AEW Continental Classic is nearing its end with just two shows remaining before next Saturday’s AEW Worlds End. Here’s what happened on Wednesday’s Winter is Coming edition of Dynamite...",
-      "link": "https://www.f4wonline.com/news/aew/aew-continental-classic-results-updated-standings-6/",
+      "h": "WOL: AEW Dynamite, HUGE WWE weekend",
+      "p": "Wrestling Observer Live returns today with Filthy Tom Lawlor and Lance Storm covering Wednesday’s AEW Dynamite, the massive weekend ahead with WWE WrestlePalooza and NXT TLC leading in to Monday’s...",
+      "link": "https://www.f4wonline.com/podcasts/wol-aew-dynamite-huge-wwe-weekend/",
       "t": "2h",
-      "dt": "2026-12-10T03:52:30+00:00"
+      "dt": "2026-12-10T21:27:10+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW Stadium Stampede Halftime Show Will Not Be Broadcast",
+      "p": "AEW's Stadium Stampede match set to take place at the halftime show of the Onion Holiday Bowl will not be broadcast on The CW, according to a CW spokesperson",
+      "link": "https://www.wrestlinginc.com/2342775/aew-stadium-stampede-halftime-show-not-broadcast/",
+      "t": "2h",
+      "dt": "2026-12-10T21:08:10+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "ASK-A-WAI: Ask Us Anything! (December 2026)",
+      "p": "John Pollock & Wai Ting answer 2+ hours of patron questions in the December Ask-A-Wai: • Grading CM Punk's 3 years back in WWE • What if Vince fought Bischoff at Slamboree '98? • Was ROH worth...",
+      "link": "https://www.postwrestling.com/2026/12/10/ask-a-wai-ask-us-anything-december-2026/",
+      "t": "3h",
+      "dt": "2026-12-10T20:47:34+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "WWE World Collide: Doomsday to stream opposite AEW Dynamite",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post WWE World Collide: Doomsday to stream opposite AEW Dynamite appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/10/wwe-world-collide-doomsday-to-stream-opposite-aew-dynamite/",
+      "t": "3h",
+      "dt": "2026-12-10T20:17:07+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "ROH on HonorClub lineup: Ten-man tag headlines tonight’s Final Battle fallout show",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post ROH on HonorClub lineup: Ten-man tag headlines tonight’s Final Battle fallout show appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/10/roh-on-honorclub-lineup-ten-man-tag-headlines-tonights-final-battle-fallout-show/",
+      "t": "3h",
+      "dt": "2026-12-10T20:03:25+00:00"
     },
     {
       "src": "Fightful",
-      "h": "Julissa Mexa Signs With AEW",
-      "p": "Julissa Mexa is All Elite. After AEW Dynamite Winter is Coming went off the air, Tony Khan announced that Julissa Mexa has signed with AEW. Khan introduced her to the audience in Monterrey,...",
-      "link": "https://www.fightful.com/wrestling-news/julissa-mexa-signs-with-aew/",
-      "t": "2h",
-      "dt": "2026-12-10T03:48:28+00:00"
+      "h": "First Music Video For New Alex Shelley/Chris Sabin Band, AEW Dynamite Highlights, More | Fight Size",
+      "p": "Here’s your fight size update for Thursday, December 10, 2026. – Alex Shelley and Chris Sabin’s new band, GRPPLNG, has released their first music video: Proud to present the premier of GRPPLNG’s...",
+      "link": "https://www.fightful.com/wrestling-news/first-music-video-for-new-alex-shelley-chris-sabin-band-aew-dynamite-highlights-more-fight-size/",
+      "t": "4h",
+      "dt": "2026-12-10T20:00:00+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Kris Statlander Talks Becoming A Triple Crown Champion In AEW",
+      "p": "Kris Statlander is happy to be a Triple Crown Champion in AEW. Statlander earned the honor at AEW Full Gear when she won the AEW Women’s Tag Team Championships with Harley Cameron. Following a top...",
+      "link": "https://www.fightful.com/wrestling-news/kris-statlander-talks-becoming-a-triple-crown-champion-in-aew/",
+      "t": "4h",
+      "dt": "2026-12-10T19:19:27+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "MJF’s Sister Alex Continues To Troll MJF, Rates His Dynamite Fit 0/10",
+      "p": "MJF’s sister Alex made her AEW debut on Wednesday’s Dynamite Winter is Coming, confronting her brother about his actions and lack of remorse in regards to putting Will Ospreay on the shelf. MJF...",
+      "link": "https://www.fightful.com/wrestling-news/mjfs-sister-alex-continues-to-troll-mjf-rates-his-dynamite-fit-0-10/",
+      "t": "4h",
+      "dt": "2026-12-10T19:10:42+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "Powell’s AEW Dynamite Hit List: Thoughts on MJF’s sister Alex debuting, a fun yet unlikely Continental Classic scenario involving Konosuke Takeshita, Bandido’s freakish strength",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post Powell’s AEW Dynamite Hit List: Thoughts on MJF’s sister Alex debuting, a fun yet unlikely Continental Classic scenario involving Konosuke...",
+      "link": "https://prowrestling.net/site/2026/12/10/powells-aew-dynamite-hit-list-thoughts-on-mjfs-sister-alex-debuting-a-fun-yet-unlikely-continental-classic-scenario-involving-konosuke-takeshita-bandidos-freakish-strength/",
+      "t": "4h",
+      "dt": "2026-12-10T19:03:06+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "Four title defenses, Young Bucks ten-man tag set for AEW Collision Winter is Coming",
-      "p": "Four title matches and a big 10-man tag are set for this Saturday’s Winter is Coming edition of AEW Collision. After making an direct challenge backstage, AEW National Champion Ilja Dragunov will...",
-      "link": "https://www.f4wonline.com/news/aew/three-title-defenses-aew-collision-winter-is-coming-lineup/",
-      "t": "3h",
-      "dt": "2026-12-10T03:47:46+00:00"
+      "h": "AEW halftime show broadcast update for Onion Holiday Bowl on The CW | Exclusive",
+      "p": "The AEW halftime show for The Onion Holiday Bowl later this month will not be airing on The CW. Asked to confirm whether the planned Stadium Stampede match and any halftime programming would be...",
+      "link": "https://www.f4wonline.com/news/aew/aew-halftime-show-broadcast-plan-for-onion-holiday-bowl-on-the-cw-exclusive/",
+      "t": "5h",
+      "dt": "2026-12-10T18:14:28+00:00"
     }
   ]
 }

@@ -1,15 +1,33 @@
 {
-  "updated": "2026-12-02T04:20:59.883234+00:00",
-  "count": 259,
+  "updated": "2026-12-12T07:39:02.138271+00:00",
+  "count": 260,
   "latest_embeds": {
-    "apple_track_id": 1000804265260,
-    "apple_slug": "when-does-the-devil-get-a-holiday",
-    "apple_title": "When Does the Devil Get a Holiday?",
-    "apple_release": "2026-11-26T21:03:00Z",
-    "spotify_episode_id": "0GWEoXt3Brap5Iq3YbZGbG",
-    "spotify_title": "When Does the Devil Get a Holiday?"
+    "apple_track_id": 1000807055968,
+    "apple_slug": "rip-punch",
+    "apple_title": "RIP Punch",
+    "apple_release": "2026-12-11T23:41:00Z",
+    "spotify_episode_id": "6h2u9tp9pfEvE5qpzx1r2g",
+    "spotify_title": "RIP Punch"
   },
   "episodes": [
+    {
+      "num": 260,
+      "title": "RIP Punch",
+      "date": "Dec 11, 2026",
+      "date_iso": "2026-12-11T23:41:00+00:00",
+      "len": "59m",
+      "blurb": "Episode 260 of the AEW-some Pod is up. Diana Prince (The Last Drive-In with Joe Bob Briggs, Halloween Ends), Johnny Taylor (The Hard Times, Stand-Up! Records, Tubi), and Gringo Fantastico (Troma’s Disasterpiece Theater) head to Monterrey for Winter is Coming. MJF gets a lecture from his own sister, then gets two...",
+      "blurb_full": "Episode 260 of the AEW-some Pod is up. Diana Prince (The Last Drive-In with Joe Bob Briggs, Halloween Ends), Johnny Taylor (The Hard Times, Stand-Up! Records, Tubi), and Gringo Fantastico (Troma’s Disasterpiece Theater) head to Monterrey for Winter is Coming. MJF gets a lecture from his own sister, then gets two rungs up a ladder before remembering he has a fear of heights and a translator. The Cut and Mercedes Moné turn a ten person brawl into a pile of heels, Hangman and Takeshita stay alive in the Continental Classic, and Bandido and Brody King remind everyone why they’re a team. We also send our best to Bandido’s ankle, and the standings board looks like a group project. Rate, review, and subscribe, or Jon Cruz translates your group chat out loud, in front of everyone, twice. This episode is presented by Kalshi, the prediction market for sports, news and more. Try Kalshi today! Trade $25, get $25 when you sign up with code BLEAV at https:// kalshi.com/r/BLEAV",
+      "audio": "https://pdrl.fm/747638/pscrb.fm/rss/p/mgln.ai/e/1385/injector.simplecastaudio.com/69a332b7-e422-4daa-9df1-e77881cf2ba1/episodes/98a5f816-c403-457a-a90f-018c8bd7a88a/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=69a332b7-e422-4daa-9df1-e77881cf2ba1&amp;awEpisodeId=98a5f816-c403-457a-a90f-018c8bd7a88a&amp;feed=nroyEyaj",
+      "link": "https://bleav.com/shows/the-aew-some-pod/episodes/episode-260/",
+      "guid": "ab8ca74d-9fcd-4026-95b2-9fe62c7f7c93",
+      "image": "",
+      "simplecast_id": "98a5f816-c403-457a-a90f-018c8bd7a88a",
+      "apple_track_id": 1000807055968,
+      "apple_slug": "rip-punch",
+      "spotify_episode_id": "6h2u9tp9pfEvE5qpzx1r2g",
+      "slug": "rip-punch"
+    },
     {
       "num": 258,
       "title": "When Does the Devil Get a Holiday?",
@@ -25,7 +43,6 @@
       "simplecast_id": "7df02fd7-48f4-4647-8003-3ee3c44d8f0f",
       "apple_track_id": 1000804265260,
       "apple_slug": "when-does-the-devil-get-a-holiday",
-      "spotify_episode_id": "0GWEoXt3Brap5Iq3YbZGbG",
       "slug": "when-does-the-devil-get-a-holiday"
     },
     {
@@ -3407,9 +3424,7 @@
       "guid": "73423188-8628-4b5e-bc57-bcb0eb8ca168",
       "image": "https://image.simplecastcdn.com/images/69a332/69a332b7-e422-4daa-9df1-e77881cf2ba1/ce4eb996-76dd-42fb-a064-604d63b5f83b/3000x3000/5aabcb8eeea6f388547e78f194bed4fc.jpg?aid=rss_feed",
       "simplecast_id": "ce4eb996-76dd-42fb-a064-604d63b5f83b",
-      "apple_track_id": 1000637993907,
-      "apple_slug": "episode-58-recapping-dynamite-previewing-collision",
-      "slug": "episode-58-recapping-dynamite-previewing-collision"
+      "slug": "episode-58-recapping-dynamite-previewing-collision-for-december-6-december-9"
     },
     {
       "num": 57,

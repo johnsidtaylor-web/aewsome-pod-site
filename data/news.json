@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-11T14:57:28.138580+00:00",
+  "updated": "2026-12-12T07:39:13.439957+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (1 AEW items)",
+    "Fightful": "ok (0 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (6 AEW items)",
+    "POST Wrestling": "ok (5 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (6 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Fightful",
-      "h": "Adam Priest Talks ROH TV Title Win, ‘I Think It’s Well Deserved’",
-      "p": "Adam Priest is happy with his big title win. Priest was able to capture gold at the ROH Final Battle pay-per-view, defeating Action Andretti and ELP to become the new ROH World Television...",
-      "link": "https://www.fightful.com/wrestling-news/adam-priest-talks-roh-tv-title-win-i-think-its-well-deserved/",
-      "t": "19m",
-      "dt": "2026-12-11T14:37:56+00:00"
+      "src": "Wrestling Observer",
+      "h": "AEW Dynamite Winter is Coming TV ratings released",
+      "p": "This past Wednesday’s Winter is Coming edition of AEW Dynamite hit its best viewership in three weeks. The two+ hour show on TBS brought in 702,000 viewers, up six percent from the prior week. Of...",
+      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-winter-is-coming-2026-tv-ratings-released/",
+      "t": "4h",
+      "dt": "2026-12-12T03:15:15+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Bandido injury update ahead of next AEW Dynamite | Exclusive",
+      "p": "Bandido is hoping to wrestle on Wednesday’s Dynamite despite suffering an ankle injury. Our own Bryan Alvarez provided an update on Bandido’s condition on Friday. “Update on Bandido is his ankle...",
+      "link": "https://www.f4wonline.com/news/aew/bandido-injury-update-ahead-of-next-aew-dynamite-exclusive/",
+      "t": "5h",
+      "dt": "2026-12-12T02:13:13+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "AEW Dynamite & Collision Viewership & Ratings Report: 12/2/2026",
-      "p": "Both AEW Dynamite and Collision saw an increase in viewership for their December 2, 2026 episodes, while their ratings remained largely the same.",
-      "link": "https://www.wrestlinginc.com/2343062/aew-dynamite-collision-viewership-ratings-december-2-2026/",
-      "t": "57m",
-      "dt": "2026-12-11T14:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Bandido shows off extent of ankle injury following AEW Dynamite",
-      "p": "Bandido showed off his ankle injury following AEW Dynamite: Winter is Coming. He faced tag team partner Brody King in the Continental Classic Blue League on the Winter is Coming edition of AEW...",
-      "link": "https://www.f4wonline.com/news/aew/bandido-shows-off-extent-of-ankle-injury-following-aew-dynamite/",
-      "t": "1h",
-      "dt": "2026-12-11T13:51:45+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Details on AEW’s plans for MJF’s sister | Exclusive",
-      "p": "Bryan Alvarez is reporting that MJF’s sister is expected to become a regular on AEW programming. Alex Herzog, one of MJF’s two sisters, appeared in the opening segment of AEW Dynamite Winter is...",
-      "link": "https://www.f4wonline.com/news/aew/details-aew-plans-mjf-sister/",
-      "t": "1h",
-      "dt": "2026-12-11T13:39:14+00:00"
+      "h": "AEW's Ilja Dragunov Nearly Pursued Another Combat Sport Before Wrestling",
+      "p": "Before being given an opportunity to train as a pro wrestler, AEW star Ilja Dragunov strongly considered training in another combat sport.",
+      "link": "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing/",
+      "t": "5h",
+      "dt": "2026-12-12T02:00:00+00:00"
     },
     {
       "src": "POST Wrestling",
-      "h": "Weekend TV Guide: Wrestlepalooza returns, World Tag League comes to an end & more",
-      "p": "A preview of this weekend's top professional wrestling events on TV & streaming, including shows from WWE, AEW, NJPW, CMLL and more. The post Weekend TV Guide: Wrestlepalooza returns, World Tag...",
-      "link": "https://www.postwrestling.com/2026/12/11/weekend-tv-guide-wrestlepalooza-returns-world-tag-league-comes-to-an-end-more/",
-      "t": "1h",
-      "dt": "2026-12-11T13:00:21+00:00"
+      "h": "MyAEW to carry GCW’s December events following TrillerTV collapse",
+      "p": "Game Changer Wrestling has reached an agreement for MyAEW to carry its four remaining events of 2026 on pay-per-view. The post MyAEW to carry GCW’s December events following TrillerTV collapse...",
+      "link": "https://www.postwrestling.com/2026/12/11/myaew-to-carry-gcws-december-events-following-trillertv-collapse/",
+      "t": "6h",
+      "dt": "2026-12-12T01:16:53+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "Update on Will Ospreay’s possible NJPW Wrestle Kingdom 21 replacement | Exclusive",
-      "p": "Bryan Alvarez says that if Will Ospreay is unable to wrestle at NJPW Wrestle Kingdom 21 at the Tokyo Dome on January 4, 2027, there has been talk of Kyle Fletcher being his replacement. Ospreay...",
-      "link": "https://www.f4wonline.com/news/new-japan/update-will-ospreay-possible-njpw-wrestle-kingdom-21-replacement/",
-      "t": "1h",
-      "dt": "2026-12-11T12:58:54+00:00"
+      "h": "GCW to stream December events on MyAEW",
+      "p": "GCW has found a new streaming home for the remainder of 2026. The promotion announced on Friday that its remaining December events will stream on MyAEW. The four events will be available for...",
+      "link": "https://www.f4wonline.com/news/other-wrestling/gcw-to-stream-december-events-on-myaew/",
+      "t": "6h",
+      "dt": "2026-12-12T00:47:09+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW Dynamite rating (12/9): Did the Winter is Coming theme boost the numbers?",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite rating (12/9): Did the Winter is Coming theme boost the numbers? appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/11/aew-dynamite-rating-12-9-did-the-winter-is-coming-theme-boost-the-numbers/",
+      "t": "7h",
+      "dt": "2026-12-12T00:06:26+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "AEW name teaming with Mistico for tonight’s CMLL Viernes Espectacular (December 11 2026)",
-      "p": "The next CMLL card takes place tonight (Friday, December 11) from Arena Mexico in Mexico City, Distrito Federal. The full card for the show has been confirmed, including a main event featuring El...",
-      "link": "https://www.f4wonline.com/news/mexico/speedball-mike-bailey-aew-mistico-cmll-viernes-espectacular-12-11-2026/",
-      "t": "3h",
-      "dt": "2026-12-11T11:03:32+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/10 – The Fix Mailbag w/Todd & Wade (pt. 2 of 2): What if McMahon did agree to fight Bischoff, Million Dollar belt, TKO’s lack of corporate awareness, Nick Wayne or Je’Von Evans, AEW Revolution main event, unionizing (76 min.)",
-      "p": "SHOW SUMMARY: In this week’s The Fix Mailbag with PWTorch VIP analyst Todd Martin and host PWTorch editor Wade Keller, they answer emails from VIP members on the following topics: Does Tony Khan...",
-      "link": "https://www.pwtorch.com/site/2026/12/10/vip-podcast-12-10-the-fix-mailbag-w-todd-wade-pt-2-of-2-what-if-mcmahon-did-agree-to-fight-bischoff-million-dollar-belt-tkos-lack-of-corporate-awareness-nick-wayne-or-jevon-evan/",
-      "t": "10h",
-      "dt": "2026-12-11T04:41:42+00:00"
+      "h": "AEW signs two former TNA wrestlers to contracts",
+      "p": "According to a new report, Mance Warner and Steph De Lander are officially #AllElite. Fightful Select reported Friday that the married couple are now under contract, assumed to be for both AEW and...",
+      "link": "https://www.f4wonline.com/news/aew-signs-mance-warner-steph-de-lander-roh-contracts/",
+      "t": "8h",
+      "dt": "2026-12-11T23:04:55+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "ROH announces in-ring debut date for Steve Maclin",
-      "p": "After making his surprise debut at last Friday’s Final Battle, former TNA World Champion Steve Maclin’s in-ring debut for Ring of Honor now has a date attached. Announced during their Thursday...",
-      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-announces-in-ring-debut-date-for-steve-maclin/",
-      "t": "11h",
-      "dt": "2026-12-11T03:33:18+00:00"
+      "h": "Subscribers only: Bandido, Tommaso Ciampa AEW injury updates",
+      "p": "In a subscribers-only article, Bryan Alvarez gives the latest on Bandido and Tommaso Ciampa’s injuries. Click Here to Read (subscription needed)",
+      "link": "https://www.f4wonline.com/news/aew/subscribers-only-bandido-tommaso-ciampa-aew-injury-updates/",
+      "t": "9h",
+      "dt": "2026-12-11T22:25:59+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "The Onion’s CEO gives update on Holiday Bowl AEW halftime show: ‘They just made this even more exciting’",
-      "p": "After our website exclusively reported Thursday that the AEW-powered halftime show for The Onion Holiday Bowl would not air on The CW, the head of The Onion has a message for fans: be cool. Ben...",
-      "link": "https://www.f4wonline.com/news/aew/onion-ceo-holiday-bowl-aew-halftime-havoc/",
-      "t": "11h",
-      "dt": "2026-12-11T03:12:11+00:00"
+      "h": "Subscribers only: Update on Will Ospreay’s injury recovery, Wrestle Kingdom status",
+      "p": "Our Bryan Alvarez has an exclusive update on Will Ospreay’s recovery and how determined Ospreay is to make it back in time for NJPW Wrestle Kingdom 21. Click Here to Read (subscription needed)",
+      "link": "https://www.f4wonline.com/news/aew/subscribers-only-update-on-will-ospreays-injury-recovery-wrestle-kingdom-status/",
+      "t": "9h",
+      "dt": "2026-12-11T22:22:55+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "Tony Khan Comments On Possible Tag Team Tournament In AEW",
-      "p": "AEW owner Tony Khan comments on doing a possible tag tournament in AEW that is similar to the Continental Classic, admitting he is open to the idea",
-      "link": "https://www.wrestlinginc.com/2340251/aew-tony-khan-comments-possible-tag-team-tournament/",
+      "h": "Backstage Report On MJF's Sister Alex Herzog Appearing On AEW Dynamite",
+      "p": "The on-screen family affair between MJF and his real-life sister is only just the beginning of what will be seen on AEW programming, according to new reports.",
+      "link": "https://www.wrestlinginc.com/2343857/backstage-report-on-mjfs-sister-alex-herzog-appearing-on-aew-dynamite/",
       "t": "12h",
-      "dt": "2026-12-11T02:00:00+00:00"
+      "dt": "2026-12-11T19:26:28+00:00"
     },
     {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/10 – WKH – The News: Rhea Ripley p.r. interview doesn’t mention Bronson, Logan Paul tribute to Bronson, attendance and ratings updates, new Dynamite Kid biopic details (18 min.)",
-      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller covers these topics: Notes on a Rhea Ripley media interview in Australia that didn’t bring up Bronson Reed...",
-      "link": "https://www.pwtorch.com/site/2026/12/10/vip-podcast-12-10-wkh-the-news-rhea-ripley-p-r-interview-doesnt-mention-bronson-logan-paul-tribute-to-bronson-attendance-and-ratings-updates-new-dynamite-kid-biopic-details-18-min/",
+      "src": "Wrestling Inc",
+      "h": "Backstage Report On Will Ospreay's Possible Replacement For NJPW Wrestle Kingdom 21",
+      "p": "Will Ospreay relinquished the AEW World title due to a concussion, which also puts his Wrestle Kingdom 21 match in jeopardy. A potential replacement has emerged.",
+      "link": "https://www.wrestlinginc.com/2343772/njpw-wrestle-kingdom-21-will-ospreay-kyle-fletcher-possible-replacement-backstage-report/",
+      "t": "12h",
+      "dt": "2026-12-11T18:41:19+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Bandido Provides Graphic Update On Leg Injury",
+      "p": "Bandido was injured while facing his tag team partner Brody King in AEW's C2 tournament. He has posted two updates of his injured ankle on social media.",
+      "link": "https://www.wrestlinginc.com/2343479/aew-bandido-provids-graphic-update-c2-injury/",
       "t": "15h",
-      "dt": "2026-12-10T23:21:01+00:00"
+      "dt": "2026-12-11T16:22:54+00:00"
     }
   ]
 }

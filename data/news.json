@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-12T23:59:53.310022+00:00",
+  "updated": "2026-12-13T13:18:02.770294+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (5 AEW items)",
+    "Fightful": "ok (0 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (2 AEW items)",
+    "POST Wrestling": "ok (4 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (5 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Fightful",
-      "h": "MJF Offers To Pay For A Fan To Attend AEW Dynamite For A Very Specific Reason",
-      "p": "MJF is our scumbag. Nick Bell, a wrestling fan and content creator with cerebral palsy, was hoping to go to AEW Dynamite in Cedar Park, TX on January 6 as he’s been trying to go to AEW events for...",
-      "link": "https://www.fightful.com/wrestling-news/mjf-offers-to-pay-for-a-fan-to-attend-aew-dynamite-for-a-very-specific-reason/",
-      "t": "4m",
-      "dt": "2026-12-12T23:55:19+00:00"
+      "src": "ProWrestling.net",
+      "h": "AEW Worlds End lineup: New AEW World Champion to be crowned on Saturday’s final pay-per-view of 2026",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Worlds End lineup: New AEW World Champion to be crowned on Saturday’s final pay-per-view of 2026 appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/13/aew-worlds-end-lineup-new-aew-world-champion-to-be-crowned-on-saturdays-final-pay-per-view-of-2026/",
+      "t": "1h",
+      "dt": "2026-12-13T12:00:19+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Swerve Strickland Recalls Meeting The Rock During WWE Run",
+      "p": "AEW's Swerve Strickland recalled meeting The Rock in WWE and expressed admiration for him while explaining why he didn't model his character after him.",
+      "link": "https://www.wrestlinginc.com/2343071/aew-swerve-strickland-the-rock-wwe/",
+      "t": "8h",
+      "dt": "2026-12-13T04:59:00+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "12/12 Pruett’s AEW Collision audio review: Ilja Dragunov vs. Josh Alexander for the AEW National Championship, Mistico and Mascara Dorada vs. Dezmond Xavier and Myron Reed for the ROH Tag Team Titles",
+      "p": "By Will Pruett, ProWrestling.net Co-Senior... The post 12/12 Pruett’s AEW Collision audio review: Ilja Dragunov vs. Josh Alexander for the AEW National Championship, Mistico and Mascara Dorada vs....",
+      "link": "https://prowrestling.net/site/2026/12/12/12-12-pruetts-aew-collision-audio-review-ilja-dragunov-vs-josh-alexander-for-the-aew-national-championship-mistico-and-mascara-dorada-vs-dezmond-xavier-and-myron-reed-for-the-roh-tag-team-titles/",
+      "t": "8h",
+      "dt": "2026-12-13T04:46:15+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "Stardom wrestler challenges Mercedes Mone for AEW World’s End",
-      "p": "Another Stardom wrestler is seeking to challenge Mercedes Mone, this time at Worlds End. Shortly before AEW Collision on Saturday, the company posted a promo by Starlight Kid on social media. She...",
+      "h": "Trios title defense added to AEW Worlds End",
+      "p": "The card for next weekend’s AEW Worlds End is starting to fill up with a second title defense added on Saturday. Following Brian Cage, Jake Doyle and Mark Davis jumping The Dangerous New Level...",
+      "link": "https://www.f4wonline.com/news/aew/aew-trios-titles-worlds-end-dangerous-new-level-don-callis-family/",
+      "t": "8h",
+      "dt": "2026-12-13T04:45:17+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "AEW Winter Is Coming Collision Results (12/12): Dragunov vs. Josh Alexander for National title, Wrathlander defend tag titles against Athena & Starkz, MCMG team with Young Bucks, New Level & Swerve in action, Darby Allin and Steve Borden return match",
+      "p": "AEW “WINTER IS COMING” COLLISION REPORT DECEMBER 12, 2026 (recorded 12/9) MONTERREY, MEXICO AT ARENA MONTERREY AIRED ON TNT & HBO MAX REPORT BY JOSHUA WHITE, PWTORCH CONTRIBUTOR Commentators:...",
+      "link": "https://www.pwtorch.com/site/2026/12/12/aew-winter-is-coming-collision-results-12-12-dragunov-vs-josh-alexander-for-national-title-wrathlander-defend-tag-titles-against-athena-starkz-mcmg-team-with-young-bucks-new-level-s/",
+      "t": "9h",
+      "dt": "2026-12-13T04:11:40+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "AEW Collision Winter is Coming Results: Trios title match set for Worlds End, Wardlow targets Allin",
+      "p": "The Dangerous New Level will defend the AEW World Trios Championship against the Don Callis Family at Worlds End following an attack on Saturday’s Winter is Coming edition of Collision. The post...",
+      "link": "https://www.postwrestling.com/2026/12/12/aew-collision-winter-is-coming-results-trios-title-match-set-for-worlds-end-wardlow-targets-allin/",
+      "t": "9h",
+      "dt": "2026-12-13T03:52:25+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "AEW Collision: Winter is Coming Review 12/12/26",
+      "p": "Kate from Montreal & Andrew from Cape Breton review AEW Collision: Winter is Coming w/ Dragunov vs. Alexander for the National title, plus Trios, Women’s Tag and ROH Tag title matches. The post...",
+      "link": "https://www.postwrestling.com/2026/12/12/aew-collision-winter-is-coming-12-12-26-review-live-1015pm-et/",
+      "t": "9h",
+      "dt": "2026-12-13T03:19:42+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF & Kyle Fletcher face-off, Adam Copeland/Mick Foley talk part of AEW Dynamite/Collision additions",
+      "p": "The card for this Wednesday’s three-hour AEW Dynamite & Collision appears nearly set. Announced during Saturday’s Winter is Coming edition of Collision, the two combatants for the vacant AEW World...",
+      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-collison-lineup-mjf-fletcher-jim-ross/",
+      "t": "10h",
+      "dt": "2026-12-13T02:51:36+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "Mercedes Moné to defend AEW Women’s World Championship against Starlight Kid at Worlds End",
+      "p": "Mercedes Moné will defend the AEW Women’s World Championship against STARDOM’s Starlight Kid at Worlds End. The post Mercedes Moné to defend AEW Women’s World Championship against Starlight Kid at...",
+      "link": "https://www.postwrestling.com/2026/12/12/mercedes-mone-to-defend-aew-womens-world-championship-against-starlight-kid-at-worlds-end/",
+      "t": "10h",
+      "dt": "2026-12-13T02:29:11+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Mercedes Mone Women’s World title defense official for AEW Worlds End",
+      "p": "Hours after another Stardom wrestler made her claim to challenge Mercedes Mone at AEW Worlds End, the match was made official during Saturday’s episode of Collision. Mone will put her AEW Women’s...",
       "link": "https://www.f4wonline.com/news/aew/stardom-wrestler-challenges-mercedes-mone-for-aew-worlds-end/",
-      "t": "20m",
-      "dt": "2026-12-12T23:39:46+00:00"
+      "t": "10h",
+      "dt": "2026-12-13T02:25:02+00:00"
     },
     {
-      "src": "Fightful",
-      "h": "Cheerleader Melissa Returning To The Ring At Marvelous Los Angeles",
-      "p": "Cheerleader Melissa is getting back in the ring. West Coast Pro Wrestling announced that Melissa will compete at Marvelous Los Angeles on Friday, April 9. The event is part of AEW Revolution...",
-      "link": "https://www.fightful.com/wrestling-news/cheerleader-melissa-returning-to-the-ring-at-marvelous-los-angeles/",
-      "t": "2h",
-      "dt": "2026-12-12T21:16:33+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "‘The Butcher’ Andy Williams Memorial Show Set For March 2027",
-      "p": "Andy Williams, known as The Butcher in AEW and wrestling, will be honored in March. The show will be held at Buffalo River Works on Friday, March 12. There will be pro wrestling at 7 PM ET and a...",
-      "link": "https://www.fightful.com/wrestling-news/the-butcher-andy-williams-memorial-show-set-for-march-2027/",
-      "t": "3h",
-      "dt": "2026-12-12T20:19:31+00:00"
+      "src": "Wrestling Observer",
+      "h": "AEW Collision Winter is Coming live results: Four title matches",
+      "p": "AEW Collision Winter is Coming airs tonight on TNT and HBO Max. Eight matches are scheduled for this week’s show, which was taped on Wednesday at Arena Monterrey in Monterrey, Nuevo Leon, Mexico....",
+      "link": "https://www.f4wonline.com/news/aew/aew-results/aew-collision-winter-is-coming-live-results-four-title-matches/",
+      "t": "13h",
+      "dt": "2026-12-13T00:15:00+00:00"
     },
     {
       "src": "Wrestling Observer",
       "h": "AEW Continental Classic matches are getting too long | Big Vinny V",
       "p": "AEW held four Continental Classic matches on Dynamite this week, and three of them went over 15 minutes. That has become the norm in this year’s tournament, with most matches threatening to go the...",
       "link": "https://www.f4wonline.com/opinion/aew-continental-classic-matches-are-getting-too-long-big-vinny-v/",
-      "t": "3h",
+      "t": "17h",
       "dt": "2026-12-12T20:05:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Swerve Strickland Says Partnership With New Level (Fka New Day) Goes Back To WWE",
-      "p": "The Dangerous New Day has found success in AEW. During a new interview, Swerve Strickland discussed how they met when they were all still in WWE.",
-      "link": "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods/",
-      "t": "3h",
-      "dt": "2026-12-12T20:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Triple H Recalls AEW's Bryan Danielson Trying To Fight Him In WWE After Match Stoppage",
-      "p": "WWE CCO Triple H has recalled a backstage confrontation with Bryan Danielson over the former's decision to stop a match involving the latter.",
-      "link": "https://www.wrestlinginc.com/2343090/triple-h-aew-bryan-danielson-fight-wwe-match-stoppage-injury-randy-orton/",
-      "t": "4h",
-      "dt": "2026-12-12T19:30:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "RevPro Live In London 114 Results (12/6)",
-      "p": "Revolution Pro Wrestling held its RevPro Live in London 114 event on December 6 from Porchester Hall in London, England. Full results are below. RevPro Live In London 114 Results (12/6) Jay Joshua...",
-      "link": "https://www.fightful.com/wrestling-news/revpro-live-in-london-114-results-12-6/",
-      "t": "4h",
-      "dt": "2026-12-12T19:24:27+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Adam Priest Knocks Wrestlers That Complain About AEW/ROH Catering, ‘Get Fucked’",
-      "p": "Adam Priest wants wrestlers to stop complaining about free food. Free catering has been a staple of major wrestling promotions for decades at this point. Despite being compensated very well, some...",
-      "link": "https://www.fightful.com/wrestling-news/adam-priest-knocks-wrestlers-that-complain-about-aew-roh-catering-get-fucked/",
-      "t": "5h",
-      "dt": "2026-12-12T18:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW name in tonight’s CMLL Sabados de Coliseo main event (12-12-2026)",
-      "p": "The next CMLL card takes tonight (Saturday, December 12 2026) from the Arena Coliseo de Mexico City in Mexico City, Distrito Federal. The full card for the show has been confirmed, including a...",
-      "link": "https://www.f4wonline.com/news/mexico/aew-mike-bailey-tonight-cmll-sabados-de-coliseo-main-event-12-12-2026/",
-      "t": "6h",
-      "dt": "2026-12-12T17:32:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Possible Will Ospreay replacement for NJPW Wrestle Kingdom 21",
-      "p": "If Will Ospreay isn’t able to make it back in time for NJPW Wrestle Kingdom 21, it looks like HENARE will be the person to take his place. NJPW has released a backstage promo with HENARE saying he...",
-      "link": "https://www.f4wonline.com/news/new-japan/possible-will-ospreay-replacement-for-njpw-wrestle-kingdom-21/",
-      "t": "7h",
-      "dt": "2026-12-12T16:21:31+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "MJF Explains Why AEW's Success Has Made Eric Bischoff 'Miserable'",
-      "p": "Former AEW World Champion MJF thinks the company's success has been to Eric Bischoff's chagrin.",
-      "link": "https://www.wrestlinginc.com/2342886/aew-mjf-eric-bischoff-explains-success-miserable/",
-      "t": "7h",
-      "dt": "2026-12-12T16:00:00+00:00"
     }
   ]
 }

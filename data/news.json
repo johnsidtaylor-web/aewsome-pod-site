@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-14T04:59:57.670412+00:00",
+  "updated": "2026-12-14T22:26:16.086711+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (4 AEW items)",
+    "Fightful": "ok (3 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
-    "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (3 AEW items)",
+    "PWTorch": "ok (5 AEW items)",
+    "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (3 AEW items)",
+    "Wrestling Inc": "ok (6 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Fightful",
-      "h": "AZM Says She Has ‘Absolutely No Desire’ To Move To The United States Permanently",
-      "p": "AZM says she doesn’t have any desire to move to the United States permanently. The wrestler faced Mercedes Moné on 12/5 AEW Collision, challenging for the AEW Women’s World Championship but came...",
-      "link": "https://www.fightful.com/wrestling-news/azm-says-she-has-absolutely-no-desire-to-move-to-the-united-states-permanently/",
-      "t": "36m",
-      "dt": "2026-12-14T04:22:55+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "AZM On Facing Mercedes Moné On AEW Collision: ‘I Do Think It’s Meaningless Unless I Win’",
-      "p": "AZM comments on facing Mercedes Moné on AEW Collision. On 12/5 AEW Collision, Mercedes Moné successfully defended her AEW Women’s World Championship against AZM. Speaking to the press about this...",
-      "link": "https://www.fightful.com/wrestling-news/azm-on-facing-mercedes-mone-on-aew-collision-i-do-think-its-meaningless-unless-i-win/",
-      "t": "49m",
-      "dt": "2026-12-14T04:10:05+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "MJF Says AEW Surpassing WCW Nitro Has ‘Got To Be Kind Of A Bitter Pill To Swallow’ For Eric Bischoff",
-      "p": "MJF comments on Eric Bischoff. Speaking with Dan Soder recently, MJF said that Eric Bischoff has been “really cool” to him every time these two met, and that AEW surpassing WCW Nitro is “kind of a...",
-      "link": "https://www.fightful.com/wrestling-news/mjf-says-aew-surpassing-wcw-nitro-has-got-to-be-kind-of-a-bitter-pill-to-swallow-for-eric-bischoff/",
-      "t": "1h",
-      "dt": "2026-12-14T03:54:19+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Ring of Honor TV taping spoilers: Notable former WWE wrestler debuts, World title defense",
-      "p": "The following are Ring of Honor TV taping spoilers from WJCT Studios in Jacksonville, Florida, Sunday.",
-      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-tv-taping-spoilers-tyler-breeze-calvin-tankman-steve-maclin/",
-      "t": "1h",
-      "dt": "2026-12-14T03:46:12+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Daily Update: WWE Wrestlepalooza, Charlotte Flair, AEW Continental Classic",
-      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter Among the topics covered: FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Sunday Update WWE...",
-      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-wwe-wrestlepalooza-charlotte-flair-aew-continental-classic/",
-      "t": "3h",
-      "dt": "2026-12-14T01:41:16+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Daryl Apparyl Joins AEW Wardrobe Team",
-      "p": "Daryl Apparyl joins the wardrobe team. Taking to social media, Daryl Apparyl shared the news that they are joining the All Elite Wrestling wardrobe team. “Daryl Apparyl is All Elite! 😺 For the...",
-      "link": "https://www.fightful.com/wrestling-news/daryl-apparyl-joins-aew-wardrobe-team/",
-      "t": "3h",
-      "dt": "2026-12-14T01:01:39+00:00"
-    },
-    {
       "src": "PWTorch",
-      "h": "FREE PODCAST 12/13 – PWTorch Dailycast – All Elite Conversation Club with Dehnel & Kanner: Winter is here! (106 min.)",
-      "p": "SHOW SUMMARY: In this week’s episode of All Elite Conversation Club, PWTorch contributors Joel Dehnel and Gregg Kanner discuss this past Wednesday’s Dynamite: Winter Is Coming from Monterrey,...",
-      "link": "https://www.pwtorch.com/site/2026/12/13/free-podcast-12-13-pwtorch-dailycast-all-elite-conversation-club-with-dehnel-kanner-winter-is-here-106-min/",
-      "t": "5h",
-      "dt": "2026-12-13T23:39:39+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "AEW COLLISION HITS & MISSES (12/12): Dragunov retains, Wardlow targets Darby, Wrathlander vs. Athena & Billie Starkz, MCMG and Young Bucks tension",
-      "p": "To help add context, my “Hits” are ordered from best to worst. With that said, let’s move into the high points of this week’s episode. HITS MONTERREY CROWD – HIT It’s very difficult for a [...]",
-      "link": "https://www.pwtorch.com/site/2026/12/13/aew-collision-hits-misses-12-12-dragunov-retains-wardlow-targets-darby-wrathlander-vs-athena-billie-starkz-mcmg-and-young-bucks-tension/",
-      "t": "5h",
-      "dt": "2026-12-13T23:18:46+00:00"
+      "h": "AEW RISING AND FADING STARS: Jon Moxley’s star power on full display in Mexico, The Cut faction still failing to gain any traction but how to fix that",
+      "p": "Welcome everyone! We are down to the last week of the C2 and we could have a three-way tie in the Gold League. I told you who I would love to see in the [...]",
+      "link": "https://www.pwtorch.com/site/2026/12/14/aew-rising-and-fading-stars-jon-moxleys-star-power-on-full-display-in-mexico-the-cut-faction-still-failing-to-gain-any-traction/",
+      "t": "9m",
+      "dt": "2026-12-14T22:16:22+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "Speedball Mike Bailey Calls Out MJF For Not Being AEW Champion",
-      "p": "For months, MJF has carried around his \"Big Burberry Belt\" despite losing the AEW World Championship over the summer.",
-      "link": "https://www.wrestlinginc.com/2343860/speedball-mike-bailey-calls-out-mjf-not-aew-champion/",
-      "t": "6h",
-      "dt": "2026-12-13T22:00:00+00:00"
+      "h": "Dave Meltzer Offers Update On Will Ospreay's Injury Status In AEW",
+      "p": "Dave Meltzer's update on Will Ospreay's injury status reveals the AEW star's vision has improved, though there's still no word on when he'll be cleared",
+      "link": "https://www.wrestlinginc.com/2346017/aew-dave-meltzer-will-ospreay-update-injury-status/",
+      "t": "12m",
+      "dt": "2026-12-14T22:13:14+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "POST NEWS: Vince McMahon documentary announced, Anthony Bowens re-signs with AEW",
+      "p": "Jack Wannan recaps the news, including a new Vince McMahon documentary coming next month, contract news for Anthony Bowens & weekend recap. Available for Double Double & Espresso members at...",
+      "link": "https://www.postwrestling.com/2026/12/14/post-news-vince-mcmahon-documentary-announced-anthony-bowens-re-signs-with-aew/",
+      "t": "43m",
+      "dt": "2026-12-14T21:42:29+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Details On New AEW Contract For Anthony Bowens",
+      "p": "Anthony Bowens is staying with AEW. Bowens first announced the news in a social media post on Monday, saying that he is staying home because he loves the sickos too much. Fightful Select followed...",
+      "link": "https://www.fightful.com/wrestling-news/details-on-new-aew-contract-for-anthony-bowens/",
+      "t": "55m",
+      "dt": "2026-12-14T21:30:37+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "AEW’s Jay Lethal says he’s entering the ‘wind-down’ of his wrestling career",
-      "p": "Jay Lethal says he’s entering the “wind-down” of his wrestling career. During an interview with Chris Van Vliet published on Thursday and recorded on the Jericho cruise, Lethal was asked how he...",
-      "link": "https://www.f4wonline.com/news/ring-of-honor/aew-jay-lethal-entering-wind-down-wrestling-career/",
-      "t": "9h",
-      "dt": "2026-12-13T19:18:52+00:00"
+      "h": "AEW announces pre-Revolution 2027 tour dates",
+      "p": "AEW is gearing up for its big Revolution 2027 event by unveiling a list of a dozen show dates leading into the pay-per-view. The 12 dates consist of standalone Dynamite and Collision episodes,...",
+      "link": "https://www.f4wonline.com/news/aew/aew-announces-pre-revolution-2027-tour-dates/",
+      "t": "1h",
+      "dt": "2026-12-14T20:26:20+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "GCW Announces Joey Janela’s Spring Break 11 Is Sold Out",
+      "p": "GCW is moving tickets for AEW Revolution weekend. The promotion took to social media on Monday, revealing that Joey Janela’s Spring Break 11 has sold out just hours after tickets went on sale. The...",
+      "link": "https://www.fightful.com/wrestling-news/gcw-announces-joey-janelas-spring-break-11-is-sold-out/",
+      "t": "2h",
+      "dt": "2026-12-14T20:25:08+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Mystery Wrestling During AEW Revolution Week Sells Out",
+      "p": "Mystery Wrestling in L.A. is sold out. The announcement was made by Mystery Wrestling that their show in Los Angeles, California, during All Elite Wrestling’s Revolution weekend has sold out....",
+      "link": "https://www.fightful.com/wrestling-news/mystery-wrestling-during-aew-revolution-week-sells-out/",
+      "t": "2h",
+      "dt": "2026-12-14T20:22:02+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Anthony Bowens On Re-Signing With AEW: 'I Love You Sickos Too Much'",
+      "p": "Anthony Bowens announces he's re-signed with AEW, stating \"I love you sickos too much,\" with a report revealing Bowens will remain with AEW for five years",
+      "link": "https://www.wrestlinginc.com/2345780/anthony-bowens-re-signing-aew-love-sickos-too-much/",
+      "t": "2h",
+      "dt": "2026-12-14T20:00:59+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "MJF says AEW surpassing WCW Nitro is a ‘bitter pill’ for Eric Bischoff",
-      "p": "MJF recently addressed Eric Bischoff’s constant AEW criticism and claimed that AEW surpassing WCW Nitro has been a bitter pill for him. Speaking to Dan Soder on the Soder podcast, MJF claimed that...",
-      "link": "https://www.f4wonline.com/news/aew/mjf-aew-wcw-nitro-eric-bischoff-bitter-pill/",
-      "t": "13h",
-      "dt": "2026-12-13T15:10:00+00:00"
+      "h": "AEW Worlds End 2026 Global Start Times: US, UK, Australia, Mexico, Europe and more",
+      "p": "AEW Worlds End 2026 takes place on Saturday, December 19 from the Target Center in Minneapolis, Minnesota, with a main card start time of 7pm Eastern, 6pm Central and 4pm Pacific. The main event...",
+      "link": "https://www.f4wonline.com/event-guides/aew-worlds-end-2026-global-start-times-est-pst-gmt-us-uk-australia-mexico-europe/",
+      "t": "2h",
+      "dt": "2026-12-14T19:40:15+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW announces “The Revolution Is Here” dates with Dynamite and Collision shows leading up to the AEW Revolution pay-per-view",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW announces “The Revolution Is Here” dates with Dynamite and Collision shows leading up to the AEW Revolution pay-per-view appeared first on...",
+      "link": "https://prowrestling.net/site/2026/12/14/aew-announces-the-revolution-is-here-dates-with-dynamite-and-collision-shows-leading-up-to-the-aew-revolution-pay-per-view/",
+      "t": "2h",
+      "dt": "2026-12-14T19:35:02+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "Anthony Bowens on AEW future: ‘Your ambassador is staying HOME!’",
+      "p": "Anthony Bowens, who has been subject of speculation since his previous AEW deal reportedly ended in October, is staying with the company. The post Anthony Bowens on AEW future: ‘Your ambassador is...",
+      "link": "https://www.postwrestling.com/2026/12/14/anthony-bowens-on-aew-future-your-ambassador-is-staying-home/",
+      "t": "4h",
+      "dt": "2026-12-14T18:23:40+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "Thunder Rosa says wrestling at AEW Revolution 2027 would be ‘divine justice’",
-      "p": "Thunder Rosa believes wrestling at AEW Revolution 2027 in Los Angeles would be ‘divine justice.’ Speaking to Allenownz Wrasslin, Rosa shared that she hopes to wrestle at SoFi Stadium. She further...",
-      "link": "https://www.f4wonline.com/news/aew/thunder-rosa-aew-revolution-2027-divine-justice/",
-      "t": "14h",
-      "dt": "2026-12-13T14:00:00+00:00"
+      "h": "AEW wrestler officially re-signs with company",
+      "p": "It’s been expected for a while that Anthony Bowens would be remaining with AEW, and that is now official with Bowens himself confirming the news on social media. Bowens and his former Acclaimed...",
+      "link": "https://www.f4wonline.com/news/aew/aew-wrestler-officially-re-signs-with-company/",
+      "t": "4h",
+      "dt": "2026-12-14T18:22:09+00:00"
     }
   ]
 }

@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-13T13:18:02.770294+00:00",
+  "updated": "2026-12-14T04:59:57.670412+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (0 AEW items)",
+    "Fightful": "ok (4 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (4 AEW items)",
+    "POST Wrestling": "ok (3 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (5 AEW items)",
+    "Wrestling Inc": "ok (3 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "ProWrestling.net",
-      "h": "AEW Worlds End lineup: New AEW World Champion to be crowned on Saturday’s final pay-per-view of 2026",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Worlds End lineup: New AEW World Champion to be crowned on Saturday’s final pay-per-view of 2026 appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/13/aew-worlds-end-lineup-new-aew-world-champion-to-be-crowned-on-saturdays-final-pay-per-view-of-2026/",
+      "src": "Fightful",
+      "h": "AZM Says She Has ‘Absolutely No Desire’ To Move To The United States Permanently",
+      "p": "AZM says she doesn’t have any desire to move to the United States permanently. The wrestler faced Mercedes Moné on 12/5 AEW Collision, challenging for the AEW Women’s World Championship but came...",
+      "link": "https://www.fightful.com/wrestling-news/azm-says-she-has-absolutely-no-desire-to-move-to-the-united-states-permanently/",
+      "t": "36m",
+      "dt": "2026-12-14T04:22:55+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "AZM On Facing Mercedes Moné On AEW Collision: ‘I Do Think It’s Meaningless Unless I Win’",
+      "p": "AZM comments on facing Mercedes Moné on AEW Collision. On 12/5 AEW Collision, Mercedes Moné successfully defended her AEW Women’s World Championship against AZM. Speaking to the press about this...",
+      "link": "https://www.fightful.com/wrestling-news/azm-on-facing-mercedes-mone-on-aew-collision-i-do-think-its-meaningless-unless-i-win/",
+      "t": "49m",
+      "dt": "2026-12-14T04:10:05+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "MJF Says AEW Surpassing WCW Nitro Has ‘Got To Be Kind Of A Bitter Pill To Swallow’ For Eric Bischoff",
+      "p": "MJF comments on Eric Bischoff. Speaking with Dan Soder recently, MJF said that Eric Bischoff has been “really cool” to him every time these two met, and that AEW surpassing WCW Nitro is “kind of a...",
+      "link": "https://www.fightful.com/wrestling-news/mjf-says-aew-surpassing-wcw-nitro-has-got-to-be-kind-of-a-bitter-pill-to-swallow-for-eric-bischoff/",
       "t": "1h",
-      "dt": "2026-12-13T12:00:19+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Swerve Strickland Recalls Meeting The Rock During WWE Run",
-      "p": "AEW's Swerve Strickland recalled meeting The Rock in WWE and expressed admiration for him while explaining why he didn't model his character after him.",
-      "link": "https://www.wrestlinginc.com/2343071/aew-swerve-strickland-the-rock-wwe/",
-      "t": "8h",
-      "dt": "2026-12-13T04:59:00+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "12/12 Pruett’s AEW Collision audio review: Ilja Dragunov vs. Josh Alexander for the AEW National Championship, Mistico and Mascara Dorada vs. Dezmond Xavier and Myron Reed for the ROH Tag Team Titles",
-      "p": "By Will Pruett, ProWrestling.net Co-Senior... The post 12/12 Pruett’s AEW Collision audio review: Ilja Dragunov vs. Josh Alexander for the AEW National Championship, Mistico and Mascara Dorada vs....",
-      "link": "https://prowrestling.net/site/2026/12/12/12-12-pruetts-aew-collision-audio-review-ilja-dragunov-vs-josh-alexander-for-the-aew-national-championship-mistico-and-mascara-dorada-vs-dezmond-xavier-and-myron-reed-for-the-roh-tag-team-titles/",
-      "t": "8h",
-      "dt": "2026-12-13T04:46:15+00:00"
+      "dt": "2026-12-14T03:54:19+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "Trios title defense added to AEW Worlds End",
-      "p": "The card for next weekend’s AEW Worlds End is starting to fill up with a second title defense added on Saturday. Following Brian Cage, Jake Doyle and Mark Davis jumping The Dangerous New Level...",
-      "link": "https://www.f4wonline.com/news/aew/aew-trios-titles-worlds-end-dangerous-new-level-don-callis-family/",
-      "t": "8h",
-      "dt": "2026-12-13T04:45:17+00:00"
+      "h": "Ring of Honor TV taping spoilers: Notable former WWE wrestler debuts, World title defense",
+      "p": "The following are Ring of Honor TV taping spoilers from WJCT Studios in Jacksonville, Florida, Sunday.",
+      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-tv-taping-spoilers-tyler-breeze-calvin-tankman-steve-maclin/",
+      "t": "1h",
+      "dt": "2026-12-14T03:46:12+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Daily Update: WWE Wrestlepalooza, Charlotte Flair, AEW Continental Classic",
+      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter Among the topics covered: FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Sunday Update WWE...",
+      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-wwe-wrestlepalooza-charlotte-flair-aew-continental-classic/",
+      "t": "3h",
+      "dt": "2026-12-14T01:41:16+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Daryl Apparyl Joins AEW Wardrobe Team",
+      "p": "Daryl Apparyl joins the wardrobe team. Taking to social media, Daryl Apparyl shared the news that they are joining the All Elite Wrestling wardrobe team. “Daryl Apparyl is All Elite! 😺 For the...",
+      "link": "https://www.fightful.com/wrestling-news/daryl-apparyl-joins-aew-wardrobe-team/",
+      "t": "3h",
+      "dt": "2026-12-14T01:01:39+00:00"
     },
     {
       "src": "PWTorch",
-      "h": "AEW Winter Is Coming Collision Results (12/12): Dragunov vs. Josh Alexander for National title, Wrathlander defend tag titles against Athena & Starkz, MCMG team with Young Bucks, New Level & Swerve in action, Darby Allin and Steve Borden return match",
-      "p": "AEW “WINTER IS COMING” COLLISION REPORT DECEMBER 12, 2026 (recorded 12/9) MONTERREY, MEXICO AT ARENA MONTERREY AIRED ON TNT & HBO MAX REPORT BY JOSHUA WHITE, PWTORCH CONTRIBUTOR Commentators:...",
-      "link": "https://www.pwtorch.com/site/2026/12/12/aew-winter-is-coming-collision-results-12-12-dragunov-vs-josh-alexander-for-national-title-wrathlander-defend-tag-titles-against-athena-starkz-mcmg-team-with-young-bucks-new-level-s/",
-      "t": "9h",
-      "dt": "2026-12-13T04:11:40+00:00"
+      "h": "FREE PODCAST 12/13 – PWTorch Dailycast – All Elite Conversation Club with Dehnel & Kanner: Winter is here! (106 min.)",
+      "p": "SHOW SUMMARY: In this week’s episode of All Elite Conversation Club, PWTorch contributors Joel Dehnel and Gregg Kanner discuss this past Wednesday’s Dynamite: Winter Is Coming from Monterrey,...",
+      "link": "https://www.pwtorch.com/site/2026/12/13/free-podcast-12-13-pwtorch-dailycast-all-elite-conversation-club-with-dehnel-kanner-winter-is-here-106-min/",
+      "t": "5h",
+      "dt": "2026-12-13T23:39:39+00:00"
     },
     {
-      "src": "POST Wrestling",
-      "h": "AEW Collision Winter is Coming Results: Trios title match set for Worlds End, Wardlow targets Allin",
-      "p": "The Dangerous New Level will defend the AEW World Trios Championship against the Don Callis Family at Worlds End following an attack on Saturday’s Winter is Coming edition of Collision. The post...",
-      "link": "https://www.postwrestling.com/2026/12/12/aew-collision-winter-is-coming-results-trios-title-match-set-for-worlds-end-wardlow-targets-allin/",
-      "t": "9h",
-      "dt": "2026-12-13T03:52:25+00:00"
+      "src": "PWTorch",
+      "h": "AEW COLLISION HITS & MISSES (12/12): Dragunov retains, Wardlow targets Darby, Wrathlander vs. Athena & Billie Starkz, MCMG and Young Bucks tension",
+      "p": "To help add context, my “Hits” are ordered from best to worst. With that said, let’s move into the high points of this week’s episode. HITS MONTERREY CROWD – HIT It’s very difficult for a [...]",
+      "link": "https://www.pwtorch.com/site/2026/12/13/aew-collision-hits-misses-12-12-dragunov-retains-wardlow-targets-darby-wrathlander-vs-athena-billie-starkz-mcmg-and-young-bucks-tension/",
+      "t": "5h",
+      "dt": "2026-12-13T23:18:46+00:00"
     },
     {
-      "src": "POST Wrestling",
-      "h": "AEW Collision: Winter is Coming Review 12/12/26",
-      "p": "Kate from Montreal & Andrew from Cape Breton review AEW Collision: Winter is Coming w/ Dragunov vs. Alexander for the National title, plus Trios, Women’s Tag and ROH Tag title matches. The post...",
-      "link": "https://www.postwrestling.com/2026/12/12/aew-collision-winter-is-coming-12-12-26-review-live-1015pm-et/",
-      "t": "9h",
-      "dt": "2026-12-13T03:19:42+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF & Kyle Fletcher face-off, Adam Copeland/Mick Foley talk part of AEW Dynamite/Collision additions",
-      "p": "The card for this Wednesday’s three-hour AEW Dynamite & Collision appears nearly set. Announced during Saturday’s Winter is Coming edition of Collision, the two combatants for the vacant AEW World...",
-      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-collison-lineup-mjf-fletcher-jim-ross/",
-      "t": "10h",
-      "dt": "2026-12-13T02:51:36+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Mercedes Moné to defend AEW Women’s World Championship against Starlight Kid at Worlds End",
-      "p": "Mercedes Moné will defend the AEW Women’s World Championship against STARDOM’s Starlight Kid at Worlds End. The post Mercedes Moné to defend AEW Women’s World Championship against Starlight Kid at...",
-      "link": "https://www.postwrestling.com/2026/12/12/mercedes-mone-to-defend-aew-womens-world-championship-against-starlight-kid-at-worlds-end/",
-      "t": "10h",
-      "dt": "2026-12-13T02:29:11+00:00"
+      "src": "Wrestling Inc",
+      "h": "Speedball Mike Bailey Calls Out MJF For Not Being AEW Champion",
+      "p": "For months, MJF has carried around his \"Big Burberry Belt\" despite losing the AEW World Championship over the summer.",
+      "link": "https://www.wrestlinginc.com/2343860/speedball-mike-bailey-calls-out-mjf-not-aew-champion/",
+      "t": "6h",
+      "dt": "2026-12-13T22:00:00+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "Mercedes Mone Women’s World title defense official for AEW Worlds End",
-      "p": "Hours after another Stardom wrestler made her claim to challenge Mercedes Mone at AEW Worlds End, the match was made official during Saturday’s episode of Collision. Mone will put her AEW Women’s...",
-      "link": "https://www.f4wonline.com/news/aew/stardom-wrestler-challenges-mercedes-mone-for-aew-worlds-end/",
-      "t": "10h",
-      "dt": "2026-12-13T02:25:02+00:00"
+      "h": "AEW’s Jay Lethal says he’s entering the ‘wind-down’ of his wrestling career",
+      "p": "Jay Lethal says he’s entering the “wind-down” of his wrestling career. During an interview with Chris Van Vliet published on Thursday and recorded on the Jericho cruise, Lethal was asked how he...",
+      "link": "https://www.f4wonline.com/news/ring-of-honor/aew-jay-lethal-entering-wind-down-wrestling-career/",
+      "t": "9h",
+      "dt": "2026-12-13T19:18:52+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "AEW Collision Winter is Coming live results: Four title matches",
-      "p": "AEW Collision Winter is Coming airs tonight on TNT and HBO Max. Eight matches are scheduled for this week’s show, which was taped on Wednesday at Arena Monterrey in Monterrey, Nuevo Leon, Mexico....",
-      "link": "https://www.f4wonline.com/news/aew/aew-results/aew-collision-winter-is-coming-live-results-four-title-matches/",
+      "h": "MJF says AEW surpassing WCW Nitro is a ‘bitter pill’ for Eric Bischoff",
+      "p": "MJF recently addressed Eric Bischoff’s constant AEW criticism and claimed that AEW surpassing WCW Nitro has been a bitter pill for him. Speaking to Dan Soder on the Soder podcast, MJF claimed that...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-aew-wcw-nitro-eric-bischoff-bitter-pill/",
       "t": "13h",
-      "dt": "2026-12-13T00:15:00+00:00"
+      "dt": "2026-12-13T15:10:00+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "AEW Continental Classic matches are getting too long | Big Vinny V",
-      "p": "AEW held four Continental Classic matches on Dynamite this week, and three of them went over 15 minutes. That has become the norm in this year’s tournament, with most matches threatening to go the...",
-      "link": "https://www.f4wonline.com/opinion/aew-continental-classic-matches-are-getting-too-long-big-vinny-v/",
-      "t": "17h",
-      "dt": "2026-12-12T20:05:00+00:00"
+      "h": "Thunder Rosa says wrestling at AEW Revolution 2027 would be ‘divine justice’",
+      "p": "Thunder Rosa believes wrestling at AEW Revolution 2027 in Los Angeles would be ‘divine justice.’ Speaking to Allenownz Wrasslin, Rosa shared that she hopes to wrestle at SoFi Stadium. She further...",
+      "link": "https://www.f4wonline.com/news/aew/thunder-rosa-aew-revolution-2027-divine-justice/",
+      "t": "14h",
+      "dt": "2026-12-13T14:00:00+00:00"
     }
   ]
 }

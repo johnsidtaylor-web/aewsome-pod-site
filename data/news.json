@@ -1,22 +1,94 @@
 {
-  "updated": "2026-12-14T22:26:16.086711+00:00",
+  "updated": "2026-12-15T16:44:19.662983+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (3 AEW items)",
+    "Fightful": "ok (0 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (5 AEW items)",
-    "POST Wrestling": "ok (6 AEW items)",
+    "POST Wrestling": "ok (3 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (6 AEW items)",
+    "Wrestling Inc": "ok (5 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Worlds End 2026 Card",
+      "p": "AEW Worlds End 2026 takes place on Saturday, December 19 from the Target Center in Minneapolis, Minnesota, and the majority of the card has now been confirmed by the company. The main event sees...",
+      "link": "https://www.f4wonline.com/event-guides/aew-worlds-end-2026-card/",
+      "t": "6m",
+      "dt": "2026-12-15T16:37:56+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "GCW Promoter Provides Update On Ticket Sales For AEW Revolution Weekend Indie Shows",
+      "p": "GCW's Brett Lauderdale has announced that tickets for two shows at The Collective, which will take place over AEW Revolution weekend, have sold out.",
+      "link": "https://www.wrestlinginc.com/2346245/gcw-brett-lauderdale-aew-revolution-2027-weekend-indie-shows-ticket-sales/",
+      "t": "1h",
+      "dt": "2026-12-15T15:30:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "WWE Hall Of Famer JBL Would've Loved To Work With This Former AEW World Champion",
+      "p": "WWE HOFer JBL thinks that he and this former AEW World Champion would've had great in-ring chemistry.",
+      "link": "https://www.wrestlinginc.com/2344594/wwe-aew-world-champion-jbl-terrific-worker-bryan-danielson/",
+      "t": "3h",
+      "dt": "2026-12-15T13:30:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Former WWE champion interested in signing with AEW: ‘I would be there in a heartbeat’",
+      "p": "Matt Riddle addressed interest in potentially signing with AEW if given the opportunity. Speaking on TMZ’s Inside the Ring, Riddle stated he would jump at the opportunity if the promotion offered...",
+      "link": "https://www.f4wonline.com/news/aew/former-wwe-champion-interested-in-signing-with-aew-i-would-be-there-in-a-heartbeat/",
+      "t": "4h",
+      "dt": "2026-12-15T12:20:30+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "WOR: Dave’s miraculous recovery, WWE and AEW business, the highs and lows of the John Cena Classic",
+      "p": "Wrestling Observer Radio with Bryan Alvarez and Dave Meltzer is back with tons to talk about including Dave’s story about being wiped out by a car and his apparently miraculous healing, the...",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-daves-miraculous-recovery-wwe-and-aew-business-the-highs-and-lows-of-the-john-cena-classic/",
+      "t": "7h",
+      "dt": "2026-12-15T08:50:04+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Chris Jericho discusses differences between AEW and Attitude Era wrestling",
+      "p": "Speaking on the latest edition of Talk is Jericho, former AEW World Champion Chris Jericho explained how wrestling has changed over the years, including the differences between AEW and WWE’s...",
+      "link": "https://www.f4wonline.com/news/aew/chris-jericho-discusses-differences-between-aew-and-attitude-era-wrestling/",
+      "t": "11h",
+      "dt": "2026-12-15T05:15:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Chris Jericho fires back at critics who say he doesn’t put wrestlers over",
+      "p": "You may have heard the news that Nick Wayne recently beat Chris Jericho (twice). And he’s not the only one—Kevin Knight, Tomasso Ciampa, Ricochet, Mark Briscoe, Orange Cassidy, Mistico, Hook, and...",
+      "link": "https://www.f4wonline.com/news/aew/chris-jericho-fires-back-at-critics-who-say-he-doesnt-put-wrestlers-over/",
+      "t": "15h",
+      "dt": "2026-12-15T01:17:27+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Biggest Winners And Losers Of The Week — 12/14/2026",
+      "p": "From a handful of wrestlers who competed on WWE Wrestlepalooza to one who works for AEW, here are your WINC winners and losers for the week of 12/14/2026!",
+      "link": "https://www.wrestlinginc.com/2346114/biggest-winners-losers-week-december-14-2026/",
+      "t": "16h",
+      "dt": "2026-12-14T23:52:07+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "Former AEW Tag Team Champion re-signs",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post Former AEW Tag Team Champion re-signs appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/14/former-aew-tag-team-champion-re-signs/",
+      "t": "17h",
+      "dt": "2026-12-14T22:52:44+00:00"
+    },
     {
       "src": "PWTorch",
       "h": "AEW RISING AND FADING STARS: Jon Moxley’s star power on full display in Mexico, The Cut faction still failing to gain any traction but how to fix that",
       "p": "Welcome everyone! We are down to the last week of the C2 and we could have a three-way tie in the Gold League. I told you who I would love to see in the [...]",
       "link": "https://www.pwtorch.com/site/2026/12/14/aew-rising-and-fading-stars-jon-moxleys-star-power-on-full-display-in-mexico-the-cut-faction-still-failing-to-gain-any-traction/",
-      "t": "9m",
+      "t": "18h",
       "dt": "2026-12-14T22:16:22+00:00"
     },
     {
@@ -24,7 +96,7 @@
       "h": "Dave Meltzer Offers Update On Will Ospreay's Injury Status In AEW",
       "p": "Dave Meltzer's update on Will Ospreay's injury status reveals the AEW star's vision has improved, though there's still no word on when he'll be cleared",
       "link": "https://www.wrestlinginc.com/2346017/aew-dave-meltzer-will-ospreay-update-injury-status/",
-      "t": "12m",
+      "t": "18h",
       "dt": "2026-12-14T22:13:14+00:00"
     },
     {
@@ -32,80 +104,8 @@
       "h": "POST NEWS: Vince McMahon documentary announced, Anthony Bowens re-signs with AEW",
       "p": "Jack Wannan recaps the news, including a new Vince McMahon documentary coming next month, contract news for Anthony Bowens & weekend recap. Available for Double Double & Espresso members at...",
       "link": "https://www.postwrestling.com/2026/12/14/post-news-vince-mcmahon-documentary-announced-anthony-bowens-re-signs-with-aew/",
-      "t": "43m",
+      "t": "19h",
       "dt": "2026-12-14T21:42:29+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Details On New AEW Contract For Anthony Bowens",
-      "p": "Anthony Bowens is staying with AEW. Bowens first announced the news in a social media post on Monday, saying that he is staying home because he loves the sickos too much. Fightful Select followed...",
-      "link": "https://www.fightful.com/wrestling-news/details-on-new-aew-contract-for-anthony-bowens/",
-      "t": "55m",
-      "dt": "2026-12-14T21:30:37+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW announces pre-Revolution 2027 tour dates",
-      "p": "AEW is gearing up for its big Revolution 2027 event by unveiling a list of a dozen show dates leading into the pay-per-view. The 12 dates consist of standalone Dynamite and Collision episodes,...",
-      "link": "https://www.f4wonline.com/news/aew/aew-announces-pre-revolution-2027-tour-dates/",
-      "t": "1h",
-      "dt": "2026-12-14T20:26:20+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "GCW Announces Joey Janela’s Spring Break 11 Is Sold Out",
-      "p": "GCW is moving tickets for AEW Revolution weekend. The promotion took to social media on Monday, revealing that Joey Janela’s Spring Break 11 has sold out just hours after tickets went on sale. The...",
-      "link": "https://www.fightful.com/wrestling-news/gcw-announces-joey-janelas-spring-break-11-is-sold-out/",
-      "t": "2h",
-      "dt": "2026-12-14T20:25:08+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Mystery Wrestling During AEW Revolution Week Sells Out",
-      "p": "Mystery Wrestling in L.A. is sold out. The announcement was made by Mystery Wrestling that their show in Los Angeles, California, during All Elite Wrestling’s Revolution weekend has sold out....",
-      "link": "https://www.fightful.com/wrestling-news/mystery-wrestling-during-aew-revolution-week-sells-out/",
-      "t": "2h",
-      "dt": "2026-12-14T20:22:02+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Anthony Bowens On Re-Signing With AEW: 'I Love You Sickos Too Much'",
-      "p": "Anthony Bowens announces he's re-signed with AEW, stating \"I love you sickos too much,\" with a report revealing Bowens will remain with AEW for five years",
-      "link": "https://www.wrestlinginc.com/2345780/anthony-bowens-re-signing-aew-love-sickos-too-much/",
-      "t": "2h",
-      "dt": "2026-12-14T20:00:59+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Worlds End 2026 Global Start Times: US, UK, Australia, Mexico, Europe and more",
-      "p": "AEW Worlds End 2026 takes place on Saturday, December 19 from the Target Center in Minneapolis, Minnesota, with a main card start time of 7pm Eastern, 6pm Central and 4pm Pacific. The main event...",
-      "link": "https://www.f4wonline.com/event-guides/aew-worlds-end-2026-global-start-times-est-pst-gmt-us-uk-australia-mexico-europe/",
-      "t": "2h",
-      "dt": "2026-12-14T19:40:15+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW announces “The Revolution Is Here” dates with Dynamite and Collision shows leading up to the AEW Revolution pay-per-view",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW announces “The Revolution Is Here” dates with Dynamite and Collision shows leading up to the AEW Revolution pay-per-view appeared first on...",
-      "link": "https://prowrestling.net/site/2026/12/14/aew-announces-the-revolution-is-here-dates-with-dynamite-and-collision-shows-leading-up-to-the-aew-revolution-pay-per-view/",
-      "t": "2h",
-      "dt": "2026-12-14T19:35:02+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Anthony Bowens on AEW future: ‘Your ambassador is staying HOME!’",
-      "p": "Anthony Bowens, who has been subject of speculation since his previous AEW deal reportedly ended in October, is staying with the company. The post Anthony Bowens on AEW future: ‘Your ambassador is...",
-      "link": "https://www.postwrestling.com/2026/12/14/anthony-bowens-on-aew-future-your-ambassador-is-staying-home/",
-      "t": "4h",
-      "dt": "2026-12-14T18:23:40+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW wrestler officially re-signs with company",
-      "p": "It’s been expected for a while that Anthony Bowens would be remaining with AEW, and that is now official with Bowens himself confirming the news on social media. Bowens and his former Acclaimed...",
-      "link": "https://www.f4wonline.com/news/aew/aew-wrestler-officially-re-signs-with-company/",
-      "t": "4h",
-      "dt": "2026-12-14T18:22:09+00:00"
     }
   ]
 }

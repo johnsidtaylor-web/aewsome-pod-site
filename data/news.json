@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-15T16:44:19.662983+00:00",
+  "updated": "2026-12-16T08:00:47.576345+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (0 AEW items)",
+    "Fightful": "ok (2 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
-    "PWTorch": "ok (5 AEW items)",
-    "POST Wrestling": "ok (3 AEW items)",
+    "PWTorch": "ok (6 AEW items)",
+    "POST Wrestling": "ok (4 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (5 AEW items)",
-    "ProWrestling.net": "ok (6 AEW items)"
+    "Wrestling Inc": "ok (3 AEW items)",
+    "ProWrestling.net": "ok (4 AEW items)"
   },
   "items": [
     {
       "src": "Wrestling Observer",
-      "h": "AEW Worlds End 2026 Card",
-      "p": "AEW Worlds End 2026 takes place on Saturday, December 19 from the Target Center in Minneapolis, Minnesota, and the majority of the card has now been confirmed by the company. The main event sees...",
-      "link": "https://www.f4wonline.com/event-guides/aew-worlds-end-2026-card/",
-      "t": "6m",
-      "dt": "2026-12-15T16:37:56+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "GCW Promoter Provides Update On Ticket Sales For AEW Revolution Weekend Indie Shows",
-      "p": "GCW's Brett Lauderdale has announced that tickets for two shows at The Collective, which will take place over AEW Revolution weekend, have sold out.",
-      "link": "https://www.wrestlinginc.com/2346245/gcw-brett-lauderdale-aew-revolution-2027-weekend-indie-shows-ticket-sales/",
-      "t": "1h",
-      "dt": "2026-12-15T15:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "WWE Hall Of Famer JBL Would've Loved To Work With This Former AEW World Champion",
-      "p": "WWE HOFer JBL thinks that he and this former AEW World Champion would've had great in-ring chemistry.",
-      "link": "https://www.wrestlinginc.com/2344594/wwe-aew-world-champion-jbl-terrific-worker-bryan-danielson/",
+      "h": "TNT, TBS title matches added to AEW Dynamite & Collision three-hour block",
+      "p": "TNT, TBS title defenses are part of the upcoming three-hour AEW Dynamite & Collision episode. In the go-home episode for AEW Worlds End, the promotion is bringing together Dynamite and Collision...",
+      "link": "https://www.f4wonline.com/news/aew/tnt-tbs-title-matches-added-to-aew-dynamite-collision-three-hour-block/",
       "t": "3h",
-      "dt": "2026-12-15T13:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Former WWE champion interested in signing with AEW: ‘I would be there in a heartbeat’",
-      "p": "Matt Riddle addressed interest in potentially signing with AEW if given the opportunity. Speaking on TMZ’s Inside the Ring, Riddle stated he would jump at the opportunity if the promotion offered...",
-      "link": "https://www.f4wonline.com/news/aew/former-wwe-champion-interested-in-signing-with-aew-i-would-be-there-in-a-heartbeat/",
-      "t": "4h",
-      "dt": "2026-12-15T12:20:30+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "WOR: Dave’s miraculous recovery, WWE and AEW business, the highs and lows of the John Cena Classic",
-      "p": "Wrestling Observer Radio with Bryan Alvarez and Dave Meltzer is back with tons to talk about including Dave’s story about being wiped out by a car and his apparently miraculous healing, the...",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-daves-miraculous-recovery-wwe-and-aew-business-the-highs-and-lows-of-the-john-cena-classic/",
-      "t": "7h",
-      "dt": "2026-12-15T08:50:04+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Chris Jericho discusses differences between AEW and Attitude Era wrestling",
-      "p": "Speaking on the latest edition of Talk is Jericho, former AEW World Champion Chris Jericho explained how wrestling has changed over the years, including the differences between AEW and WWE’s...",
-      "link": "https://www.f4wonline.com/news/aew/chris-jericho-discusses-differences-between-aew-and-attitude-era-wrestling/",
-      "t": "11h",
-      "dt": "2026-12-15T05:15:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Chris Jericho fires back at critics who say he doesn’t put wrestlers over",
-      "p": "You may have heard the news that Nick Wayne recently beat Chris Jericho (twice). And he’s not the only one—Kevin Knight, Tomasso Ciampa, Ricochet, Mark Briscoe, Orange Cassidy, Mistico, Hook, and...",
-      "link": "https://www.f4wonline.com/news/aew/chris-jericho-fires-back-at-critics-who-say-he-doesnt-put-wrestlers-over/",
-      "t": "15h",
-      "dt": "2026-12-15T01:17:27+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Biggest Winners And Losers Of The Week — 12/14/2026",
-      "p": "From a handful of wrestlers who competed on WWE Wrestlepalooza to one who works for AEW, here are your WINC winners and losers for the week of 12/14/2026!",
-      "link": "https://www.wrestlinginc.com/2346114/biggest-winners-losers-week-december-14-2026/",
-      "t": "16h",
-      "dt": "2026-12-14T23:52:07+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "Former AEW Tag Team Champion re-signs",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post Former AEW Tag Team Champion re-signs appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/14/former-aew-tag-team-champion-re-signs/",
-      "t": "17h",
-      "dt": "2026-12-14T22:52:44+00:00"
+      "dt": "2026-12-16T04:15:00+00:00"
     },
     {
       "src": "PWTorch",
-      "h": "AEW RISING AND FADING STARS: Jon Moxley’s star power on full display in Mexico, The Cut faction still failing to gain any traction but how to fix that",
-      "p": "Welcome everyone! We are down to the last week of the C2 and we could have a three-way tie in the Gold League. I told you who I would love to see in the [...]",
-      "link": "https://www.pwtorch.com/site/2026/12/14/aew-rising-and-fading-stars-jon-moxleys-star-power-on-full-display-in-mexico-the-cut-faction-still-failing-to-gain-any-traction/",
-      "t": "18h",
-      "dt": "2026-12-14T22:16:22+00:00"
+      "h": "FREE PODCAST 12/15 – WKPWP Tuesday Flagship: Keller & Heydorn discuss Oba’s first public statements since Reed’s death, Seth’s strong promo, John Cena Classic, AEW Worlds End preview (107 min.)",
+      "p": "SHOW SUMMARY: PWTorch editor Wade Keller presents the Tuesday Flagship edition of the Wade Keller Pro Wrestling Podcast with guest co-host Zack Heydorn from Brass Ring Media and Sports...",
+      "link": "https://www.pwtorch.com/site/2026/12/15/free-podcast-12-15-wkpwp-tuesday-flagship-keller-heydorn-discuss-obas-first-public-statements-since-reeds-death-seths-strong-promo-john-cena-classic-aew-worlds-end-preview-107-m/",
+      "t": "4h",
+      "dt": "2026-12-16T04:00:07+00:00"
     },
     {
-      "src": "Wrestling Inc",
-      "h": "Dave Meltzer Offers Update On Will Ospreay's Injury Status In AEW",
-      "p": "Dave Meltzer's update on Will Ospreay's injury status reveals the AEW star's vision has improved, though there's still no word on when he'll be cleared",
-      "link": "https://www.wrestlinginc.com/2346017/aew-dave-meltzer-will-ospreay-update-injury-status/",
-      "t": "18h",
-      "dt": "2026-12-14T22:13:14+00:00"
+      "src": "PWTorch",
+      "h": "Tony Khan says Revolution will be AEW’s “biggest crowd ever in North America”",
+      "p": "AEW president and booker Tony Khan said he believes the Revolution PPV that will be held at SoFi Stadium on April 10 will be their biggest gate ever after seeing the numbers from the early [...]",
+      "link": "https://www.pwtorch.com/site/2026/12/15/tony-khan-says-revolution-will-be-aews-biggest-crowd-ever-in-north-america/",
+      "t": "4h",
+      "dt": "2026-12-16T03:51:36+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF says he pitched Ryohei Oiwa match to Tony Khan",
+      "p": "Ahead of his AEW Worlds End appearance and NJPW Wrestle Kingdom 21, MJF opened up about pitching a match with Ryohei Oiwa. In an in-character interview ahead of Wrestle Kingdom 21 (Jan. 4, 2027),...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-says-he-pitched-ryohei-oiwa-match-to-tony-khan/",
+      "t": "4h",
+      "dt": "2026-12-16T03:09:59+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Rebel on Tony Khan supporting her ALS fight: ‘I owe him everything’",
+      "p": "Rebel is incredibly grateful for everything Tony Khan (and the wrestling community as a whole) has done for her during her fight against ALS. In October, it was announced that Rebel (Tanea Brooks)...",
+      "link": "https://www.f4wonline.com/news/aew/rebel-on-tony-khan-supporting-her-als-fight-i-owe-him-everything/",
+      "t": "5h",
+      "dt": "2026-12-16T02:44:37+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW wrestler announced for GCW Bloodsport",
+      "p": "Former AEW tag team champion Shelton Benjamin has now been announced for upcoming GCW Bloodsport dates. GCW recently announced on social media that Benjamin, who is currently signed to AEW, will...",
+      "link": "https://www.f4wonline.com/news/aew/aew-wrestler-announced-for-gcw-bloodsport/",
+      "t": "5h",
+      "dt": "2026-12-16T02:30:00+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "AEW TNT And TBS Title Bouts Added To 12/16 AEW Dynamite/Collision",
+      "p": "Two title bouts are set for AEW Dynamite and Collision. All Elite Wrestling announced that Darby Allin will defend the TNT Championship against Wardlow on the December 16 episode of Dynamite and...",
+      "link": "https://www.fightful.com/wrestling-news/aew-tnt-and-tbs-title-bouts-added-to-12-16-aew-dynamite-collision/",
+      "t": "6h",
+      "dt": "2026-12-16T01:35:45+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Shelton Benjamin Announced For GCW Bloodsport Reborn",
+      "p": "Shelton Benjamin is headed to Bloodsport. Game Changer Wrestling announced that Benjamin, who is signed to AEW, will compete in the Bloodsport Reborn tournament. This will be his first time...",
+      "link": "https://www.fightful.com/wrestling-news/shelton-benjamin-announced-for-gcw-bloodsport-reborn/",
+      "t": "6h",
+      "dt": "2026-12-16T01:27:15+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "University of Oklahoma legend scheduled for AEW Jim Ross celebration | Exclusive",
+      "p": "A legendary figure from the Oklahoma sports world will be at AEW Dynamite/Collision this week to help celebrate Jim Ross. Our Dave Meltzer reports that Bob Stoops, a National Championship-winning...",
+      "link": "https://www.f4wonline.com/news/aew/university-of-oklahoma-legend-scheduled-for-aew-jim-ross-celebration-exclusive/",
+      "t": "9h",
+      "dt": "2026-12-15T22:20:27+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "VIP PODCAST 12/15 – WKH – The News: Oba Femi speaks publicly, Tony Khan talks Revolution attendance hopes, Vince McMahon new four-part doc-series, The Rock retirement tease, Rey, Ross, more (26 min.)",
+      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller covers these topics: Details and reaction to Oba Femi deciding to speak for the first time since Bronson Reed’s...",
+      "link": "https://www.pwtorch.com/site/2026/12/15/vip-podcast-12-15-wkh-the-news-oba-femi-speaks-publicly-tony-khan-talks-revolution-attendance-hopes-vince-mcmahon-new-four-part-doc-series-the-rock-retirement-tease-rey-ross-more-26-min/",
+      "t": "10h",
+      "dt": "2026-12-15T21:26:06+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Subscribers only: Dave Meltzer on low WWE Wrestlepalooza numbers, plus WWE & AEW ratings breakdown",
+      "p": "In his weekly subscriber-only breakdown, Dave Meltzer looks at the low numbers drawn by WWE Wrestlepalooza 2026 and examines the latest Raw, SmackDown, NXT, Dynamite, and Collision ratings. Click...",
+      "link": "https://www.f4wonline.com/news/wwe/subscribers-only-dave-meltzer-on-low-wwe-wrestlepalooza-numbers-plus-wwe-aew-ratings-breakdown/",
+      "t": "10h",
+      "dt": "2026-12-15T21:20:19+00:00"
     },
     {
       "src": "POST Wrestling",
-      "h": "POST NEWS: Vince McMahon documentary announced, Anthony Bowens re-signs with AEW",
-      "p": "Jack Wannan recaps the news, including a new Vince McMahon documentary coming next month, contract news for Anthony Bowens & weekend recap. Available for Double Double & Espresso members at...",
-      "link": "https://www.postwrestling.com/2026/12/14/post-news-vince-mcmahon-documentary-announced-anthony-bowens-re-signs-with-aew/",
-      "t": "19h",
-      "dt": "2026-12-14T21:42:29+00:00"
+      "h": "Tony Khan says AEW Revolution start time not finalized, confirms Jim Ross on Dynamite",
+      "p": "Tony Khan admitted that the start time was not finalized, but he did confirm a Tailgate Brawl, and he confirmed Jim Ross on Dynamite The post Tony Khan says AEW Revolution start time not...",
+      "link": "https://www.postwrestling.com/2026/12/15/tony-khan-says-aew-revolution-start-time-not-finalized-confirms-jim-ross-on-dynamite/",
+      "t": "11h",
+      "dt": "2026-12-15T20:44:31+00:00"
     }
   ]
 }

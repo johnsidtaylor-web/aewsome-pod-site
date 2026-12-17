@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-17T00:54:32.030949+00:00",
+  "updated": "2026-12-17T07:12:53.789302+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (4 AEW items)",
+    "Fightful": "ok (6 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (2 AEW items)",
+    "POST Wrestling": "ok (5 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (2 AEW items)",
+    "Wrestling Inc": "ok (6 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Fightful",
-      "h": "AEW Dynamite Results (12/16/2026): AEW Honors Jim Ross, Two Title Matches, More",
-      "p": "Full results for the December 16, 2026, edition of AEW Dynamite on TBS live from the OG&E Coliseum in Oklahoma City, Oklahoma. On December 16, 2026, All Elite Wrestling hosted a new episode of...",
-      "link": "https://www.fightful.com/wrestling-news/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more/",
-      "t": "8m",
-      "dt": "2026-12-17T00:46:09+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Dynamite and Collision results (12/16): Powell’s live review of the final Continental Classic round-robin matches, Jim Ross appreciation segment, the final push for World End",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite and Collision results (12/16): Powell’s live review of the final Continental Classic round-robin matches, Jim Ross appreciation...",
-      "link": "https://prowrestling.net/site/2026/12/16/aew-dynamite-and-collision-results-12-16-powells-live-review-of-the-final-continental-classic-round-robin-matches-jim-ross-appreciation-segment-the-final-push-for-world-end/",
-      "t": "24m",
-      "dt": "2026-12-17T00:30:31+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Injury Update On Dante Martin",
-      "p": "Details on the injury to Dante Martin. Fightful Select reports, “Dante Martin has been sidelined with a knee injury. We’ve not heard if he’s required surgery, but AEW are optimistic and hopeful...",
-      "link": "https://www.fightful.com/wrestling-news/injury-update-on-dante-martin/",
-      "t": "32m",
-      "dt": "2026-12-17T00:22:06+00:00"
+      "src": "PWTorch",
+      "h": "FREE PODCAST 12/16 – WKPWP after Dynamite: Keller & Kline talk Continental Classic semi-finals established, Fletcher’s strong promo, Jim Ross tribute, more (118 min.)",
+      "p": "SHOW SUMMARY: PWTorch editor Wade Keller was joined by PWTorch’s Dennis Kline to discuss AEW Dynamite including the Continental Classic semi-finals being established, the Jim Ross tribute segment...",
+      "link": "https://www.pwtorch.com/site/2026/12/17/free-podcast-12-16-wkpwp-after-dynamite-keller-kline-talk-continental-classic-semi-finals-established-fletchers-strong-promo-jim-ross-tribute-more-118-min/",
+      "t": "37m",
+      "dt": "2026-12-17T06:34:52+00:00"
     },
     {
       "src": "PWTorch",
-      "h": "AEW DYNAMITE RESULTS (12/16): Keller’s report on final Continental Classic matches to set up semi-finals, plus AEW honors Jim Ross with Sting and Mick Foley",
-      "p": "AEW DYNAMITE REPORT DECEMBER 16, 2026 OKLAHOMA CITY, OKLA. AT OG&E COLISEUM AIRED ON DELAY ON TBS & HBO MAX REPORT BY WADE KELLER, PWTORCH EDITOR Commentators: Excalibur, Tony Schiavone, Nigel...",
-      "link": "https://www.pwtorch.com/site/2026/12/16/aew-dynamite-results-12-16-kellers-report-on-final-continental-classic-matches-to-set-up-semi-finals-plus-aew-honors-jim-ross-with-sting-and-mick-foley/",
-      "t": "36m",
-      "dt": "2026-12-17T00:17:49+00:00"
+      "h": "VIP PODCAST 12/16 – WKH – AEW Dynamite: Final hype for Wrestledream including stellar Kyle Fletcher promo with MJF, Continental Classics semi-finals set-up, Ross tribute (24 min.)",
+      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller reviews the Dec. 16 episode of AEW Dynamite start to finish including Sting, Mick Foley, and Tony Schavione...",
+      "link": "https://www.pwtorch.com/site/2026/12/17/vip-podcast-12-16-wkh-aew-dynamite-final-hype-for-wrestledream-including-stellar-kyle-fletcher-promo-with-mjf-continental-classics-semi-finals-set-up-ross-tribute-24-min/",
+      "t": "53m",
+      "dt": "2026-12-17T06:19:37+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "AEW Dynamite & Collision live results: Jim Ross celebration, Continental Classic",
-      "p": "AEW Dynamite and Collision will air live tonight from the OG&E Coliseum in Oklahoma City, Oklahoma. Legendary broadcaster Jim Ross will be honored on the show. The final five matches in the...",
-      "link": "https://www.f4wonline.com/news/aew/aew-results/aew-dynamite-collision-live-results-worlds-end-go-home-show/",
-      "t": "39m",
-      "dt": "2026-12-17T00:15:00+00:00"
+      "h": "MJF wants potential Mick Foley match to take place in a stadium",
+      "p": "MJF is very eager to face Mick Foley in his last match and believes it should take place in a stadium. Foley, 61, signed with AEW earlier this year, and rumors began about him having a final match...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-wants-potential-mick-foley-match-to-take-place-in-a-stadium/",
+      "t": "2h",
+      "dt": "2026-12-17T05:00:00+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "C2 Semifinals Set: AEW Dynamite/Collision Review 12/16/26",
+      "p": "John Pollock & Wai Ting review AEW Dynamite/Collision w/ Moxley vs. Nick Wayne, Hangman vs. Brody King, Foley's sit-down w/ Copeland & a Jim Ross tribute. XL: Stephanie Vaquer, The Rock on...",
+      "link": "https://www.postwrestling.com/2026/12/16/aew-dynamite-collision-review-12-16-26-live-1145pm-et/",
+      "t": "2h",
+      "dt": "2026-12-17T04:57:00+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "TNT title match three-way, Casino Battle Royal joins AEW Worlds End 2026 lineup",
+      "p": "Five new matchups were confirmed for AEW Worlds End during Wednesday night's episode of Dynamite. The post TNT title match three-way, Casino Battle Royal joins AEW Worlds End 2026 lineup appeared...",
+      "link": "https://www.postwrestling.com/2026/12/16/tnt-title-match-three-way-casino-battle-royal-joins-aew-worlds-end-2026-lineup/",
+      "t": "2h",
+      "dt": "2026-12-17T04:52:45+00:00"
     },
     {
       "src": "Fightful",
-      "h": "Mystery Wrestling Announces Second Show In Los Angeles During AEW Revolution Week",
-      "p": "Mystery Wrestling sets a second show. Mystery Wrestling will be part of Game Changer Wrestling’s The Collective 2027 at the Ukrainian Cultural Center during AEW Revolution week in April 2027. The...",
-      "link": "https://www.fightful.com/wrestling-news/mystery-wrestling-announces-second-show-in-los-angeles-during-aew-revolution-week/",
-      "t": "52m",
-      "dt": "2026-12-17T00:02:22+00:00"
+      "h": "TNT Championship Bout, AEW National Title Match, More Added To AEW Worlds End",
+      "p": "A slew of new matches have been announced for AEW Worlds End. On this week’s episode of Collision, ‘Speedball’ Mike Bailey and Kevin Knight went to a draw in their final Continental Classic bout....",
+      "link": "https://www.fightful.com/wrestling-news/tnt-championship-bout-aew-national-title-match-more-added-to-aew-worlds-end/",
+      "t": "2h",
+      "dt": "2026-12-17T04:49:27+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "TNT title defense, Casino Battle Royale with big opportunity part of new AEW Worlds End additions",
+      "p": "Shortly after gaining a measure of revenge on Wardlow in a successful TNT title defense Wednesday, Darby Allin issued a challenge for this Saturday’s Worlds End that was later accepted. Allin will...",
+      "link": "https://www.f4wonline.com/news/aew/aew-worlds-end-2026-card-additions-tnt-title-casino-battle-royale/",
+      "t": "2h",
+      "dt": "2026-12-17T04:46:07+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "AEW Continental Classic 2026 Night Eight Recap",
+      "p": "Full results from night eight of the 2026 AEW Continental Classic. This week’s dual episode of Dynamite/Collision brought an end to the tournament’s group stage. In the first contest of the night,...",
+      "link": "https://www.fightful.com/wrestling-news/aew-continental-classic-2026-night-eight-recap/",
+      "t": "2h",
+      "dt": "2026-12-17T04:44:48+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Orange Cassidy To Face Adam Page In Continental Classic Semifinals At AEW Worlds End",
+      "p": "Adam Page and Orange Cassidy will clash in the Continental Classic semifinals at AEW Worlds End. The group stage of the AEW Continental Classic came to an end on this week’s dual episode of...",
+      "link": "https://www.fightful.com/wrestling-news/orange-cassidy-to-face-adam-page-in-continental-classic-semifinals-at-aew-worlds-end/",
+      "t": "2h",
+      "dt": "2026-12-17T04:40:18+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "AEW Dynamite & Collision Results 12/16/26 W/ Live Updates",
-      "p": "This is Wrestling Inc.'s live blog for \"AEW Dynamite\" & \"AEW Collision\" on December 16, with the final Round Robin matches in the 2026 Continental Classic!",
-      "link": "https://www.wrestlinginc.com/2347510/aew-dynamite-collision-december-16-2026-results/",
+      "h": "Darby Allin Makes AEW TNT Title Match For Worlds End",
+      "p": "After successfully defending the TNT title on \"AEW Dynamite\", Darby Allin issued his own challenge for the title at Worlds End. The match was made official.",
+      "link": "https://www.wrestlinginc.com/2348880/darby-allin-makes-aew-tnt-title-match-worlds-end/",
       "t": "2h",
-      "dt": "2026-12-16T22:00:00+00:00"
+      "dt": "2026-12-17T04:36:16+00:00"
     },
     {
-      "src": "PWTorch",
-      "h": "AEW CONTINENTAL CLASSIC ROUND-UP: Barber’s look at the state of the tournament and the different options for how the semi-finals could get set up",
-      "p": "Well, it all comes down to this. It is the final week of the 2026 Continental Classic. Surprisingly, nobody has clinched a spot in the semifinals yet. That will be determined tonight on Dynamite....",
-      "link": "https://www.pwtorch.com/site/2026/12/16/aew-continental-classic-round-up-barbers-look-at-the-state-of-the-tournament-and-the-different-options-for-how-the-semi-finals-could-get-set-up/",
-      "t": "3h",
-      "dt": "2026-12-16T20:57:56+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "AEW FEUD TRACKER: Barber’s analysis of the state of feuds and the Continental Classic headed into Worlds End this weekend",
-      "p": "HOUSEKEEPING • Tony Khan did a long interview with Ariel Helwani. Tony talked about his expectations for the crowd size, the fluid start time of Revolution, competing against WrestleMania, and his...",
-      "link": "https://www.pwtorch.com/site/2026/12/16/aew-feud-tracker-barbers-analysis-of-the-state-of-feuds-and-the-continental-classic-headed-into-worlds-end-this-weekend/",
-      "t": "4h",
-      "dt": "2026-12-16T20:37:22+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Yota Tsuji Wins 2026 Tokyo Sports MVP, Hiroshi Tanahashi vs. Kazuchika Okada Wins Match Of The Year",
-      "p": "Yota Tsuji caps off his year with another victory. Tokyo Sports announced its annual year-end awards, naming IWGP Heavyweight Champion Yota Tsuji as the MVP for the year. Saya Kamitani won the...",
-      "link": "https://www.fightful.com/wrestling-news/yota-tsuji-wins-2026-tokyo-sports-mvp-hiroshi-tanahashi-vs-kazuchika-okada-wins-match-of-the-year/",
-      "t": "4h",
-      "dt": "2026-12-16T20:31:39+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Worlds End lineup: New AEW World Champion to be crowned on Saturday’s pay-per-view",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Worlds End lineup: New AEW World Champion to be crowned on Saturday’s pay-per-view appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/16/aew-worlds-end-lineup-new-aew-world-champion-to-be-crowned-on-saturdays-pay-per-view/",
-      "t": "4h",
-      "dt": "2026-12-16T20:30:57+00:00"
+      "src": "Wrestling Inc",
+      "h": "Semifinals Set For 2026 AEW Continental Classic",
+      "p": "The semifinals of the 2026 AEW Continental Classic have been set as the final four will now move on to AEW Worlds End 2026 this Saturday.",
+      "link": "https://www.wrestlinginc.com/2348879/semifinals-set-2026-aew-continental-classic/",
+      "t": "2h",
+      "dt": "2026-12-17T04:33:22+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "Tony Khan explains what makes Mercedes Mone such a great fit for AEW",
-      "p": "Being a student of the game is what makes Mercedes Mone such a great fit for AEW. Mone, the current AEW Women’s World Champion, had a stellar year in 2026 that earned her Sports Illustrated’s...",
-      "link": "https://www.f4wonline.com/news/aew/tony-khan-explains-what-makes-mercedes-mone-such-a-great-fit-for-aew/",
-      "t": "4h",
-      "dt": "2026-12-16T20:14:21+00:00"
+      "h": "Continental Classic semifinal matches set for AEW Worlds End",
+      "p": "The semifinals of the AEW Continental Classic are now confirmed for this Saturday’s Worlds End as the final four for the annual tournament are set. Despite being tied with nine points, Orange...",
+      "link": "https://www.f4wonline.com/news/aew/continental-classic-semifinal-matches-set-aew-worlds-end-2026/",
+      "t": "2h",
+      "dt": "2026-12-17T04:28:55+00:00"
     }
   ]
 }

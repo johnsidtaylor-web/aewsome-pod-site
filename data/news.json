@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-18T11:16:02.144848+00:00",
+  "updated": "2026-12-18T17:40:55.160708+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (2 AEW items)",
+    "Fightful": "ok (5 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (6 AEW items)",
+    "Wrestling Inc": "ok (3 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Wrestling Observer",
-      "h": "AEW star facing Mistico and Volador Jr in tonight’s CMLL Viernes Espectacular (12-18-2026)",
-      "p": "The next CMLL card takes place tonight (Friday, December 18) from Arena Mexico in Mexico City, Distrito Federal. The full card for the show has been confirmed, including a triple threat in the...",
-      "link": "https://www.f4wonline.com/news/mexico/andrade-el-idolo-aew-mistico-volador-jr-tonight-cmll-viernes-espectacular-12-18-2026/",
-      "t": "23m",
-      "dt": "2026-12-18T10:52:01+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF criticizes promo abilities of wrestlers across WWE and AEW",
-      "p": "Former AEW World Champion MJF believes almost 95 percent of wrestlers across both AEW and WWE are not able to cut promos. Speaking on HOT 97, MJF criticized the microphone skills of wrestlers...",
-      "link": "https://www.f4wonline.com/news/aew/mjf-criticizes-promo-abilities-of-wrestlers-across-wwe-and-aew/",
-      "t": "5h",
-      "dt": "2026-12-18T06:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW’s Nick Jackson names his tag team Mount Rushmore",
-      "p": "While a Mount Rushmore of singles wrestlers is quite a well-known phenomenon, AEW’s Matt and Nick Jackson have now shared their tag team Mount Rushmore. Speaking to SB Nation, ahead of their tag...",
-      "link": "https://www.f4wonline.com/news/aew/aews-nick-jackson-names-his-tag-team-mount-rushmore/",
-      "t": "6h",
-      "dt": "2026-12-18T05:00:00+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/17 – The Fix Mailbag w/Todd & Wade (pt. 2 of 2): Todd’s advice for Levesque, McMahon-Heyman, TKO turning off fans, Zilla Fatu, Rush, The 946, AEW roster additions, more (81 min.)",
-      "p": "SHOW SUMMARY: In this week’s The Fix Mailbag with PWTorch VIP analyst Todd Martin and host PWTorch editor Wade Keller, they answer emails from VIP members on the following topics: Is there...",
-      "link": "https://www.pwtorch.com/site/2026/12/17/vip-podcast-12-17-the-fix-mailbag-w-todd-wade-pt-2-of-2-todds-advice-for-levesque-mcmahon-heyman-tko-turning-off-fans-zilla-fatu-rush-the-946-aew-roster-additions-more-81-min/",
-      "t": "7h",
-      "dt": "2026-12-18T04:03:14+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Jon Moxley says he can never repay what NJPW did for him",
-      "p": "After jumping ship to AEW in 2019, Jon Moxley became a frequent name in NJPW. Recently, speaking to NJPW ahead of Wrestle Kingdom 21, Moxley reflected on finding his identity as a wrestler when he...",
-      "link": "https://www.f4wonline.com/news/aew/jon-moxley-says-he-can-never-repay-what-njpw-did-for-him/",
-      "t": "7h",
-      "dt": "2026-12-18T04:00:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "ROH TV Results (12/17): Adam Priest vs. Mance Warner, Steve Maclin Competes",
-      "p": "Ring of Honor Wrestling aired the latest episode of ROH TV on December 17. The event aired on HonorClub. Full results are below. ROH TV Results (12/17) “Main Man” Oro def. Brandon Cutler Julissa...",
-      "link": "https://www.fightful.com/wrestling-news/roh-tv-results-12-17-adam-priest-vs-mance-warner-steve-maclin-competes/",
-      "t": "8h",
-      "dt": "2026-12-18T03:05:10+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF addresses possibility of leaving AEW for WWE",
-      "p": "MJF has addressed the possibility of leaving AEW for WWE. Speaking on HOT 97, MJF shared that while a move to WWE is plausible, he doesn’t envision it right now. The former champion refused to...",
-      "link": "https://www.f4wonline.com/news/aew/mjf-addresses-possibility-of-leaving-aew-for-wwe/",
-      "t": "8h",
-      "dt": "2026-12-18T02:49:49+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Shaquille O’Neal Comments On Potential AEW Revolution Appearance",
-      "p": "Shaquille O’Neal discusses a potential appearance. SoFi Stadium in Inglewood, California, is playing host to the 2027 AEW Revolution pay-per-view on April 10th. Four-time NBA Champion Shaquille...",
-      "link": "https://www.fightful.com/wrestling-news/shaquille-oneal-comments-on-potential-aew-revolution-appearance/",
-      "t": "9h",
-      "dt": "2026-12-18T02:12:08+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Vince McMahon doc | AEW Revolution pre-sale | TrillerTV | Pollock & Thurston",
-      "p": "John Pollock and Brandon Thurston discuss the upcoming Vince McMahon doc, early indicators for AEW Revolution, and TrillerTV’s demise. The post Vince McMahon doc | AEW Revolution pre-sale |...",
-      "link": "https://www.postwrestling.com/2026/12/17/vince-mcmahon-doc-aew-revolution-pre-sale-trillertv-pollock-thurston-live-at-8-p-m-et/",
-      "t": "10h",
-      "dt": "2026-12-18T00:40:59+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "ROH on HonorClub live results: Adam Priest defends TV title vs. Mance Warner",
-      "p": "Ring of Honor is back on HonorClub tonight. This week’s episode will feature the first title defense for new ROH World TV Champion Adam Priest as he puts his title on the line against Mance...",
-      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-results/roh-honorclub-live-results-adam-priest-mance-warner/",
-      "t": "11h",
-      "dt": "2026-12-18T00:15:00+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "POST NEWS: AEW Worlds End Media Call, C2 Final Four & Nick Dinsmore’s health update",
-      "p": "Neal Flanagan recaps the news for Thursday, including Tony Khan’s Worlds End media call, C2 semi-finals set, and an update on Nick Dinsmore. Available for Double Double & Espresso members at...",
-      "link": "https://www.postwrestling.com/2026/12/17/post-news-aew-worlds-end-media-call-c2-final-four-nick-dinsmores-health-update/",
-      "t": "11h",
-      "dt": "2026-12-17T23:22:54+00:00"
+      "src": "ProWrestling.net",
+      "h": "The Peteani Briefing: It’s The End of the World as We Know … No Wait, It’s the Final Build to AEW Worlds End",
+      "p": "By Frank Peteani, ProWrestling.net Contributor... The post The Peteani Briefing: It’s The End of the World as We Know … No Wait, It’s the Final Build to AEW Worlds End appeared first on Pro...",
+      "link": "https://prowrestling.net/site/2026/12/18/the-peteani-briefing-its-the-end-of-the-world-as-we-know-no-wait-its-the-final-build-to-aew-worlds-end/",
+      "t": "37m",
+      "dt": "2026-12-18T17:03:16+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "AEW Worlds End 2026: Draws & Duds",
-      "p": "From this year's Continental Classic to the world championship, here are WINC's biggest draws and biggest duds for AEW Worlds End 2026!",
-      "link": "https://www.wrestlinginc.com/2350059/aew-worlds-end-2026-draws-duds-kyle-fletcher-mjf-continental-classic/",
-      "t": "11h",
-      "dt": "2026-12-17T23:22:29+00:00"
+      "h": "Kyle Fletcher Is Grateful For The 'Pressure' Of AEW Worlds End Main Event",
+      "p": "Kyle Fletcher will main event his second AEW pay-per-view in a row when he faces MJF in a ladder match at Worlds End 2026 for the vacant men's World title.",
+      "link": "https://www.wrestlinginc.com/2350597/aew-worlds-end-2026-kyle-fletcher-grateful-pressure-main-event/",
+      "t": "41m",
+      "dt": "2026-12-18T16:59:07+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Watch: The Toni Storm Tapes | Episode 4: CINEMA",
+      "p": "The fourth tape is labeled “CINEMA”. Since March 18, 2026, no one has seen or heard from Toni Storm. Last Wednesday, a package arrived at AEW’s offices in Jacksonville, Florida. A brown paper...",
+      "link": "https://www.fightful.com/wrestling-news/watch-the-toni-storm-tapes-episode-4-cinema/",
+      "t": "1h",
+      "dt": "2026-12-18T16:19:03+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Tony Khan Addresses Possibility Of Mick Foley Having A Match In AEW",
+      "p": "Since arriving in AEW, fans have wondered if hardcore legend Mick Foley would ever wrestle one last match with the promotion. Tony Khan weighed in.",
+      "link": "https://www.wrestlinginc.com/2350490/aew-tony-khan-mick-foley-match-health/",
+      "t": "1h",
+      "dt": "2026-12-18T15:48:06+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Austin Creed Worried Power Glove Spot At AEW Full Gear Was Too Dangerous",
+      "p": "At AEW Full Gear, Austin Creed brought the power, using an exploding power glove against Brody King. The Power Glove came out in 1989 for the NES and was billed as revolutionary, but the two games...",
+      "link": "https://www.fightful.com/wrestling-news/austin-creed-worried-power-glove-spot-at-aew-full-gear-was-too-dangerous/",
+      "t": "2h",
+      "dt": "2026-12-18T15:25:58+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "MJF Is Working With An Acting Teacher Every Week, ‘I’m Taking It Really Seriously’",
+      "p": "MJF is doing the work to become a great actor. Despite working a full-time schedule in wrestling, Friedman has still found time to star in recent films like ‘Violent Night 2’, ‘Happy Gilmore 2’,...",
+      "link": "https://www.fightful.com/wrestling-news/344590-mjf-acting-teacher/",
+      "t": "2h",
+      "dt": "2026-12-18T14:49:06+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "December 21, 2026 Observer Newsletter: AEW Worlds End preview, WWE Wrestlepalooza & John Cena Classic review, continued Bronson Reed fallout",
+      "p": "Here’s a preview of what’s inside this week’s Wrestling Observer Newsletter. A subscription is needed to read the full stories. Top Stories Jermaine “Bronson Reed” Haley’s Cause of Death Released...",
+      "link": "https://www.f4wonline.com/newsletters/wrestling-observer-newsletter/december-21-2026-observer-newsletter-aew-worlds-end-preview-wwe-wrestlepalooza-john-cena-classic-review-continued-bronson-reed-fallout/",
+      "t": "2h",
+      "dt": "2026-12-18T14:41:50+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "MJF: There’s Still So Much More For Me To Do In AEW",
+      "p": "MJF still has a lot to do in AEW. Throughout his tenure with the company, Friedman has captured multiple championships, headlined numerous pay-per-view events, and competed in several high-profile...",
+      "link": "https://www.fightful.com/wrestling-news/mjf-theres-still-so-much-more-for-me-to-do-in-aew/",
+      "t": "3h",
+      "dt": "2026-12-18T14:19:25+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Top AEW star makes surprise indie appearance",
+      "p": "Ahead of competing at Worlds End 2026, AEW star Jon Moxley worked a surprise indie match in Minneapolis on Thursday night. Minnesota-based promotion F1RST Wrestling held a Super Secret Show where...",
+      "link": "https://www.f4wonline.com/news/aew/top-aew-star-makes-surprise-indie-appearance/",
+      "t": "3h",
+      "dt": "2026-12-18T14:15:34+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "ROH on HonorClub results (12/17): Adam Priest vs. Mance Waner for the ROH TV Title, Bishop Kaun vs. Serpentico, Johnny TV vs. Saieve Al Sabah, Brandon Cutler vs. Oro",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post ROH on HonorClub results (12/17): Adam Priest vs. Mance Waner for the ROH TV Title, Bishop Kaun vs. Serpentico, Johnny TV vs. Saieve Al Sabah,...",
+      "link": "https://prowrestling.net/site/2026/12/18/roh-on-honorclub-results-12-17-adam-priest-vs-mance-waner-for-the-roh-tv-title-bishop-kaun-vs-serpentico-johnny-tv-vs-saieve-al-sabah-brandon-cutler-vs-oro/",
+      "t": "3h",
+      "dt": "2026-12-18T13:59:40+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "MJF Says 95-98% Of Wrestlers Can’t Cut A Promo",
+      "p": "MJF wants the industry to get better at promos. For virtually his entire career, Friedman has been at the top of the business when it comes to his ability to cut a promo. When it comes to the rest...",
+      "link": "https://www.fightful.com/wrestling-news/mjf-says-95-98-of-wrestlers-cant-cut-a-promo/",
+      "t": "3h",
+      "dt": "2026-12-18T13:48:04+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Big Boom AJ Talks Travel Issues Surrounding AEW Full Gear 2026 After FAA Ground Stop",
+      "p": "Last month's AEW Full Gear was affected by a nationwide ground stoppage. Big Boom AJ discussed the travel issues of getting to Phoenix for the show.",
+      "link": "https://www.wrestlinginc.com/2346720/big-boom-aj-travel-aew-full-gear-2026-faa-ground-stop/",
+      "t": "4h",
+      "dt": "2026-12-18T13:30:00+00:00"
     }
   ]
 }

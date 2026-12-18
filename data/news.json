@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T23:36:13.664881+00:00",
+  "updated": "2026-12-18T05:11:33.816098+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (6 AEW items)",
+    "Fightful": "ok (2 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -12,11 +12,75 @@
   },
   "items": [
     {
+      "src": "Wrestling Observer",
+      "h": "AEW’s Nick Jackson names his tag team Mount Rushmore",
+      "p": "While a Mount Rushmore of singles wrestlers is quite a well-known phenomenon, AEW’s Matt and Nick Jackson have now shared their tag team Mount Rushmore. Speaking to SB Nation, ahead of their tag...",
+      "link": "https://www.f4wonline.com/news/aew/aews-nick-jackson-names-his-tag-team-mount-rushmore/",
+      "t": "11m",
+      "dt": "2026-12-18T05:00:00+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "VIP PODCAST 12/17 – The Fix Mailbag w/Todd & Wade (pt. 2 of 2): Todd’s advice for Levesque, McMahon-Heyman, TKO turning off fans, Zilla Fatu, Rush, The 946, AEW roster additions, more (81 min.)",
+      "p": "SHOW SUMMARY: In this week’s The Fix Mailbag with PWTorch VIP analyst Todd Martin and host PWTorch editor Wade Keller, they answer emails from VIP members on the following topics: Is there...",
+      "link": "https://www.pwtorch.com/site/2026/12/17/vip-podcast-12-17-the-fix-mailbag-w-todd-wade-pt-2-of-2-todds-advice-for-levesque-mcmahon-heyman-tko-turning-off-fans-zilla-fatu-rush-the-946-aew-roster-additions-more-81-min/",
+      "t": "1h",
+      "dt": "2026-12-18T04:03:14+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Jon Moxley says he can never repay what NJPW did for him",
+      "p": "After jumping ship to AEW in 2019, Jon Moxley became a frequent name in NJPW. Recently, speaking to NJPW ahead of Wrestle Kingdom 21, Moxley reflected on finding his identity as a wrestler when he...",
+      "link": "https://www.f4wonline.com/news/aew/jon-moxley-says-he-can-never-repay-what-njpw-did-for-him/",
+      "t": "1h",
+      "dt": "2026-12-18T04:00:00+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "ROH TV Results (12/17): Adam Priest vs. Mance Warner, Steve Maclin Competes",
+      "p": "Ring of Honor Wrestling aired the latest episode of ROH TV on December 17. The event aired on HonorClub. Full results are below. ROH TV Results (12/17) “Main Man” Oro def. Brandon Cutler Julissa...",
+      "link": "https://www.fightful.com/wrestling-news/roh-tv-results-12-17-adam-priest-vs-mance-warner-steve-maclin-competes/",
+      "t": "2h",
+      "dt": "2026-12-18T03:05:10+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF addresses possibility of leaving AEW for WWE",
+      "p": "MJF has addressed the possibility of leaving AEW for WWE. Speaking on HOT 97, MJF shared that while a move to WWE is plausible, he doesn’t envision it right now. The former champion refused to...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-addresses-possibility-of-leaving-aew-for-wwe/",
+      "t": "2h",
+      "dt": "2026-12-18T02:49:49+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Shaquille O’Neal Comments On Potential AEW Revolution Appearance",
+      "p": "Shaquille O’Neal discusses a potential appearance. SoFi Stadium in Inglewood, California, is playing host to the 2027 AEW Revolution pay-per-view on April 10th. Four-time NBA Champion Shaquille...",
+      "link": "https://www.fightful.com/wrestling-news/shaquille-oneal-comments-on-potential-aew-revolution-appearance/",
+      "t": "2h",
+      "dt": "2026-12-18T02:12:08+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "Vince McMahon doc | AEW Revolution pre-sale | TrillerTV | Pollock & Thurston",
+      "p": "John Pollock and Brandon Thurston discuss the upcoming Vince McMahon doc, early indicators for AEW Revolution, and TrillerTV’s demise. The post Vince McMahon doc | AEW Revolution pre-sale |...",
+      "link": "https://www.postwrestling.com/2026/12/17/vince-mcmahon-doc-aew-revolution-pre-sale-trillertv-pollock-thurston-live-at-8-p-m-et/",
+      "t": "4h",
+      "dt": "2026-12-18T00:40:59+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "ROH on HonorClub live results: Adam Priest defends TV title vs. Mance Warner",
+      "p": "Ring of Honor is back on HonorClub tonight. This week’s episode will feature the first title defense for new ROH World TV Champion Adam Priest as he puts his title on the line against Mance...",
+      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-results/roh-honorclub-live-results-adam-priest-mance-warner/",
+      "t": "4h",
+      "dt": "2026-12-18T00:15:00+00:00"
+    },
+    {
       "src": "POST Wrestling",
       "h": "POST NEWS: AEW Worlds End Media Call, C2 Final Four & Nick Dinsmore’s health update",
       "p": "Neal Flanagan recaps the news for Thursday, including Tony Khan’s Worlds End media call, C2 semi-finals set, and an update on Nick Dinsmore. Available for Double Double & Espresso members at...",
       "link": "https://www.postwrestling.com/2026/12/17/post-news-aew-worlds-end-media-call-c2-final-four-nick-dinsmores-health-update/",
-      "t": "13m",
+      "t": "5h",
       "dt": "2026-12-17T23:22:54+00:00"
     },
     {
@@ -24,7 +88,7 @@
       "h": "AEW Worlds End 2026: Draws & Duds",
       "p": "From this year's Continental Classic to the world championship, here are WINC's biggest draws and biggest duds for AEW Worlds End 2026!",
       "link": "https://www.wrestlinginc.com/2350059/aew-worlds-end-2026-draws-duds-kyle-fletcher-mjf-continental-classic/",
-      "t": "13m",
+      "t": "5h",
       "dt": "2026-12-17T23:22:29+00:00"
     },
     {
@@ -32,7 +96,7 @@
       "h": "Judge signs off on $5.2 million judgment between AEW and Flipps (TrillerTV)",
       "p": "AEW and Flipps (TrillerTV) agreed to a $5.2 million judgment that was signed off by a Duval County, Fla., judge. The post Judge signs off on $5.2 million judgment between AEW and Flipps...",
       "link": "https://www.postwrestling.com/2026/12/17/judge-signs-off-on-5-2-million-judgment-between-aew-and-flipps-trillertv/",
-      "t": "1h",
+      "t": "6h",
       "dt": "2026-12-17T22:27:03+00:00"
     },
     {
@@ -40,72 +104,8 @@
       "h": "12/17 ProWrestling.net Free Podcast: AEW media call with Tony Khan before AEW Worlds End",
       "p": "By Jason Powell, ProWrestling.net Editor... The post 12/17 ProWrestling.net Free Podcast: AEW media call with Tony Khan before AEW Worlds End appeared first on Pro Wrestling Dot Net.",
       "link": "https://prowrestling.net/site/2026/12/17/12-17-prowrestling-net-free-podcast-aew-media-call-with-tony-khan-before-aew-worlds-end/",
-      "t": "1h",
+      "t": "6h",
       "dt": "2026-12-17T22:22:39+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW, TrillerTV come to multi-million dollar agreement in case of bankruptcy",
-      "p": "If TrillerTV (aka Flipps) goes bankrupt, AEW now knows what amount they will be receiving in any fallout. First reported by Brandon Thurston of Wrestlenomics, AEW and TrillerTV/Flipps have agreed...",
-      "link": "https://www.f4wonline.com/news/aew/aew-trillertv-agree-multi-million-dollar-settlement-bankruptcy/",
-      "t": "1h",
-      "dt": "2026-12-17T22:07:28+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Who should win the AEW Continental Classic? | Big Vinny V",
-      "p": "Orange Cassidy. Hangman Page. Jay White. And the defending champion, Jon Moxley. One of these men will walk out of AEW Worlds End this Saturday as the AEW Continental Champion, with the winner of...",
-      "link": "https://www.f4wonline.com/opinion/who-should-win-the-aew-continental-classic-big-vinny-v/",
-      "t": "1h",
-      "dt": "2026-12-17T22:05:00+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/17 – WKH – The News: Notes on Jim Ross last night, Tony Khan media Q&A analysis including Ospreay update and Skydance relationship, Nick Dinsmore, ratings, The Vision, TNA (24 min.)",
-      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller covers these topics: Notes on Jim Ross last night Tony Khan media Q&A analysis including Will Ospreay update...",
-      "link": "https://www.pwtorch.com/site/2026/12/17/vip-podcast-12-17-wkh-the-news-notes-on-jim-ross-last-night-tony-khan-media-qa-analysis-including-ospreay-update-and-skydance-relationship-nick-dinsmore-ratings-the-vision-tna-24-min/",
-      "t": "1h",
-      "dt": "2026-12-17T21:57:14+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF’s sister, Continental Classic schedule, Jim Ross tribute & WWE | AEW Worlds End media call notes",
-      "p": "With the big headlines coming out of Tony Khan’s AEW Worlds End media call focusing on Revolution ticket sales, Will Ospreay’s health and his optimism about a new media rights deal came some...",
-      "link": "https://www.f4wonline.com/news/aew/mjf-sister-tony-khan-jim-ross-aew-media-call-continental-classic/",
-      "t": "1h",
-      "dt": "2026-12-17T21:47:55+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Nyla Rose Thanks Hangman Page For Tribute Move In Oklahoma",
-      "p": "AEW Dynamite took place in Oklahoma City on Wednesday, and Hangman Page showed some love to someone who has battled outside the ring in Oklahoma City. In his match against Brody King, Hangman hit...",
-      "link": "https://www.fightful.com/wrestling-news/nyla-rose-thanks-hangman-page-for-tribute-move-in-oklahoma/",
-      "t": "1h",
-      "dt": "2026-12-17T21:42:10+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "AEW And TrillerTV Agree To $5.2M Judgment",
-      "p": "The latest on the AEW and TrillerTV lawsuit. In April 2026, AEW filed a lawsuit against TrillerTV regarding overdue payments. AEW’s lawsuit against TrillerTV revealed that it was due 75% of the...",
-      "link": "https://www.fightful.com/wrestling-news/aew-and-trillertv-agree-to-5-2m-judgment/",
-      "t": "2h",
-      "dt": "2026-12-17T21:33:17+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "NBA legend Shaq on possible AEW Revolution 2027 appearance",
-      "p": "Shaquille O’Neal, one of the greatest players in NBA history, isn’t closing the door on a possible AEW Revolution 2027 appearance. With O’Neal being a Los Angeles Lakers legend and already having...",
-      "link": "https://www.f4wonline.com/news/aew/nba-legend-shaq-on-possible-aew-revolution-2027-appearance/",
-      "t": "2h",
-      "dt": "2026-12-17T21:31:23+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Kris Statlander & Harley Cameron Comment On AEW Revolution 2027 Coming To Sofi Stadium",
-      "p": "Kris Statlander and Harley Cameron thinks AEW Revolution will be a big moment for the company.",
-      "link": "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la/",
-      "t": "2h",
-      "dt": "2026-12-17T21:29:06+00:00"
     }
   ]
 }

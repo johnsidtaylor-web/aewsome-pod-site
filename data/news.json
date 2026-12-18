@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:11:33.816098+00:00",
+  "updated": "2026-12-18T11:16:02.144848+00:00",
   "count": 12,
   "sources": {
     "Fightful": "ok (2 AEW items)",
@@ -13,10 +13,26 @@
   "items": [
     {
       "src": "Wrestling Observer",
+      "h": "AEW star facing Mistico and Volador Jr in tonight’s CMLL Viernes Espectacular (12-18-2026)",
+      "p": "The next CMLL card takes place tonight (Friday, December 18) from Arena Mexico in Mexico City, Distrito Federal. The full card for the show has been confirmed, including a triple threat in the...",
+      "link": "https://www.f4wonline.com/news/mexico/andrade-el-idolo-aew-mistico-volador-jr-tonight-cmll-viernes-espectacular-12-18-2026/",
+      "t": "23m",
+      "dt": "2026-12-18T10:52:01+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF criticizes promo abilities of wrestlers across WWE and AEW",
+      "p": "Former AEW World Champion MJF believes almost 95 percent of wrestlers across both AEW and WWE are not able to cut promos. Speaking on HOT 97, MJF criticized the microphone skills of wrestlers...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-criticizes-promo-abilities-of-wrestlers-across-wwe-and-aew/",
+      "t": "5h",
+      "dt": "2026-12-18T06:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
       "h": "AEW’s Nick Jackson names his tag team Mount Rushmore",
       "p": "While a Mount Rushmore of singles wrestlers is quite a well-known phenomenon, AEW’s Matt and Nick Jackson have now shared their tag team Mount Rushmore. Speaking to SB Nation, ahead of their tag...",
       "link": "https://www.f4wonline.com/news/aew/aews-nick-jackson-names-his-tag-team-mount-rushmore/",
-      "t": "11m",
+      "t": "6h",
       "dt": "2026-12-18T05:00:00+00:00"
     },
     {
@@ -24,7 +40,7 @@
       "h": "VIP PODCAST 12/17 – The Fix Mailbag w/Todd & Wade (pt. 2 of 2): Todd’s advice for Levesque, McMahon-Heyman, TKO turning off fans, Zilla Fatu, Rush, The 946, AEW roster additions, more (81 min.)",
       "p": "SHOW SUMMARY: In this week’s The Fix Mailbag with PWTorch VIP analyst Todd Martin and host PWTorch editor Wade Keller, they answer emails from VIP members on the following topics: Is there...",
       "link": "https://www.pwtorch.com/site/2026/12/17/vip-podcast-12-17-the-fix-mailbag-w-todd-wade-pt-2-of-2-todds-advice-for-levesque-mcmahon-heyman-tko-turning-off-fans-zilla-fatu-rush-the-946-aew-roster-additions-more-81-min/",
-      "t": "1h",
+      "t": "7h",
       "dt": "2026-12-18T04:03:14+00:00"
     },
     {
@@ -32,7 +48,7 @@
       "h": "Jon Moxley says he can never repay what NJPW did for him",
       "p": "After jumping ship to AEW in 2019, Jon Moxley became a frequent name in NJPW. Recently, speaking to NJPW ahead of Wrestle Kingdom 21, Moxley reflected on finding his identity as a wrestler when he...",
       "link": "https://www.f4wonline.com/news/aew/jon-moxley-says-he-can-never-repay-what-njpw-did-for-him/",
-      "t": "1h",
+      "t": "7h",
       "dt": "2026-12-18T04:00:00+00:00"
     },
     {
@@ -40,7 +56,7 @@
       "h": "ROH TV Results (12/17): Adam Priest vs. Mance Warner, Steve Maclin Competes",
       "p": "Ring of Honor Wrestling aired the latest episode of ROH TV on December 17. The event aired on HonorClub. Full results are below. ROH TV Results (12/17) “Main Man” Oro def. Brandon Cutler Julissa...",
       "link": "https://www.fightful.com/wrestling-news/roh-tv-results-12-17-adam-priest-vs-mance-warner-steve-maclin-competes/",
-      "t": "2h",
+      "t": "8h",
       "dt": "2026-12-18T03:05:10+00:00"
     },
     {
@@ -48,7 +64,7 @@
       "h": "MJF addresses possibility of leaving AEW for WWE",
       "p": "MJF has addressed the possibility of leaving AEW for WWE. Speaking on HOT 97, MJF shared that while a move to WWE is plausible, he doesn’t envision it right now. The former champion refused to...",
       "link": "https://www.f4wonline.com/news/aew/mjf-addresses-possibility-of-leaving-aew-for-wwe/",
-      "t": "2h",
+      "t": "8h",
       "dt": "2026-12-18T02:49:49+00:00"
     },
     {
@@ -56,7 +72,7 @@
       "h": "Shaquille O’Neal Comments On Potential AEW Revolution Appearance",
       "p": "Shaquille O’Neal discusses a potential appearance. SoFi Stadium in Inglewood, California, is playing host to the 2027 AEW Revolution pay-per-view on April 10th. Four-time NBA Champion Shaquille...",
       "link": "https://www.fightful.com/wrestling-news/shaquille-oneal-comments-on-potential-aew-revolution-appearance/",
-      "t": "2h",
+      "t": "9h",
       "dt": "2026-12-18T02:12:08+00:00"
     },
     {
@@ -64,7 +80,7 @@
       "h": "Vince McMahon doc | AEW Revolution pre-sale | TrillerTV | Pollock & Thurston",
       "p": "John Pollock and Brandon Thurston discuss the upcoming Vince McMahon doc, early indicators for AEW Revolution, and TrillerTV’s demise. The post Vince McMahon doc | AEW Revolution pre-sale |...",
       "link": "https://www.postwrestling.com/2026/12/17/vince-mcmahon-doc-aew-revolution-pre-sale-trillertv-pollock-thurston-live-at-8-p-m-et/",
-      "t": "4h",
+      "t": "10h",
       "dt": "2026-12-18T00:40:59+00:00"
     },
     {
@@ -72,7 +88,7 @@
       "h": "ROH on HonorClub live results: Adam Priest defends TV title vs. Mance Warner",
       "p": "Ring of Honor is back on HonorClub tonight. This week’s episode will feature the first title defense for new ROH World TV Champion Adam Priest as he puts his title on the line against Mance...",
       "link": "https://www.f4wonline.com/news/ring-of-honor/roh-results/roh-honorclub-live-results-adam-priest-mance-warner/",
-      "t": "4h",
+      "t": "11h",
       "dt": "2026-12-18T00:15:00+00:00"
     },
     {
@@ -80,7 +96,7 @@
       "h": "POST NEWS: AEW Worlds End Media Call, C2 Final Four & Nick Dinsmore’s health update",
       "p": "Neal Flanagan recaps the news for Thursday, including Tony Khan’s Worlds End media call, C2 semi-finals set, and an update on Nick Dinsmore. Available for Double Double & Espresso members at...",
       "link": "https://www.postwrestling.com/2026/12/17/post-news-aew-worlds-end-media-call-c2-final-four-nick-dinsmores-health-update/",
-      "t": "5h",
+      "t": "11h",
       "dt": "2026-12-17T23:22:54+00:00"
     },
     {
@@ -88,24 +104,8 @@
       "h": "AEW Worlds End 2026: Draws & Duds",
       "p": "From this year's Continental Classic to the world championship, here are WINC's biggest draws and biggest duds for AEW Worlds End 2026!",
       "link": "https://www.wrestlinginc.com/2350059/aew-worlds-end-2026-draws-duds-kyle-fletcher-mjf-continental-classic/",
-      "t": "5h",
+      "t": "11h",
       "dt": "2026-12-17T23:22:29+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Judge signs off on $5.2 million judgment between AEW and Flipps (TrillerTV)",
-      "p": "AEW and Flipps (TrillerTV) agreed to a $5.2 million judgment that was signed off by a Duval County, Fla., judge. The post Judge signs off on $5.2 million judgment between AEW and Flipps...",
-      "link": "https://www.postwrestling.com/2026/12/17/judge-signs-off-on-5-2-million-judgment-between-aew-and-flipps-trillertv/",
-      "t": "6h",
-      "dt": "2026-12-17T22:27:03+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "12/17 ProWrestling.net Free Podcast: AEW media call with Tony Khan before AEW Worlds End",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post 12/17 ProWrestling.net Free Podcast: AEW media call with Tony Khan before AEW Worlds End appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/17/12-17-prowrestling-net-free-podcast-aew-media-call-with-tony-khan-before-aew-worlds-end/",
-      "t": "6h",
-      "dt": "2026-12-17T22:22:39+00:00"
     }
   ]
 }

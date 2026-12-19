@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-19T20:14:04.428026+00:00",
+  "updated": "2026-12-19T23:02:21.002336+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (4 AEW items)",
+    "Fightful": "ok (5 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -12,11 +12,91 @@
   },
   "items": [
     {
+      "src": "PWTorch",
+      "h": "AEW WORLDS END PPV RESULTS (12/19): White’s report on MJF vs. Fletcher, Bucks vs. MCMGs, Moxley vs. White, Cassidy vs. Hangman, Mercedes vs. Starlight Kid",
+      "p": "AEW WORLDS END DECEMBER 19, 2026 MINNEAPOLIS, MINN. AT TARGET CENTER STREAMED LIVE ON PPV (including PPV.com) Attendance: WrestleTix reports 5,892 tickets distributed as of this morning, with a...",
+      "link": "https://www.pwtorch.com/site/2026/12/19/aew-worlds-end-ppv-results-12-19-whites-report-on-mjf-vs-fletcher-bucks-vs-mcmgs-moxley-vs-white-cassidy-vs-hangman-mercedes-vs-starlight-kid/",
+      "t": "9m",
+      "dt": "2026-12-19T22:52:46+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Worlds End live results: MJF vs. Kyle Fletcher, Continental Classic finals",
+      "p": "AEW Worlds End 2026 takes place tonight at the Target Center in Minneapolis, Minnesota. The AEW World Championship, vacated by Will Ospreay earlier this month, will be on the line in a ladder...",
+      "link": "https://www.f4wonline.com/news/aew/aew-results/aew-worlds-end-live-results-mjf-vs-kyle-fletcher-continental-classic-finals/",
+      "t": "17m",
+      "dt": "2026-12-19T22:45:00+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "EXCLUSIVE: Mike Bailey says emotion in promo after Collision to build three-way match against TNT Champion Allin and Knight at Worlds End was “just natural”",
+      "p": "Mike Bailey cut a passionate promo that AEW published online after Collision on Dec. 16 about their match at Worlds End against TNT Champion Darby Allin and Kevin Knight. Bailey said cutting the...",
+      "link": "https://www.pwtorch.com/site/2026/12/19/exclusive-mike-bailey-says-emotion-in-promo-after-collision-to-build-three-way-match-against-tnt-champion-allin-and-knight-at-worlds-end-was-just-natural/",
+      "t": "25m",
+      "dt": "2026-12-19T22:37:07+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Austin Creed: I Hope Tyler Breeze Becomes A Staple In AEW",
+      "p": "Austin Creed vouches for Tyler Breeze. Breeze made his ROH debut at the latest round of ROH TV tapings after previously expressing interest in joining AEW following his WWE departure. Creed and...",
+      "link": "https://www.fightful.com/wrestling-news/austin-creed-i-hope-tyler-breeze-becomes-a-staple-in-aew/",
+      "t": "1h",
+      "dt": "2026-12-19T21:41:07+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Místico pulls out of event in Mexico on day of AEW Worlds End",
+      "p": "A lucha libre event scheduled for Saturday, December 19, in Emiliano Zapata, Morelos, Mexico, has been canceled after Místico withdrew from the event. Místico had been scheduled to team with Neón...",
+      "link": "https://www.f4wonline.com/news/aew/mistico-pulls-out-event-mexico-aew-worlds-end/",
+      "t": "1h",
+      "dt": "2026-12-19T21:37:23+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "Mike Bailey on what he’s learned from Jon Moxley, discusses being Ilja Dragunov’s first opponent in AEW",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post Mike Bailey on what he’s learned from Jon Moxley, discusses being Ilja Dragunov’s first opponent in AEW appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/19/mike-bailey-on-what-hes-learned-from-jon-moxley-discusses-being-ilja-dragunovs-first-opponent-in-aew/",
+      "t": "1h",
+      "dt": "2026-12-19T21:09:42+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Swerve Strickland Says Stephanie McMahon Called Him Her Favorite Heel In WWE",
+      "p": "Then performing as Isaiah 'Swerve' Scott, AEW's Swerve Strickland had apparently caught the attention of a pretty influential person in WWE.",
+      "link": "https://www.wrestlinginc.com/2348289/aew-swerve-strickland-stephanie-mcmahon-favorite-heel-wwe/",
+      "t": "2h",
+      "dt": "2026-12-19T21:00:00+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "MJF recalls learning of PAC’s death at The Butcher’s memorial, offers support to Oba Femi",
+      "p": "MJF has spoken candidly about the recent deaths in professional wrestling and offered a message of support to WWE’s Oba Femi. In an interview with The post MJF recalls learning of PAC’s death at...",
+      "link": "https://www.postwrestling.com/2026/12/19/mjf-recalls-learning-of-pacs-death-at-the-butchers-memorial-offers-support-to-oba-femi/",
+      "t": "2h",
+      "dt": "2026-12-19T20:48:41+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "MJF Believes Kris Statlander Is Pound For Pound The Strongest Female Wrestler In The World",
+      "p": "MJF comments on Kris Statlander. At AEW Worlds End, Wratlander (Kris Statlander and Harley Cameron) will be defending their AEW Women’s World Tag Team Titles in a Falls Count Anywhere match...",
+      "link": "https://www.fightful.com/wrestling-news/mjf-believes-kris-statlander-is-pound-for-pound-the-strongest-female-wrestler-in-the-world/",
+      "t": "2h",
+      "dt": "2026-12-19T20:34:05+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW Worlds End Results 12/19/26 W/ Live Updates",
+      "p": "This is Wrestling Inc.'s live blog for AEW Worlds End 2026, with a Ladder Match between MJF & Kyle Fletcher to crown a new AEW World Champion!",
+      "link": "https://www.wrestlinginc.com/2351324/aew-worlds-end-december-19-2026/",
+      "t": "2h",
+      "dt": "2026-12-19T20:30:00+00:00"
+    },
+    {
       "src": "Fightful",
       "h": "MJF Says The Butcher Tried To Get To Know Him Before Anyone Gave Him A Chance",
       "p": "MJF says that before anyone else gave him a chance, The Butcher tried to get to know the person behind his character. The Butcher, known as Andy Williams in real life, passed away earlier in...",
       "link": "https://www.fightful.com/wrestling-news/mjf-says-the-butcher-tried-to-get-to-know-him-before-anyone-gave-him-a-chance/",
-      "t": "0m",
+      "t": "2h",
       "dt": "2026-12-19T20:13:01+00:00"
     },
     {
@@ -24,88 +104,8 @@
       "h": "WOL: Is Danhausen a Vampire who Sucks Momentum out of WWE Careers?",
       "p": "Wrestling Observer Live with Jim Valley. Either MJF or Kyle Fletcher will climb the ladder and grab the AEW World Championship. Should World’s End crown Kyle Fletcher as the new, top babyface or...",
       "link": "https://www.f4wonline.com/podcasts/wol-is-danhausen-a-vampire-who-sucks-momentum-out-of-wwe-careers/",
-      "t": "0m",
+      "t": "2h",
       "dt": "2026-12-19T20:13:01+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "MJF On Winning Fourth AEW World Title: ‘It’s Something I’m Really, Really Looking Forward To Achieving’",
-      "p": "MJF explains what winning the AEW World Championship at Worlds End means to him. At the show, MJF will be participating in a ladder match for the vacant AEW World Championship against Kyle...",
-      "link": "https://www.fightful.com/wrestling-news/mjf-on-winning-fourth-aew-world-title-its-something-im-really-really-looking-forward-to-achieving/",
-      "t": "15m",
-      "dt": "2026-12-19T19:58:15+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "EXCLUSIVE: Speedball Mike Bailey says high stakes matches like Ilja Dragunov’s AEW in-ring debut are his “bread and butter”",
-      "p": "Mike Bailey says they thrive when being placed in high-stakes situations in the ring, such as Ilja Dragunov’s debut match in the main event of Dynamite on Oct. 21, because that is their “bread and...",
-      "link": "https://www.pwtorch.com/site/2026/12/19/exclusive-speedball-mike-bailey-says-high-stakes-matches-like-ilja-dragunovs-aew-in-ring-debut-are-his-bread-and-butter/",
-      "t": "18m",
-      "dt": "2026-12-19T19:55:58+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "MJF: As Long As I’m In The Company, Kyle Fletcher Will Never Be The Face Of AEW, But I Think He Can Easily Be Number Two",
-      "p": "MJF comments on Kyle Fletcher. At AEW Worlds End, MJF will face Kyle Fletcher in a ladder match for the vacant AEW World Championship. Ahead of the show, he spoke with Men’s Journal, where he was...",
-      "link": "https://www.fightful.com/wrestling-news/mjf-as-long-as-im-in-the-company-kyle-fletcher-will-never-be-the-face-of-aew-but-i-think-he-can-easily-be-number-two/",
-      "t": "1h",
-      "dt": "2026-12-19T19:10:59+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF reflects on recent wrestling deaths, condemns backlash against Oba Femi",
-      "p": "MJF opened up about the recent deaths of several wrestlers and spoke out against backlash directed at Oba Femi following the death of Bronson Reed. Speaking with Men’s Journal for an interview...",
-      "link": "https://www.f4wonline.com/news/aew/mjf-reflects-on-recent-wrestling-deaths-condemns-backlash-against-oba-femi/",
-      "t": "1h",
-      "dt": "2026-12-19T19:10:27+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "AEW Worlds End Results (12/19/2026): Kyle Fletcher vs MJF in a Ladder Match, C2 Finals, Mercedes Moné vs. Starlight Kid, More",
-      "p": "Full results for the December 19, 2026, edition of AEW Worlds End from the Target Center in Minneapolis, Minnesota. On December 19, 2026, All Elite Wrestling hosted the new edition of Worlds End...",
-      "link": "https://www.fightful.com/wrestling-news/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more/",
-      "t": "2h",
-      "dt": "2026-12-19T17:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Tony Khan Provides Update On Injury Status Of Will Ospreay Ahead Of Worlds End",
-      "p": "Ahead of tonight's Worlds End, AEW President Tony Khan reveals the in-ring status of former World Champion, Will Ospreay.",
-      "link": "https://www.wrestlinginc.com/2351405/aew-tony-khan-injury-will-ospreay-worlds-end-not-cleared/",
-      "t": "2h",
-      "dt": "2026-12-19T17:18:49+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Former AEW wrestler reportedly backstage at TNA Impact tapings",
-      "p": "According to a report from PWInsider, EJ Nduka was backstage at Friday’s TNA Impact tapings in El Paso, Texas. This is at least the second time Nduka is reported to have been backstage at a TNA...",
-      "link": "https://www.f4wonline.com/news/tna-wrestling/former-aew-wrestler-reportedly-backstage-at-tna-impact-tapings/",
-      "t": "4h",
-      "dt": "2026-12-19T16:05:51+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "JBL Says If He Were AEW's Tony Khan He'd Make This Former WWE Star World Champion",
-      "p": "JBL believes one of his old tag team rivals from WWE should be under consideration as world champion in AEW.",
-      "link": "https://www.wrestlinginc.com/2347262/jbl-aew-tony-khan-billy-gunn-wwe-world-champion/",
-      "t": "4h",
-      "dt": "2026-12-19T15:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Kyle Fletcher names Kenny Omega as the greatest wrestler of all time",
-      "p": "Kenny Omega is the greatest wrestler of all time, believes AEW’s Kyle Fletcher. Speaking on Ringer Wrestling, Fletcher opened up and explained how Omega influenced his career as well as how he...",
-      "link": "https://www.f4wonline.com/news/aew/kyle-fletcher-names-kenny-omega-as-the-greatest-wrestler-of-all-time/",
-      "t": "5h",
-      "dt": "2026-12-19T14:58:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Worlds End predictions & preview: The Spark of a Revolution",
-      "p": "AEW looked at WWE’s lowest point in years and booked a football stadium. On April 10, AEW will run Revolution in SoFi Stadium on the same day as WWE airs its yearly gambling and cured meat...",
-      "link": "https://www.f4wonline.com/news/aew/aew-worlds-end-2026-preview-predictions/",
-      "t": "6h",
-      "dt": "2026-12-19T14:00:00+00:00"
     }
   ]
 }

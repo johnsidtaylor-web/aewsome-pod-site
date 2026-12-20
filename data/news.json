@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-20T19:16:41.966601+00:00",
+  "updated": "2026-12-20T23:28:49.047231+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (3 AEW items)",
+    "Fightful": "ok (2 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -12,100 +12,100 @@
   },
   "items": [
     {
+      "src": "Wrestling Observer",
+      "h": "WOL Sunday: New bosses look the same as the old bosses, a persecution complex & more AEW Worlds End thoughts",
+      "p": "It’s the Sunday Wrestling Observer Live with contributing editor Josh Nason, ad-free and up early. AEW Worlds End is in the books and Josh processes just what we saw in the five+ hour broadcast....",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wrestling-observer-live-jon-moxley-aew-worlds-end-2026-review/",
+      "t": "51m",
+      "dt": "2026-12-20T22:37:31+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Kris Statlander & Harley Cameron Respond To Recent Deaths Of WWE & AEW Stars",
+      "p": "AEW's Wrathlander discuss the difficult year AEW, and wrestling in general, has had.",
+      "link": "https://www.wrestlinginc.com/2351754/kris-statlander-harley-cameron-deaths-wwe-aew-pac-butcher-bronson-reed/",
+      "t": "56m",
+      "dt": "2026-12-20T22:32:45+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Tony Khan Reflects On Late AEW Star Benjamin Satterley, AKA Pac",
+      "p": "AEW President Tony Khan remembers the late Benjamin \"Pac\" Satterley, whom he considered a great friend and in-ring performer.",
+      "link": "https://www.wrestlinginc.com/2350539/aew-tony-khan-benjamin-satterley-pac-death/",
+      "t": "1h",
+      "dt": "2026-12-20T22:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Tony Khan On Length Of AEW PPVs: 'Survivor Series Was Longer Than All In'",
+      "p": "AEW President Tony Khan addresses the mixed feelings surrounding the company's pay-per-view runtimes.",
+      "link": "https://www.wrestlinginc.com/2351740/tony-khan-length-aew-ppvs-survivor-series-longer-all-in/",
+      "t": "1h",
+      "dt": "2026-12-20T21:59:17+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Dynamite & Collision TV ratings for Worlds End go-home show",
+      "p": "From our Dave Meltzer, the TV ratings are in for this past Wednesday’s near-four hour block of AEW Dynamite and Collision — the go-home edition before Saturday’s Worlds End. Of note, the show went...",
+      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-collision-tv-ratings-worlds-collide-2026-go-home-show/",
+      "t": "1h",
+      "dt": "2026-12-20T21:39:13+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW Worlds End 2026: Biggest Winners & Losers",
+      "p": "The last AEW PPV winners and losers of 2026.",
+      "link": "https://www.wrestlinginc.com/2351731/aew-worlds-end-2026-biggest-winners-losers-opinion-review/",
+      "t": "1h",
+      "dt": "2026-12-20T21:36:53+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "WWE's Big Cass Reflects On Working With Chris Jericho In AEW",
+      "p": "WWE's Big Cass positively reflects on his time working with Chris Jericho in AEW, and says Jericho's body of work is among the best in wrestling history",
+      "link": "https://www.wrestlinginc.com/2349779/wwe-big-cass-working-chris-jericho-aew/",
+      "t": "2h",
+      "dt": "2026-12-20T21:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Tony Khan Comments On Numerous Injuries In 2026 Continental Classic",
+      "p": "AEW President Tony Khan addresses the numerous injuries surrounding this year's Continental Classic tournament.",
+      "link": "https://www.wrestlinginc.com/2351713/aew-tony-khan-numerous-injuries-2026-continental-classic-worlds-end/",
+      "t": "2h",
+      "dt": "2026-12-20T20:59:01+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "AEW Dynamite/Collision Averages 603,000 Viewers For Nearly Four Hour Broadcast",
+      "p": "AEW Dynamite and Collision viewership and ratings information for the December 16 episode. Dave Meltzer of the Wrestling Observer reports that AEW Dynamite and Collision on December 16 averaged...",
+      "link": "https://www.fightful.com/wrestling-news/aew-dynamite-collision-averages-603000-viewers-for-nearly-four-hour-broadcast/",
+      "t": "2h",
+      "dt": "2026-12-20T20:34:03+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Dave Meltzer looks at last week’s AEW Dynamite & Collision TV viewership | Subscriber Exclusive",
+      "p": "Our Dave Meltzer has posted his analysis on this past week’s extended edition of AEW Dynamite and Collision — the go-home episodes for this past Saturday’s Worlds End. Click here to read (sub needed)",
+      "link": "https://www.f4wonline.com/news/aew/dave-meltzer-looks-at-last-weeks-aew-dynamite-collision-tv-viewership-subscriber-exclusive/",
+      "t": "3h",
+      "dt": "2026-12-20T19:57:03+00:00"
+    },
+    {
       "src": "Fightful",
       "h": "MJF Reacts To Winning Fourth AEW World Title At AEW Worlds End",
       "p": "MJF comments after winning another world title at AEW Worlds End. At the show, MJF went up against Kyle Fletcher in a ladder match for the vacant AEW World Title. He won the match and became a...",
       "link": "https://www.fightful.com/wrestling-news/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end/",
-      "t": "1h",
+      "t": "5h",
       "dt": "2026-12-20T18:11:13+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Kyle O’Reilly And Roderick Strong React To Orange Cassidy’s Continental Classic: This Tournament Created A Monster",
-      "p": "Kyle O’Reilly and Roderick Strong both have reacted or Orange Cassidy’s Continental Classic, noting it has created a monster. At AEW Worlds End this past weekend, Cassidy would face off with...",
-      "link": "https://www.fightful.com/wrestling-news/kyle-oreilly-and-roderick-strong-react-to-orange-cassidys-continental-classic-this-tournament-created-a-monster/",
-      "t": "2h",
-      "dt": "2026-12-20T17:00:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Kyle Fletcher Says Defending The AEW World Title Against Will Ospreay Is His Dream Match For AEW Revolution 2027",
-      "p": "Kyle Fletcher says that defending the AEW World Title against Will Ospreay at AEW Revolution 2027 is his dream match for the event. Fletcher has had a hectic 2026, which would culminate in him...",
-      "link": "https://www.fightful.com/wrestling-news/kyle-fletcher-says-defending-the-aew-world-title-against-will-ospreay-is-his-dream-match-for-aew-revolution-2027/",
-      "t": "3h",
-      "dt": "2026-12-20T15:42:41+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Swerve Strickland Reportedly Injured At Worlds End 2026",
-      "p": "The Dangerous New Level emerged victorious at AEW Worlds End, but according to a report, one of its members also emerged from the match with an injury.",
-      "link": "https://www.wrestlinginc.com/2351634/aew-swerve-strickland-injured-worlds-end-2026/",
-      "t": "3h",
-      "dt": "2026-12-20T15:21:00+00:00"
     },
     {
       "src": "POST Wrestling",
       "h": "AEW Worlds End press conference: Tony Khan addresses injuries, defends PPV lengths, outlines SoFi Stadium strategy",
       "p": "Tony Khan confirmed injuries to Swerve Strickland and Kyle Fletcher during the media scrum following AEW Worlds End in Minneapolis. The post AEW Worlds End press conference: Tony Khan addresses...",
       "link": "https://www.postwrestling.com/2026/12/20/aew-worlds-end-scrum-tony-khan-addresses-injuries-defends-ppv-lengths-outlines-sofi-stadium-strategy/",
-      "t": "4h",
-      "dt": "2026-12-20T15:07:45+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Bryan Alvarez’s AEW Worlds End 2026 report",
-      "p": "Bryan Alvarez’s report on Saturday’s AEW Worlds End 2026 pay-per-view is now available for subscribers.",
-      "link": "https://www.f4wonline.com/news/aew/bryan-alvarezs-aew-worlds-end-2026-report/",
-      "t": "5h",
-      "dt": "2026-12-20T14:16:13+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "MJF Says Rising AEW Star Reminds Him Of Himself",
-      "p": "Maxwell Jacob Friedman says this AEW talent is someone to watch, as he's reminiscent of his own time in MLW.",
-      "link": "https://www.wrestlinginc.com/2348489/aew-mjf-nick-wayne-rising-star-reminds-himself/",
-      "t": "5h",
-      "dt": "2026-12-20T13:30:00+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "12/20 AEW Worlds End audio review: Powell’s in-person take on Kyle Fletcher vs. MJF in a ladder match for the vacant AEW World Championship, final Continental Classic matches",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post 12/20 AEW Worlds End audio review: Powell’s in-person take on Kyle Fletcher vs. MJF in a ladder match for the vacant AEW World Championship,...",
-      "link": "https://prowrestling.net/site/2026/12/20/12-20-aew-worlds-end-audio-review-powells-in-person-take-on-kyle-fletcher-vs-mjf-in-a-ladder-match-for-the-vacant-aew-world-championship-final-continental-classic-matches/",
       "t": "8h",
-      "dt": "2026-12-20T10:37:56+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "FREE PODCAST 12/20 – PWTorch Dailycast – Wrestling Night in America – AEW Worlds End post-show: Zilem & White talk MJF winning AEW World Title, Moxley’s Continental Classic victory, Mercedes vs. Starlight Kid, Bucks vs. MCMG, more (126 min.)",
-      "p": "SHOW SUMMARY: PWTorch’s Brian Zilem and Josh White review AEW Worlds End, including MJF defeating Kyle Fletcher in a ladder match to become AEW World Champion, Jon Moxley defeating Hangman Adam...",
-      "link": "https://www.pwtorch.com/site/2026/12/20/free-podcast-12-20-pwtorch-dailycast-wrestling-night-in-america-aew-worlds-end-post-show-zilem-white-talk-mjf-winning-aew-world-title-moxleys-continental-classic-victory-mercedes-v/",
-      "t": "10h",
-      "dt": "2026-12-20T09:09:25+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Worlds End 2026 scrum notes: Injury updates, Tony Khan talks potential CBS broadcasts & PPV lengths",
-      "p": "Tony Khan and Mercedes Mone spoke to the media following AEW Worlds End. In the post-show media scrum following Saturday’s pay-per-view in Minneapolis, Khan provided several injury updates,...",
-      "link": "https://www.f4wonline.com/news/aew-worlds-end-2026-media-scrum-notes-injury-updates-tony-khan-talks-potential-cbs-broadcasts-ppv-lengths/",
-      "t": "10h",
-      "dt": "2026-12-20T08:43:53+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/19 – AEW Worlds End PPV Audio Roundtable: Fann & Martin & Krol review Fletcher-MJF, Bucks-MCMGs, Continental Classic semi-finals and final, more (79 min.)",
-      "p": "SHOW SUMMARY: In this VIP Post-Event Audio Roundtable covering the AEW Worlds End PPV event, PWTorch analysts Rich Fann, Todd Martin, and Eric Krol review the entire event including MJF vs. Kyle...",
-      "link": "https://www.pwtorch.com/site/2026/12/20/vip-podcast-12-19-aew-worlds-end-ppv-audio-roundtable-fann-martin-krol-review-fletcher-mjf-bucks-mcmgs-continental-classic-semi-finals-and-final-more-79-min/",
-      "t": "11h",
-      "dt": "2026-12-20T07:48:59+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "WOR: AEW Worlds End recap, Swerve and MJF injury updates, SoFi Stadium news",
-      "p": "Wrestling Observer Radio with Bryan Alvarez and Dave Meltzer is back with tons to talk about including a full recap of AEW Worlds End with notes on all the matches, injury updates on Swerve,...",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-aew-worlds-end-recap-swerve-and-mjf-injury-updates-sofi-stadium-news/",
-      "t": "11h",
-      "dt": "2026-12-20T07:46:18+00:00"
+      "dt": "2026-12-20T15:07:45+00:00"
     }
   ]
 }

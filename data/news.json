@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:59:58.434179+00:00",
+  "updated": "2026-12-20T14:28:00.793110+00:00",
   "count": 12,
   "sources": {
     "Fightful": "ok (6 AEW items)",
@@ -12,11 +12,51 @@
   },
   "items": [
     {
+      "src": "Wrestling Observer",
+      "h": "Bryan Alvarez’s AEW Worlds End 2026 report",
+      "p": "Bryan Alvarez’s report on Saturday’s AEW Worlds End 2026 pay-per-view is now available for subscribers.",
+      "link": "https://www.f4wonline.com/news/aew/bryan-alvarezs-aew-worlds-end-2026-report/",
+      "t": "11m",
+      "dt": "2026-12-20T14:16:13+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "MJF Says Rising AEW Star Reminds Him Of Himself",
+      "p": "Maxwell Jacob Friedman says this AEW talent is someone to watch, as he's reminiscent of his own time in MLW.",
+      "link": "https://www.wrestlinginc.com/2348489/aew-mjf-nick-wayne-rising-star-reminds-himself/",
+      "t": "57m",
+      "dt": "2026-12-20T13:30:00+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "12/20 AEW Worlds End audio review: Powell’s in-person take on Kyle Fletcher vs. MJF in a ladder match for the vacant AEW World Championship, final Continental Classic matches",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post 12/20 AEW Worlds End audio review: Powell’s in-person take on Kyle Fletcher vs. MJF in a ladder match for the vacant AEW World Championship,...",
+      "link": "https://prowrestling.net/site/2026/12/20/12-20-aew-worlds-end-audio-review-powells-in-person-take-on-kyle-fletcher-vs-mjf-in-a-ladder-match-for-the-vacant-aew-world-championship-final-continental-classic-matches/",
+      "t": "3h",
+      "dt": "2026-12-20T10:37:56+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "FREE PODCAST 12/20 – PWTorch Dailycast – Wrestling Night in America – AEW Worlds End post-show: Zilem & White talk MJF winning AEW World Title, Moxley’s Continental Classic victory, Mercedes vs. Starlight Kid, Bucks vs. MCMG, more (126 min.)",
+      "p": "SHOW SUMMARY: PWTorch’s Brian Zilem and Josh White review AEW Worlds End, including MJF defeating Kyle Fletcher in a ladder match to become AEW World Champion, Jon Moxley defeating Hangman Adam...",
+      "link": "https://www.pwtorch.com/site/2026/12/20/free-podcast-12-20-pwtorch-dailycast-wrestling-night-in-america-aew-worlds-end-post-show-zilem-white-talk-mjf-winning-aew-world-title-moxleys-continental-classic-victory-mercedes-v/",
+      "t": "5h",
+      "dt": "2026-12-20T09:09:25+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Worlds End 2026 scrum notes: Injury updates, Tony Khan talks potential CBS broadcasts & PPV lengths",
+      "p": "Tony Khan and Mercedes Mone spoke to the media following AEW Worlds End. In the post-show media scrum following Saturday’s pay-per-view in Minneapolis, Khan provided several injury updates,...",
+      "link": "https://www.f4wonline.com/news/aew-worlds-end-2026-media-scrum-notes-injury-updates-tony-khan-talks-potential-cbs-broadcasts-ppv-lengths/",
+      "t": "5h",
+      "dt": "2026-12-20T08:43:53+00:00"
+    },
+    {
       "src": "PWTorch",
       "h": "VIP PODCAST 12/19 – AEW Worlds End PPV Audio Roundtable: Fann & Martin & Krol review Fletcher-MJF, Bucks-MCMGs, Continental Classic semi-finals and final, more (79 min.)",
       "p": "SHOW SUMMARY: In this VIP Post-Event Audio Roundtable covering the AEW Worlds End PPV event, PWTorch analysts Rich Fann, Todd Martin, and Eric Krol review the entire event including MJF vs. Kyle...",
       "link": "https://www.pwtorch.com/site/2026/12/20/vip-podcast-12-19-aew-worlds-end-ppv-audio-roundtable-fann-martin-krol-review-fletcher-mjf-bucks-mcmgs-continental-classic-semi-finals-and-final-more-79-min/",
-      "t": "10m",
+      "t": "6h",
       "dt": "2026-12-20T07:48:59+00:00"
     },
     {
@@ -24,7 +64,7 @@
       "h": "WOR: AEW World’s End recap, Swerve and MJF injury updates, SoFi Stadium news",
       "p": "Wrestling Observer Radio with Bryan Alvarez and Dave Meltzer is back with tons to talk about including a full recap of AEW World’s End with notes on all the matches, injury updates on Swerve,...",
       "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-aew-worlds-end-recap-swerve-and-mjf-injury-updates-sofi-stadium-news/",
-      "t": "13m",
+      "t": "6h",
       "dt": "2026-12-20T07:46:18+00:00"
     },
     {
@@ -32,7 +72,7 @@
       "h": "Tony Khan: “Wasn’t Survivor Series Longer Than All In?… I Believe Half As Much Wrestling Time”",
       "p": "Tony Khan was asked about the Worlds End runtime. Towards the end of the 2026 AEW Worlds End media scrum, Wade Keller of PWTorch asked Tony Khan about the runtime for AEW pay-per-views. The word...",
       "link": "https://www.fightful.com/wrestling-news/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time/",
-      "t": "19m",
+      "t": "6h",
       "dt": "2026-12-20T07:40:23+00:00"
     },
     {
@@ -40,7 +80,7 @@
       "h": "AEW Worlds End 2026: 3 Things We Hated & 3 Things We Loved",
       "p": "After the last major American wrestling event of the year, here are three things we hated and three things we loved about AEW Worlds End 2026!",
       "link": "https://www.wrestlinginc.com/2351554/aew-worlds-end-2026-hated-loved-opinion-review/",
-      "t": "42m",
+      "t": "7h",
       "dt": "2026-12-20T07:17:31+00:00"
     },
     {
@@ -48,7 +88,7 @@
       "h": "Tony Khan Confirms Swerve Strickland Is Dealing With An Ankle Injury",
       "p": "Tony Khan gives an update on Swerve Strickland. At AEW Worlds End, Swerve Strickland teamed with New Level to defend the AEW Trios Titles against the Don Callis Family. After the match, it was...",
       "link": "https://www.fightful.com/wrestling-news/tony-khan-confirms-swerve-strickland-is-dealing-with-an-ankle-injury/",
-      "t": "49m",
+      "t": "7h",
       "dt": "2026-12-20T07:10:47+00:00"
     },
     {
@@ -56,7 +96,7 @@
       "h": "Tony Khan Addresses Report About AEW Signing Physical Media Distribution Deal With MVD Entertainment Group",
       "p": "Tony Khan addresses the report. Wrestling DVD Network reported that All Elite Wrestling inked a physical media distribution deal with MVD Entertainment Group. That was brought up to AEW President...",
       "link": "https://www.fightful.com/wrestling-news/tony-khan-addresses-report-about-aew-signing-physical-media-distribution-deal-with-mvd-entertainment-group/",
-      "t": "49m",
+      "t": "7h",
       "dt": "2026-12-20T07:10:21+00:00"
     },
     {
@@ -64,48 +104,8 @@
       "h": "Tony Khan: AEW Has A Great Future In Video Gaming",
       "p": "Tony Khan speaks on the future of AEW video games. In June 2023, AEW released its console game Fight Forever. The game got mixed reviews and was criticized for being outdated upon its release....",
       "link": "https://www.fightful.com/wrestling-news/tony-khan-aew-has-a-great-future-in-video-gaming/",
-      "t": "1h",
+      "t": "7h",
       "dt": "2026-12-20T06:59:20+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Tony Khan Says Kyle Fletcher ‘Absolutely Got Hurt’ At AEW Worlds End, Thinks Fletcher Will Be Okay",
-      "p": "An update on Kyle Fletcher. The main event of the 2026 AEW Worlds End pay-per-view saw MJF and Kyle Fletcher meet in a Ladder match for the vacant AEW World Championship. MJF came out on top, and...",
-      "link": "https://www.fightful.com/wrestling-news/tony-khan-says-kyle-fletcher-absolutely-got-hurt-at-aew-worlds-end-thinks-fletcher-will-be-okay/",
-      "t": "1h",
-      "dt": "2026-12-20T06:58:36+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Tony Khan Says He’s Always Had SoFi Stadium Circled For AEW Stadium Show",
-      "p": "AEW is headed to SoFi Stadium on April 10 for AEW Revolution in what is being billed as their biggest show in US history. At the Revolution press scrum, Tony Khan was asked by Darryl Starks of...",
-      "link": "https://www.fightful.com/wrestling-news/tony-khan-says-hes-always-had-sofi-stadium-circled-for-aew-stadium-show/",
-      "t": "1h",
-      "dt": "2026-12-20T06:49:02+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "MJF Conquers Kyle Fletcher In Ladder Match, Wins Fourth AEW World Title At Worlds End",
-      "p": "MJF beat Kyle Fletcher in a ladder match to capture the vacant AEW World Championship at Worlds End.",
-      "link": "https://www.wrestlinginc.com/2351545/aew-worlds-end-2026-mjf-kyle-fletcher-ladder-match-world-title-fourth/",
-      "t": "2h",
-      "dt": "2026-12-20T05:50:08+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "AEW Worlds End 2026 Review: MJF vs Kyle Fletcher",
-      "p": "John Pollock & Wai Ting review AEW Worlds End 2026 w/ MJF vs. Kyle Fletcher in a ladder match for the vacant AEW World Title, plus the Continental Classic semis & final. The post AEW Worlds End...",
-      "link": "https://www.postwrestling.com/2026/12/20/aew-worlds-end-2026-review-mjf-vs-fletcher-live-after-the-ppv/",
-      "t": "2h",
-      "dt": "2026-12-20T05:45:49+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF wins fourth World title at AEW Worlds End 2026, first title defense set for New Year’s Smash Dynamite",
-      "p": "For the fourth time in his young career, MJF can call himself AEW World Champion. MJF survived a ladder match with Kyle Fletcher at AEW Worlds End to regain the title he last held in the summer...",
-      "link": "https://www.f4wonline.com/news/aew/mjf-fourth-world-title-win-aew-world-end-2026/",
-      "t": "2h",
-      "dt": "2026-12-20T05:44:56+00:00"
     }
   ]
 }

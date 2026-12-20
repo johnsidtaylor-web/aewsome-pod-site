@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T01:52:16.874140+00:00",
+  "updated": "2026-12-20T07:59:58.434179+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (4 AEW items)",
+    "Fightful": "ok (6 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
-    "PWTorch": "FAILED (HTTP Error 403: Forbidden)",
+    "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (6 AEW items)",
@@ -12,100 +12,100 @@
   },
   "items": [
     {
-      "src": "POST Wrestling",
-      "h": "Jon Moxley advances to Continental Classic final after referee stoppage against Jay White",
-      "p": "Jon Moxley defeated Jay White by referee stoppage to advance to the 2026 Continental Classic final at AEW Worlds End. The post Jon Moxley advances to Continental Classic final after referee...",
-      "link": "https://www.postwrestling.com/2026/12/19/jon-moxley-advances-to-continental-classic-final-after-referee-stoppage-against-jay-white/",
-      "t": "5m",
-      "dt": "2026-12-20T01:46:42+00:00"
+      "src": "PWTorch",
+      "h": "VIP PODCAST 12/19 – AEW Worlds End PPV Audio Roundtable: Fann & Martin & Krol review Fletcher-MJF, Bucks-MCMGs, Continental Classic semi-finals and final, more (79 min.)",
+      "p": "SHOW SUMMARY: In this VIP Post-Event Audio Roundtable covering the AEW Worlds End PPV event, PWTorch analysts Rich Fann, Todd Martin, and Eric Krol review the entire event including MJF vs. Kyle...",
+      "link": "https://www.pwtorch.com/site/2026/12/20/vip-podcast-12-19-aew-worlds-end-ppv-audio-roundtable-fann-martin-krol-review-fletcher-mjf-bucks-mcmgs-continental-classic-semi-finals-and-final-more-79-min/",
+      "t": "10m",
+      "dt": "2026-12-20T07:48:59+00:00"
     },
     {
-      "src": "POST Wrestling",
-      "h": "AEW Worlds End Buy-In Results: Konosuke Takeshita wins Casino Battle Royale",
-      "p": "Konosuke Takeshita won the Casino Battle Royale during the AEW Worlds End Buy-In to earn an AEW World Championship opportunity at New Year’s Smash. The post AEW Worlds End Buy-In Results: Konosuke...",
-      "link": "https://www.postwrestling.com/2026/12/19/aew-worlds-end-buy-in-results-konosuke-takeshita-wins-casino-battle-royale/",
-      "t": "18m",
-      "dt": "2026-12-20T01:34:14+00:00"
+      "src": "Wrestling Observer",
+      "h": "WOR: AEW World’s End recap, Swerve and MJF injury updates, SoFi Stadium news",
+      "p": "Wrestling Observer Radio with Bryan Alvarez and Dave Meltzer is back with tons to talk about including a full recap of AEW World’s End with notes on all the matches, injury updates on Swerve,...",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-aew-worlds-end-recap-swerve-and-mjf-injury-updates-sofi-stadium-news/",
+      "t": "13m",
+      "dt": "2026-12-20T07:46:18+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Tony Khan: “Wasn’t Survivor Series Longer Than All In?… I Believe Half As Much Wrestling Time”",
+      "p": "Tony Khan was asked about the Worlds End runtime. Towards the end of the 2026 AEW Worlds End media scrum, Wade Keller of PWTorch asked Tony Khan about the runtime for AEW pay-per-views. The word...",
+      "link": "https://www.fightful.com/wrestling-news/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time/",
+      "t": "19m",
+      "dt": "2026-12-20T07:40:23+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "Konosuke Takeshita Wins Casino Battle Royal, Titles Defended On AEW Worlds End Buy-In",
-      "p": "Konosuke Takeshita will kick off his 2027 with an AEW World Title match as he won the Casino Battle Royale on the AEW Worlds End 2026 Buy-In.",
-      "link": "https://www.wrestlinginc.com/2351510/aew-worlds-end-buy-in-konosuke-takeshita-casino-battle-royal-titles-defended/",
-      "t": "24m",
-      "dt": "2026-12-20T01:27:35+00:00"
+      "h": "AEW Worlds End 2026: 3 Things We Hated & 3 Things We Loved",
+      "p": "After the last major American wrestling event of the year, here are three things we hated and three things we loved about AEW Worlds End 2026!",
+      "link": "https://www.wrestlinginc.com/2351554/aew-worlds-end-2026-hated-loved-opinion-review/",
+      "t": "42m",
+      "dt": "2026-12-20T07:17:31+00:00"
     },
     {
-      "src": "Wrestling Observer",
-      "h": "Result of Casino Battle Royale at AEW Worlds End 2026",
-      "p": "Konosuke Takeshita is next in line for the AEW World title. Takeshita emerged victorious in the Casino Battle Royale during Saturday’s Worlds End Buy-In, last eliminating Nick Wayne. As a result,...",
-      "link": "https://www.f4wonline.com/news/aew/result-of-casino-battle-royale-at-aew-worlds-end-2026/",
-      "t": "29m",
-      "dt": "2026-12-20T01:22:51+00:00"
+      "src": "Fightful",
+      "h": "Tony Khan Confirms Swerve Strickland Is Dealing With An Ankle Injury",
+      "p": "Tony Khan gives an update on Swerve Strickland. At AEW Worlds End, Swerve Strickland teamed with New Level to defend the AEW Trios Titles against the Don Callis Family. After the match, it was...",
+      "link": "https://www.fightful.com/wrestling-news/tony-khan-confirms-swerve-strickland-is-dealing-with-an-ankle-injury/",
+      "t": "49m",
+      "dt": "2026-12-20T07:10:47+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Tony Khan Addresses Report About AEW Signing Physical Media Distribution Deal With MVD Entertainment Group",
+      "p": "Tony Khan addresses the report. Wrestling DVD Network reported that All Elite Wrestling inked a physical media distribution deal with MVD Entertainment Group. That was brought up to AEW President...",
+      "link": "https://www.fightful.com/wrestling-news/tony-khan-addresses-report-about-aew-signing-physical-media-distribution-deal-with-mvd-entertainment-group/",
+      "t": "49m",
+      "dt": "2026-12-20T07:10:21+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Tony Khan: AEW Has A Great Future In Video Gaming",
+      "p": "Tony Khan speaks on the future of AEW video games. In June 2023, AEW released its console game Fight Forever. The game got mixed reviews and was criticized for being outdated upon its release....",
+      "link": "https://www.fightful.com/wrestling-news/tony-khan-aew-has-a-great-future-in-video-gaming/",
+      "t": "1h",
+      "dt": "2026-12-20T06:59:20+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Tony Khan Says Kyle Fletcher ‘Absolutely Got Hurt’ At AEW Worlds End, Thinks Fletcher Will Be Okay",
+      "p": "An update on Kyle Fletcher. The main event of the 2026 AEW Worlds End pay-per-view saw MJF and Kyle Fletcher meet in a Ladder match for the vacant AEW World Championship. MJF came out on top, and...",
+      "link": "https://www.fightful.com/wrestling-news/tony-khan-says-kyle-fletcher-absolutely-got-hurt-at-aew-worlds-end-thinks-fletcher-will-be-okay/",
+      "t": "1h",
+      "dt": "2026-12-20T06:58:36+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Tony Khan Says He’s Always Had SoFi Stadium Circled For AEW Stadium Show",
+      "p": "AEW is headed to SoFi Stadium on April 10 for AEW Revolution in what is being billed as their biggest show in US history. At the Revolution press scrum, Tony Khan was asked by Darryl Starks of...",
+      "link": "https://www.fightful.com/wrestling-news/tony-khan-says-hes-always-had-sofi-stadium-circled-for-aew-stadium-show/",
+      "t": "1h",
+      "dt": "2026-12-20T06:49:02+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "MJF Conquers Kyle Fletcher In Ladder Match, Wins Fourth AEW World Title At Worlds End",
+      "p": "MJF beat Kyle Fletcher in a ladder match to capture the vacant AEW World Championship at Worlds End.",
+      "link": "https://www.wrestlinginc.com/2351545/aew-worlds-end-2026-mjf-kyle-fletcher-ladder-match-world-title-fourth/",
+      "t": "2h",
+      "dt": "2026-12-20T05:50:08+00:00"
     },
     {
       "src": "POST Wrestling",
-      "h": "AEW Worlds End 2026 Review: MJF vs Fletcher (LIVE AFTER THE PPV)",
-      "p": "TONIGHT — John Pollock & Wai Ting review AEW Worlds End 2026 w/ MJF vs. Kyle Fletcher in a ladder match for the vacant AEW World Title, plus the Continental Classic semis & final. Live after the...",
-      "link": "https://www.postwrestling.com/2026/12/19/aew-worlds-end-2026-review-mjf-vs-fletcher-live-after-the-ppv/",
-      "t": "36m",
-      "dt": "2026-12-20T01:15:49+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Konosuke Takeshita Wins Casino Battle Royale, Earns AEW World Title Bout",
-      "p": "Konosuke Takeshita will be going for gold. During the AEW Worlds End Buy In, Takeshita won the Casino Battle Royale to earn an AEW World Title match at AEW New Year’s Smash on January 1. Takeshita...",
-      "link": "https://www.fightful.com/wrestling-news/konosuke-takeshita-aew-casino-battle-royale-worlds-end-buy-in/",
-      "t": "38m",
-      "dt": "2026-12-20T01:13:57+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Andrade El Idolo vs. Kyle Fletcher Was Discussed At One Point For AEW Worlds End",
-      "p": "Andrade El Idolo versus Kyle Fletcher was discussed for Worlds End. Ahead of the 2026 AEW Worlds End pay-per-view, Fightful Select pushed out a report that noted Andrade El Idolo versus Kyle...",
-      "link": "https://www.fightful.com/wrestling-news/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end/",
-      "t": "1h",
-      "dt": "2026-12-20T00:50:07+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Ilja Dragunov Retains AEW National Title At AEW Worlds End Buy In",
-      "p": "Ilja Dragunov puts his violence on display. Ilja Dragunov retained the AEW National Title at the AEW Worlds End Buy In, defeating Hechicero. The finish saw Dragunov block the Conjuro, turning it...",
-      "link": "https://www.fightful.com/wrestling-news/ilja-dragunov-retains-aew-national-title-at-aew-worlds-end-buy-in/",
-      "t": "1h",
-      "dt": "2026-12-20T00:30:23+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Details On WWE Interest In Dralistico",
-      "p": "Details on the potential future of Dralistico. Fightful Select reports, “Dralistico’s AEW contract did expire this past week. WWE was expected to show interest, and his name was one of a few...",
-      "link": "https://www.fightful.com/wrestling-news/details-on-wwe-interest-in-dralistico/",
-      "t": "1h",
-      "dt": "2026-12-20T00:25:36+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Worlds End results: Barnett’s live review of Kyle Fletcher vs. MJF in a ladder match for the vacant AEW World Championship, Young Bucks vs. MCMG for the AEW Tag Titles, Continental Classic semifinals and final",
-      "p": "By Jake Barnett, ProWrestling.net Co-Senior... The post AEW Worlds End results: Barnett’s live review of Kyle Fletcher vs. MJF in a ladder match for the vacant AEW World Championship, Young Bucks...",
-      "link": "https://prowrestling.net/site/2026/12/19/aew-worlds-end-results-barnetts-live-review-of-kyle-fletcher-vs-mjf-in-a-ladder-match-for-the-vacant-aew-world-championship-young-bucks-vs-mcmg-for-the-aew-tag-titles-continental-classic-semifi/",
+      "h": "AEW Worlds End 2026 Review: MJF vs Kyle Fletcher",
+      "p": "John Pollock & Wai Ting review AEW Worlds End 2026 w/ MJF vs. Kyle Fletcher in a ladder match for the vacant AEW World Title, plus the Continental Classic semis & final. The post AEW Worlds End...",
+      "link": "https://www.postwrestling.com/2026/12/20/aew-worlds-end-2026-review-mjf-vs-fletcher-live-after-the-ppv/",
       "t": "2h",
-      "dt": "2026-12-19T23:50:49+00:00"
+      "dt": "2026-12-20T05:45:49+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "AEW Worlds End live results: MJF vs. Kyle Fletcher, Continental Classic finals",
-      "p": "AEW Worlds End 2026 takes place tonight at the Target Center in Minneapolis, Minnesota. The AEW World Championship, vacated by Will Ospreay earlier this month, will be on the line in a ladder...",
-      "link": "https://www.f4wonline.com/news/aew/aew-results/aew-worlds-end-live-results-mjf-vs-kyle-fletcher-continental-classic-finals/",
-      "t": "3h",
-      "dt": "2026-12-19T22:45:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Místico pulls out of event in Mexico on day of AEW Worlds End",
-      "p": "A lucha libre event scheduled for Saturday, December 19, in Emiliano Zapata, Morelos, Mexico, has been canceled after Místico withdrew from the event. Místico had been scheduled to team with Neón...",
-      "link": "https://www.f4wonline.com/news/aew/mistico-pulls-out-event-mexico-aew-worlds-end/",
-      "t": "4h",
-      "dt": "2026-12-19T21:37:23+00:00"
+      "h": "MJF wins fourth World title at AEW Worlds End 2026, first title defense set for New Year’s Smash Dynamite",
+      "p": "For the fourth time in his young career, MJF can call himself AEW World Champion. MJF survived a ladder match with Kyle Fletcher at AEW Worlds End to regain the title he last held in the summer...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-fourth-world-title-win-aew-world-end-2026/",
+      "t": "2h",
+      "dt": "2026-12-20T05:44:56+00:00"
     }
   ]
 }

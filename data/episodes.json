@@ -1,15 +1,33 @@
 {
-  "updated": "2026-12-12T07:39:02.138271+00:00",
-  "count": 260,
+  "updated": "2026-12-21T05:27:07.673219+00:00",
+  "count": 261,
   "latest_embeds": {
-    "apple_track_id": 1000807055968,
-    "apple_slug": "rip-punch",
-    "apple_title": "RIP Punch",
-    "apple_release": "2026-12-11T23:41:00Z",
-    "spotify_episode_id": "6h2u9tp9pfEvE5qpzx1r2g",
-    "spotify_title": "RIP Punch"
+    "apple_track_id": 1000808582503,
+    "apple_slug": "devils-day-in-minneapolis",
+    "apple_title": "Devil's Day in Minneapolis",
+    "apple_release": "2026-12-20T23:30:00Z",
+    "spotify_episode_id": "1XhabHLLwFm0oq7BPkHu8n",
+    "spotify_title": "Devil's Day in Minneapolis"
   },
   "episodes": [
+    {
+      "num": 261,
+      "title": "Devil's Day in Minneapolis",
+      "date": "Dec 20, 2026",
+      "date_iso": "2026-12-20T23:30:00+00:00",
+      "len": "1h 07m",
+      "blurb": "Episode 261 of the AEW-some Pod is up. Diana Prince (The Last Drive-In with Joe Bob Briggs, Halloween Ends), Johnny Taylor (The Hard Times, Stand-Up! Records, Tubi), and Gringo Fantastico (Troma’s Disasterpiece Theater) head to Minneapolis for Worlds End. MJF wins a ladder match he could barely climb, with referees...",
+      "blurb_full": "Episode 261 of the AEW-some Pod is up. Diana Prince (The Last Drive-In with Joe Bob Briggs, Halloween Ends), Johnny Taylor (The Hard Times, Stand-Up! Records, Tubi), and Gringo Fantastico (Troma’s Disasterpiece Theater) head to Minneapolis for Worlds End. MJF wins a ladder match he could barely climb, with referees holding the ladder and a remote control for backup, and becomes a four time champion. Moxley wins the Continental Classic twice in a row and gives a promo that made the building feel like a pep rally. The Brawling Birds take a tour of the arena bar and the men’s room on the way to the Women’s Tag Titles, Mercedes Moné survives Starlight Kid, and Takeshita • • • • • • • • wins a battle royale and gets jumped by Wardlow for his trouble. We also send our best to Swerve, Sabin and Fletcher. Rate, review, and subscribe, or MJF raises your thermostat to the rafters with a remote and breaks the controller. This episode is presented by Kalshi, the prediction market for sports, news and more. Try Kalshi today! Trade $25, get $25 when you sign up with code BLEAV at https:// kalshi.com/r/BLEAV",
+      "audio": "https://pdrl.fm/747638/pscrb.fm/rss/p/mgln.ai/e/1385/injector.simplecastaudio.com/69a332b7-e422-4daa-9df1-e77881cf2ba1/episodes/c082abde-74c5-4765-9c90-b0a609153a00/audio/128/default.mp3?aid=rss_feed&amp;awCollectionId=69a332b7-e422-4daa-9df1-e77881cf2ba1&amp;awEpisodeId=c082abde-74c5-4765-9c90-b0a609153a00&amp;feed=nroyEyaj",
+      "link": "https://bleav.com/shows/the-aew-some-pod/episodes/devils-day-in-minneapolis/",
+      "guid": "1f0797a8-69d2-4649-8384-658a5bcfefb0",
+      "image": "",
+      "simplecast_id": "c082abde-74c5-4765-9c90-b0a609153a00",
+      "apple_track_id": 1000808582503,
+      "apple_slug": "devils-day-in-minneapolis",
+      "spotify_episode_id": "1XhabHLLwFm0oq7BPkHu8n",
+      "slug": "devils-day-in-minneapolis"
+    },
     {
       "num": 260,
       "title": "RIP Punch",
@@ -25,7 +43,6 @@
       "simplecast_id": "98a5f816-c403-457a-a90f-018c8bd7a88a",
       "apple_track_id": 1000807055968,
       "apple_slug": "rip-punch",
-      "spotify_episode_id": "6h2u9tp9pfEvE5qpzx1r2g",
       "slug": "rip-punch"
     },
     {
@@ -3407,8 +3424,6 @@
       "guid": "ab25214b-759c-4f11-8f5a-5cf95da83138",
       "image": "https://image.simplecastcdn.com/images/69a332/69a332b7-e422-4daa-9df1-e77881cf2ba1/1ac0e5fb-26c6-4a16-941c-b0519171b536/3000x3000/5aabcb8eeea6f388547e78f194bed4fc.jpg?aid=rss_feed",
       "simplecast_id": "1ac0e5fb-26c6-4a16-941c-b0519171b536",
-      "apple_track_id": 1000638715540,
-      "apple_slug": "episode-59-recapping-dynamite-for-december-13",
       "slug": "episode-59-recapping-dynamite-for-december-13"
     },
     {

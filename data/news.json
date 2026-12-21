@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T05:27:16.205316+00:00",
+  "updated": "2026-12-21T15:00:03.716149+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (5 AEW items)",
+    "Fightful": "ok (0 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
-    "PWTorch": "ok (6 AEW items)",
+    "PWTorch": "FAILED (HTTP Error 403: Forbidden)",
     "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (6 AEW items)",
@@ -12,75 +12,51 @@
   },
   "items": [
     {
-      "src": "PWTorch",
-      "h": "FREE PODCAST 12/20 – WKPWP AEW Dynamite Post-Show – 5 Yrs Ago: Sting & Darby & CM Punk vs. FTR & MJF, Adam Cole, Bryan Danielson, Hangman Page, Kyle O’Reilly’s debut, Fairplay as on-site correspondent (138 min.)",
-      "p": "SHOW SUMMARY: In this week’s 5 Yrs Ago Flashback episode of the Wade Keller Pro Wrestling Post-show (12-22-2021), PWTorch assistant editor Zack Heydorn and PWTorch contributor Joel Dehnel from...",
-      "link": "https://www.pwtorch.com/site/2026/12/20/free-podcast-12-20-wkpwp-aew-dynamite-post-show-5-yrs-ago-sting-darby-cm-punk-vs-ftr-mjf-adam-cole-bryan-danielson-hangman-page-kyle-oreillys-debut-fairplay-as-on/",
-      "t": "26m",
-      "dt": "2026-12-21T05:00:25+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Tony Khan Says AEW Revolution Is Already AEW’s Biggest Gate Ever In America Based On Presale Advance Orders Only",
-      "p": "Tony Khan comments on AEW Revolution gate. Next year’s Revolution pay-per-view takes place at SoFi Stadium on April 10. During the media call for Worlds End, Tony Khan said that Revolution was...",
-      "link": "https://www.fightful.com/wrestling-news/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only/",
+      "src": "Wrestling Inc",
+      "h": "Tony Khan Explains Venue Choice For AEW Revolution 2027",
+      "p": "AEW CEO Tony Khan has discussed his decision to take Revolution to SoFi Stadium in 2027, explaining how the venue has always been at the top of his list.",
+      "link": "https://www.wrestlinginc.com/2351847/tony-khan-explains-venue-choice-aew-revolution-2027-sofi/",
       "t": "1h",
-      "dt": "2026-12-21T04:03:44+00:00"
+      "dt": "2026-12-21T14:00:00+00:00"
     },
     {
-      "src": "Fightful",
-      "h": "WWE, AEW, TNA, NJPW Wrestler Injury Report List: Expected Returns, Inactives | Fightful",
-      "p": "Fightful.com will keep a running injury report and inactive list and update each accordingly. You can also see our updated contract expiration list at this link. WWE RAW Asuka: Inactive; last...",
-      "link": "https://www.fightful.com/wrestling-news/wwe-impact-njpw-roh-injury-report-expected-returns-more/",
-      "t": "1h",
-      "dt": "2026-12-21T04:03:00+00:00"
+      "src": "Wrestling Observer",
+      "h": "MJF makes surprise NJPW appearance ahead of Wrestle Kingdom 21",
+      "p": "The new AEW World Champion was in Tokyo on Monday for a surprise NJPW appearance ahead of Wrestle Kingdom 21. Less than 48 hours after winning the AEW World title at Worlds End, MJF showed up at...",
+      "link": "https://www.f4wonline.com/news/new-japan/mjf-makes-surprise-njpw-appearance-ahead-of-wrestle-kingdom-21/",
+      "t": "3h",
+      "dt": "2026-12-21T11:20:56+00:00"
     },
     {
-      "src": "PWTorch",
-      "h": "FREE PODCAST 12/20 – WKPWP Flagship from 10 Yrs Ago: Keller & Powell talk Young Bucks WWE potential after signing with ROH, New Day’s legacy, WWE Hall of Fame 2017 candidates, Goldberg-WWE in 2003, Cena on SNL, more (170 min.)",
-      "p": "SHOW SUMMARY: In this week’s Flagship Flashback episode of the Wade Keller Pro Wrestling Podcast from ten years ago (12-14-2016), PWTorch editor Wade Keller and Jason Powell of ProWrestling.net....",
-      "link": "https://www.pwtorch.com/site/2026/12/20/free-podcast-12-20-wkpwp-flagship-from-10-yrs-ago-keller-powell-talk-young-bucks-wwe-potential-after-signing-with-roh-new-days-legacy-wwe-hall-of-fame-2017-candidates-goldberg-wwe-in/",
-      "t": "1h",
-      "dt": "2026-12-21T04:00:41+00:00"
+      "src": "Wrestling Observer",
+      "h": "AEW star shares injury update",
+      "p": "AEW’s Leila Grey shared an update on her injury and post surgery recovery. Grey took to social media to discuss her rehabilitation progress after the surgeries. The injury required surgery, with...",
+      "link": "https://www.f4wonline.com/news/aew/aew-star-shares-injury-update/",
+      "t": "3h",
+      "dt": "2026-12-21T11:17:46+00:00"
     },
     {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/20 – Can They Coexist: Adam Kidd & Josh White run down an exhaustive week of wrestling including the Cena Classic and Worlds End reactions (145 min.)",
-      "p": "SHOW SUMMARY: In the current events PWTorch VIP podcast “Can They Coexist,” Adam Kidd and Josh White take a look at the week that was in professional wrestling. Josh and Adam discussed some news...",
-      "link": "https://www.pwtorch.com/site/2026/12/20/vip-podcast-12-20-can-they-coexist-adam-kidd-josh-white-run-down-an-exhaustive-week-of-wrestling-including-the-cena-classic-and-worlds-end-reactions-145-min/",
-      "t": "1h",
-      "dt": "2026-12-21T03:43:42+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Leila Grey Reveals She Underwent Second Surgery In September",
-      "p": "In December 2025, Grey revealed she suffered a torn ACL during her December 6 AEW Collision match against Mercedes Mone. She underwent surgery on her ACL and meniscus in March, saying she didn’t...",
-      "link": "https://www.fightful.com/wrestling-news/leila-grey-reveals-she-underwent-second-surgery-in-september/",
-      "t": "2h",
-      "dt": "2026-12-21T02:56:33+00:00"
+      "src": "Wrestling Observer",
+      "h": "B&V: A spectacular World’s End, a dangerously great ladder match, and the brilliance of Jon Moxley",
+      "p": "The Bryan & Vinny Show is back and we’ve got a late start due to a giant winter storm fucking everything up and causing Vinny to have to do the show from home which also got all fucked up, but in...",
+      "link": "https://www.f4wonline.com/podcasts/bryan-and-vinny-show/bv-a-spectacular-worlds-end-a-dangerously-great-ladder-match-and-the-brilliance-of-jon-moxley/",
+      "t": "9h",
+      "dt": "2026-12-21T05:39:24+00:00"
     },
     {
       "src": "Wrestling Observer",
       "h": "Report: Original plans for MJF’s AEW World title win",
       "p": "MJF was reportedly set to regain the AEW World Championship earlier this year. According to a new report from Fightful Select, the original plan called for MJF to return to television this fall...",
       "link": "https://www.f4wonline.com/news/report-original-plans-for-mjfs-aew-world-title-win/",
-      "t": "3h",
+      "t": "12h",
       "dt": "2026-12-21T02:23:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Details On AEW World Title Plans",
-      "p": "Details on AEW World Title plans. At AEW Worlds End, MJF defeated Kyle Fletcher for the vacant AEW World Championship and became a four-time champion. Fightful Select reports, “AEW had largely...",
-      "link": "https://www.fightful.com/wrestling-news/details-on-aew-world-title-plans/",
-      "t": "3h",
-      "dt": "2026-12-21T02:17:44+00:00"
     },
     {
       "src": "Wrestling Observer",
       "h": "Daily Update: Injury updates & media scrum notes from AEW Worlds End 2026",
       "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Sunday Update — Both of our weekend shows...",
       "link": "https://www.f4wonline.com/news/daily-updates/daily-update-injury-updates-media-scrum-notes-from-aew-worlds-end-2026/",
-      "t": "4h",
+      "t": "13h",
       "dt": "2026-12-21T01:17:46+00:00"
     },
     {
@@ -88,24 +64,48 @@
       "h": "Bryan Alvarez & Dave Meltzer express concern over AEW Worlds End 2026 main event",
       "p": "Bryan Alvarez and Dave Meltzer have expressed concern over the dangerous nature of AEW Worlds End’s main event. On Wrestling Observer Radio, the two discussed MJF and Kyle Fletcher’s ladder match...",
       "link": "https://www.f4wonline.com/news/bryan-alvarez-dave-meltzer-express-concern-over-aew-worlds-end-2026-main-event/",
-      "t": "4h",
+      "t": "14h",
       "dt": "2026-12-21T00:39:21+00:00"
     },
     {
-      "src": "Fightful",
-      "h": "wXw 26th Anniversary Results (12/19)",
-      "p": "wXw held its wXw 26th Anniversary event on December 19 from Turbinenhalle 2 in Oberhaussen, Germany. The event aired on MyAEW. Full results are below. wXw 26th Anniversary Results (12/19) Drilla...",
-      "link": "https://www.fightful.com/wrestling-news/wxw-26th-anniversary-results-12-19/",
-      "t": "5h",
-      "dt": "2026-12-21T00:21:11+00:00"
+      "src": "Wrestling Inc",
+      "h": "Kris Statlander & Harley Cameron Respond To Recent Deaths Of WWE & AEW Stars",
+      "p": "AEW's Wrathlander discuss the difficult year AEW, and wrestling in general, has had.",
+      "link": "https://www.wrestlinginc.com/2351754/kris-statlander-harley-cameron-deaths-wwe-aew-pac-butcher-bronson-reed/",
+      "t": "16h",
+      "dt": "2026-12-20T22:32:45+00:00"
     },
     {
-      "src": "Wrestling Observer",
-      "h": "WOL Sunday: New bosses look the same as the old bosses, a persecution complex & more AEW Worlds End thoughts",
-      "p": "It’s the Sunday Wrestling Observer Live with contributing editor Josh Nason, ad-free and up early. AEW Worlds End is in the books and Josh processes just what we saw in the five+ hour broadcast....",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wrestling-observer-live-jon-moxley-aew-worlds-end-2026-review/",
-      "t": "6h",
-      "dt": "2026-12-20T22:37:31+00:00"
+      "src": "Wrestling Inc",
+      "h": "Tony Khan Reflects On Late AEW Star Benjamin Satterley, AKA Pac",
+      "p": "AEW President Tony Khan remembers the late Benjamin \"Pac\" Satterley, whom he considered a great friend and in-ring performer.",
+      "link": "https://www.wrestlinginc.com/2350539/aew-tony-khan-benjamin-satterley-pac-death/",
+      "t": "17h",
+      "dt": "2026-12-20T22:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Tony Khan On Length Of AEW PPVs: 'Survivor Series Was Longer Than All In'",
+      "p": "AEW President Tony Khan addresses the mixed feelings surrounding the company's pay-per-view runtimes.",
+      "link": "https://www.wrestlinginc.com/2351740/tony-khan-length-aew-ppvs-survivor-series-longer-all-in/",
+      "t": "17h",
+      "dt": "2026-12-20T21:59:17+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW Worlds End 2026: Biggest Winners & Losers",
+      "p": "The last AEW PPV winners and losers of 2026.",
+      "link": "https://www.wrestlinginc.com/2351731/aew-worlds-end-2026-biggest-winners-losers-opinion-review/",
+      "t": "17h",
+      "dt": "2026-12-20T21:36:53+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "WWE's Big Cass Reflects On Working With Chris Jericho In AEW",
+      "p": "WWE's Big Cass positively reflects on his time working with Chris Jericho in AEW, and says Jericho's body of work is among the best in wrestling history",
+      "link": "https://www.wrestlinginc.com/2349779/wwe-big-cass-working-chris-jericho-aew/",
+      "t": "18h",
+      "dt": "2026-12-20T21:00:00+00:00"
     }
   ]
 }

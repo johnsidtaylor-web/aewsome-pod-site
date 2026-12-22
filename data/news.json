@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:52:59.351966+00:00",
+  "updated": "2026-12-22T11:28:26.691198+00:00",
   "count": 12,
   "sources": {
     "Fightful": "ok (3 AEW items)",
@@ -13,10 +13,42 @@
   "items": [
     {
       "src": "Wrestling Observer",
+      "h": "WOR: AEW Revolution ticket sales, MJF in New Japan, Will Ospreay’s Tokyo Dome status",
+      "p": "Wrestling Observer Radio with Bryan Alvarez and Dave Meltzer is back with tons to talk about including the official on-sale rally for AEW Revolution at SoFi Stadium, the first announced ticket...",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-aew-revolution-ticket-sales-mjf-in-new-japan-will-ospreays-tokyo-dome-status/",
+      "t": "3h",
+      "dt": "2026-12-22T08:03:50+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Kyle Fletcher discusses concerns watching Skye Blue wrestle hardcore matches",
+      "p": "Kyle Fletcher is in agreement with partner Skye Blue regarding the dangerous AEW spots. While Fletcher recently explained why he takes dangerous neck bumps in AEW, he has now expressed his...",
+      "link": "https://www.f4wonline.com/news/aew/kyle-fletcher-discusses-concerns-watching-skye-blue-wrestle-hardcore-matches/",
+      "t": "5h",
+      "dt": "2026-12-22T06:15:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF gets shoutout from Pat McAfee, new AEW World Champion responds",
+      "p": "Even though he has been associated with a different company, Pat McAfee gave a shoutout to new AEW World Champion MJF during his ESPN/YouTube show on Monday. During their broadcast from Kansas...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-pat-mcafee-show-shoutout-aew-worlds-end/",
+      "t": "6h",
+      "dt": "2026-12-22T04:30:31+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Mike Bailey calls AEW match with Kevin Knight the best of his career",
+      "p": "Just a few days before AEW Worlds End, Mike Bailey and Kevin Knight clashed in a time-limit draw on AEW Collision in the Continental Classic Gold League Match. While the match finished in a...",
+      "link": "https://www.f4wonline.com/news/aew/mike-bailey-calls-aew-match-with-kevin-knight-the-best-of-his-career/",
+      "t": "7h",
+      "dt": "2026-12-22T04:25:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
       "h": "Darby Allin announced for Andy Williams memorial show",
       "p": "Darby Allin is set to take part in a show honoring the life of Andy “The Butcher” Williams. The organizers of Andy Williams Forever announced that the AEW star will appear at the March 12, 2027...",
       "link": "https://www.f4wonline.com/news/aew/darby-allin-announced-for-andy-williams-memorial-show/",
-      "t": "0m",
+      "t": "7h",
       "dt": "2026-12-22T03:52:04+00:00"
     },
     {
@@ -24,7 +56,7 @@
       "h": "AEW Revolution distributed ticket estimate after public on-sale kicks off",
       "p": "Ticket sales are officially off and running following Monday’s official public on-sale launching for this April’s AEW Revolution from SoFi Stadium in Los Angeles, California. On Monday night,...",
       "link": "https://www.f4wonline.com/news/aew/aew-revolution-2026-ticket-sales-after-first-day/",
-      "t": "1m",
+      "t": "7h",
       "dt": "2026-12-22T03:51:14+00:00"
     },
     {
@@ -32,23 +64,15 @@
       "h": "Report: 12,100+ Tickets Currently Distributed For AEW Revolution 2027",
       "p": "An update on AEW Revolution ticket sales. WrestleTix took to social media on Monday, December 21 to reveal their first ticket count for AEW Revolution in April 2027. With a current setup of...",
       "link": "https://www.fightful.com/wrestling-news/report-12100-tickets-currently-distributed-for-aew-revolution-2027/",
-      "t": "39m",
+      "t": "8h",
       "dt": "2026-12-22T03:13:01+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Bryan Alvarez talks injuries following AEW Worlds End 2026",
-      "p": "Bryan Alvarez has provided injury updates following AEW Worlds End. On Monday’s Wrestling Observer Live, Alvarez expressed concern over the number of risky moves performed on Saturday’s...",
-      "link": "https://www.f4wonline.com/news/bryan-alvarez-talks-injuries-following-aew-worlds-end-2026/",
-      "t": "47m",
-      "dt": "2026-12-22T03:05:50+00:00"
     },
     {
       "src": "POST Wrestling",
       "h": "First ticket estimate for AEW Revolution at SoFi Stadium",
       "p": "The first ticket estimate for AEW Revolution has been released as the promotion prepares for its biggest U.S. event in its history. The post First ticket estimate for AEW Revolution at SoFi...",
       "link": "https://www.postwrestling.com/2026/12/21/first-ticket-estimate-for-aew-revolution-at-sofi-stadium/",
-      "t": "1h",
+      "t": "8h",
       "dt": "2026-12-22T02:30:00+00:00"
     },
     {
@@ -56,7 +80,7 @@
       "h": "MJF To Appear On 12/23 AEW Dynamite Holiday Bash",
       "p": "MJF is coming to Chicago. All Elite Wrestling announced that new AEW World Champion Maxwell Jacbo Friedman will be live on Wednesday’s AEW Dynamite Holiday Bash. “The One True Champion” became the...",
       "link": "https://www.fightful.com/wrestling-news/mjf-to-appear-on-12-23-aew-dynamite-holiday-bash/",
-      "t": "1h",
+      "t": "9h",
       "dt": "2026-12-22T02:25:42+00:00"
     },
     {
@@ -64,23 +88,15 @@
       "h": "WWE, AEW, TNA, NJPW Wrestler Injury Report List: Expected Returns, Inactives | Fightful",
       "p": "Fightful.com will keep a running injury report and inactive list and update each accordingly. You can also see our updated contract expiration list at this link. WWE RAW Asuka: Inactive; last...",
       "link": "https://www.fightful.com/wrestling-news/wwe-impact-njpw-roh-injury-report-expected-returns-more/",
-      "t": "2h",
+      "t": "9h",
       "dt": "2026-12-22T01:51:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Daily Update: More on Jeffery Kavanaugh’s passing, Leon Slater, AEW Revolution rally",
-      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Monday Update — Bryan and I will be up...",
-      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-more-on-jeffery-kavanaughs-passing-leon-slater-aew-revolution-rally/",
-      "t": "2h",
-      "dt": "2026-12-22T01:21:44+00:00"
     },
     {
       "src": "ProWrestling.net",
       "h": "Powell’s AEW Worlds End Hit List: An in-person perspective on MJF winning the AEW World Championship, Jon Moxley winning another Continental Classic tournament",
       "p": "By Jason Powell, ProWrestling.net Editor... The post Powell’s AEW Worlds End Hit List: An in-person perspective on MJF winning the AEW World Championship, Jon Moxley winning another Continental...",
       "link": "https://prowrestling.net/site/2026/12/21/powells-aew-worlds-end-hit-list-an-in-person-perspective-on-mjf-winning-the-aew-world-championship-jon-moxley-winning-another-continental-classic-tournament/",
-      "t": "5h",
+      "t": "13h",
       "dt": "2026-12-21T22:14:40+00:00"
     },
     {
@@ -88,24 +104,8 @@
       "h": "12/21 PW Boom Podcast With Jason Powell (Episode 439): AEW Worlds End with Jonny Fairplay",
       "p": "By Jason Powell, ProWrestling.net Editor... The post 12/21 PW Boom Podcast With Jason Powell (Episode 439): AEW Worlds End with Jonny Fairplay appeared first on Pro Wrestling Dot Net.",
       "link": "https://prowrestling.net/site/2026/12/21/12-21-pw-boom-podcast-with-jason-powell-episode-439-aew-worlds-end-with-jonny-fairplay/",
-      "t": "6h",
+      "t": "14h",
       "dt": "2026-12-21T21:16:53+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "Speedball Mike Bailey says they will focus on AEW and not take independent dates Revolution weekend, will live vicariously through their wife Veda Scott commentating multiple events that weekend",
-      "p": "Speedball Mike Bailey said they have to stop themselves from taking independent dates during AEW Revolution weekend in Los Angeles in April. AEW is supporting several independent promotions...",
-      "link": "https://www.pwtorch.com/site/2026/12/21/speedball-mike-bailey-said-they-will-focus-on-aew-and-not-take-independent-dates-revolution-weekend-will-live-vicariously-through-their-wife-veda-scott-commentating-multiple-events-that-weekend/",
-      "t": "6h",
-      "dt": "2026-12-21T21:12:46+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Dynamite preview: First match announced for Wednesday’s Holiday Bash",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite preview: First match announced for Wednesday’s Holiday Bash appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/21/aew-dynamite-preview-first-match-announced-for-wednesdays-holiday-bash/",
-      "t": "6h",
-      "dt": "2026-12-21T21:11:21+00:00"
     }
   ]
 }

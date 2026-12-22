@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T19:15:10.133627+00:00",
+  "updated": "2026-12-22T23:51:00.109433+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (5 AEW items)",
+    "Fightful": "ok (3 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (4 AEW items)",
@@ -12,11 +12,67 @@
   },
   "items": [
     {
+      "src": "Fightful",
+      "h": "Blake Monroe Feels Some People Do Blood For Attention With No Story Behind It",
+      "p": "Blake Monroe has not been afraid to bring out her evil side over the year, famously facing Toni Storm in the Hollywood Ending and battling the likes of Tatum Paxley in a casket match and Giulia in...",
+      "link": "https://www.fightful.com/wrestling-news/blake-monroe-feels-some-people-do-blood-for-attention-with-no-story-behind-it/",
+      "t": "17m",
+      "dt": "2026-12-22T23:33:21+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Daily Update: The Miz, Anthony Bowens, Adam Cole & Samoa Joe",
+      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Tuesday Update WWE AEW/Other Wrestling",
+      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-the-miz-anthony-bowens-adam-cole-samoa-joe/",
+      "t": "33m",
+      "dt": "2026-12-22T23:17:11+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Dave Meltzer Speculates On Leon Slater's Future Ahead Of Reported TNA Exit",
+      "p": "Dave Meltzer speculates on Leon Slater's future ahead of a reported his reported TNA exit, with Meltzer saying WWE, and maybe AEW, are the likely landing spots",
+      "link": "https://www.wrestlinginc.com/2354869/tna-wwe-aew-leon-slater-dave-meltzer-speculates-future-exit/",
+      "t": "56m",
+      "dt": "2026-12-22T22:54:36+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF expresses interest in two possible NJPW opponents",
+      "p": "In addition to Ryohei Oiwa, AEW World Champion MJF has a couple of NJPW names in mind that he’d be interested in facing. MJF is set to make his official NJPW debut on January 4, bringing the AEW...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-expresses-interest-in-two-possible-njpw-opponents/",
+      "t": "1h",
+      "dt": "2026-12-22T22:14:47+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Blake Monroe On Being Compared To Tiffany Stratton: People Online Have A Low IQ",
+      "p": "Since her time in AEW, Blake Monroe has drawn comparisons to Tiffany Stratton because they are both blonde. Now aligned on WWE SmackDown, the comparisons haven’t fully stopped, but people are...",
+      "link": "https://www.fightful.com/wrestling-news/blake-monroe-on-being-compared-to-tiffany-stratton-people-online-have-a-low-iq/",
+      "t": "1h",
+      "dt": "2026-12-22T21:54:13+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "POST NEWS: Will Ospreay pulled from Wrestle Kingdom, Bayley’s contract nearing end & IYO SKY vacates title",
+      "p": "John Kleinchester recaps the news, including Henare replacing Will Ospreay at Wrestle Kingdom, Bayley's contract, and IYO SKY vacates belt. Available for Double Double & Espresso members at...",
+      "link": "https://www.postwrestling.com/2026/12/22/post-news-will-ospreay-pulled-from-wrestle-kingdom-bayleys-contract-nearing-end-iyo-sky-vacates-title/",
+      "t": "2h",
+      "dt": "2026-12-22T21:27:42+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "WOL: AEW Revolution ticket sales, backstage reaction, Will Ospreay off the Tokyo Dome",
+      "p": "Wrestling Observer Live with Bryan Alvarez and Filthy Tom Lawlor is back and we have a ton to talk about including all the details on AEW’s rally yesterday and first-day ticket sales for AEW...",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-aew-revolution-ticket-sales-backstage-reaction-will-ospreay-off-the-tokyo-dome/",
+      "t": "2h",
+      "dt": "2026-12-22T21:03:53+00:00"
+    },
+    {
       "src": "Wrestling Inc",
       "h": "Dave Meltzer Assesses First Day Of Ticket Sales For AEW Revolution 2027",
       "p": "Dave Meltzer assesses the first day of ticket sales for AEW Revolution 2027, believing that the gate number is good but the overall sales are disappointing",
       "link": "https://www.wrestlinginc.com/2354420/aew-revolution-2027-dave-meltzer-assesses-first-day-ticket-sales/",
-      "t": "23m",
+      "t": "4h",
       "dt": "2026-12-22T18:51:57+00:00"
     },
     {
@@ -24,7 +80,7 @@
       "h": "NJPW Wrestle Kingdom 21 To Air On MyAEW PPV",
       "p": "NJPW Wrestle Kingdom 21 is coming to MyAEW. MyAEW announced that Wrestle Kingdom 21 will air as a standalone pay-per-view on January 4. The event will cost $39.99. Fans can purchase the event...",
       "link": "https://www.fightful.com/wrestling-news/njpw-wrestle-kingdom-21-to-air-on-myaew-ppv/",
-      "t": "23m",
+      "t": "4h",
       "dt": "2026-12-22T18:51:42+00:00"
     },
     {
@@ -32,7 +88,7 @@
       "h": "AEW RISING AND FADING STARS: Is it time to reconsider Moxley as the centerpiece babyface? Are the Young Bucks introducing more ring psychology? Did the MJF vs. Fletcher ladder match deliver?",
       "p": "Welcome everyone! The Worlds End edition of my column starts like a broken record. I wrote it last week, said it on the Dynamite post-show, and will say it again. Jon Moxley is a star. [...]",
       "link": "https://www.pwtorch.com/site/2026/12/22/aew-rising-and-fading-stars-is-it-time-to-reconsider-moxley-as-the-centerpiece-babyface-are-the-young-bucks-introducing-more-ring-psychology-did-the-mjf-vs-fletcher-ladder-match-deliver/",
-      "t": "27m",
+      "t": "5h",
       "dt": "2026-12-22T18:47:50+00:00"
     },
     {
@@ -40,72 +96,16 @@
       "h": "Will Ospreay apologizes for having to miss NJPW Wrestle Kingdom 21",
       "p": "Will Ospreay is apologizing to everyone who was hoping to see him compete at NJPW Wrestle Kingdom 21. Though he was determined to get cleared in time, that clock has run out and Ospreay is now...",
       "link": "https://www.f4wonline.com/news/aew/will-ospreay-apologizes-for-having-to-miss-njpw-wrestle-kingdom-21/",
-      "t": "33m",
+      "t": "5h",
       "dt": "2026-12-22T18:41:55+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Samoa Joe Reveals 2026 Gaming Yearbook, Praises Games Like ‘Grand Theft Auto VI’, ‘Pragmata’, ‘Hades II’, & More",
-      "p": "Samoa Joe has kept his love for gaming alive in 2026. Despite spending most of his year filming ‘Twisted Metal’ and wrestling for AEW, Joe still found time to play some great games. Speaking to...",
-      "link": "https://www.fightful.com/wrestling-news/samoa-joe-reveals-2026-gaming-yearbook-praises-games-like-grand-theft-auto-vi-pragmata-hades-ii-more/",
-      "t": "42m",
-      "dt": "2026-12-22T18:32:48+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "GCW Highest In The Room 5 Results (12/19)",
-      "p": "Game Changer Wrestling held its GCW Highest In The Room 5 event on December 19 from the Ukrainian Cultural Center in Los Angeles, California. The event aired on MyAEW. Full results are below....",
-      "link": "https://www.fightful.com/wrestling-news/gcw-highest-in-the-room-5-results-12-19/",
-      "t": "54m",
-      "dt": "2026-12-22T18:20:42+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Speedball Mike Bailey Believes Their Continental Classic Match With Kevin Knight Is The Best Match Of Their Career",
-      "p": "Speedball Mike Bailey believes their Continental Classic match with Kevin Knight is the best match of their career so far. Bailey and Knight would meet in the final bout of the Continental Classic...",
-      "link": "https://www.fightful.com/wrestling-news/speedball-mike-bailey-believes-their-continental-classic-match-with-kevin-knight-is-the-best-match-of-their-career/",
-      "t": "1h",
-      "dt": "2026-12-22T18:01:55+00:00"
     },
     {
       "src": "POST Wrestling",
       "h": "Will Ospreay taking “baby steps” towards getting cleared: “We’re getting better”",
       "p": "Will Ospreay commented on his recovery when he appeared on Speedball Mike Bailey's vlog while backstage at AEW Dynamite. The post Will Ospreay taking “baby steps” towards getting cleared: “We’re...",
       "link": "https://www.postwrestling.com/2026/12/22/will-ospreay-taking-baby-steps-towards-getting-cleared-were-getting-better/",
-      "t": "1h",
+      "t": "5h",
       "dt": "2026-12-22T18:01:49+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Will Ospreay Officially Removed From NJPW Wrestle Kingdom 21 Amid Injury",
-      "p": "New Japan Pro Wrestling announces that AEW's Will Ospreay has been officially removed from Wrestle Kingdom 21 due to injury, with Henare taking his place",
-      "link": "https://www.wrestlinginc.com/2354262/aew-njpw-wrestle-kingdom-21-will-ospreay-officially-removed-injury/",
-      "t": "1h",
-      "dt": "2026-12-22T17:39:44+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "NJPW Wrestle Kingdom 21 to be available as MyAEW pay-per-view",
-      "p": "Update — The price of NJPW Wrestle Kingdom 21 on MyAEW is $39.99 (compared to $9.99 for a one-month NJPW World subscription). ********** NJPW and AEW are teaming up to offer fans an additional way...",
-      "link": "https://www.f4wonline.com/news/new-japan/njpw-wrestle-kingdom-21-to-be-available-as-myaew-pay-per-view/",
-      "t": "1h",
-      "dt": "2026-12-22T17:36:28+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Will Ospreay Provides An Update On Trying To Get Cleared: Baby Steps, We’re Getting Better",
-      "p": "Will Ospreay has provided an update during Speedball Mike Bailey’s vlog on trying to get cleared, noting that he’s getting better. Over the course of the past few weeks, a lot has gone down...",
-      "link": "https://www.fightful.com/wrestling-news/will-ospreay-provides-an-update-on-trying-to-get-cleared-baby-steps-were-getting-better/",
-      "t": "1h",
-      "dt": "2026-12-22T17:16:34+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Mistico to main event Christmas Day CMLL Funcion Especial de Navidad",
-      "p": "Mistico will be in the main event of this year’s Christmas Day CMLL Funcion Especial de Navidad, which takes place on December 25 from Arena Mexico in Mexico City, Distrito Federal. The CMLL/AEW...",
-      "link": "https://www.f4wonline.com/news/mexico/mistico-main-event-christmas-day-cmll-funcion-especial-de-navidad/",
-      "t": "2h",
-      "dt": "2026-12-22T16:52:58+00:00"
     }
   ]
 }

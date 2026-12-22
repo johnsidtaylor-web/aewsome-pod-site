@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-22T11:28:26.691198+00:00",
+  "updated": "2026-12-22T19:15:10.133627+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (3 AEW items)",
+    "Fightful": "ok (5 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (6 AEW items)",
+    "POST Wrestling": "ok (4 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (6 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Wrestling Observer",
-      "h": "WOR: AEW Revolution ticket sales, MJF in New Japan, Will Ospreay’s Tokyo Dome status",
-      "p": "Wrestling Observer Radio with Bryan Alvarez and Dave Meltzer is back with tons to talk about including the official on-sale rally for AEW Revolution at SoFi Stadium, the first announced ticket...",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-aew-revolution-ticket-sales-mjf-in-new-japan-will-ospreays-tokyo-dome-status/",
-      "t": "3h",
-      "dt": "2026-12-22T08:03:50+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Kyle Fletcher discusses concerns watching Skye Blue wrestle hardcore matches",
-      "p": "Kyle Fletcher is in agreement with partner Skye Blue regarding the dangerous AEW spots. While Fletcher recently explained why he takes dangerous neck bumps in AEW, he has now expressed his...",
-      "link": "https://www.f4wonline.com/news/aew/kyle-fletcher-discusses-concerns-watching-skye-blue-wrestle-hardcore-matches/",
-      "t": "5h",
-      "dt": "2026-12-22T06:15:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF gets shoutout from Pat McAfee, new AEW World Champion responds",
-      "p": "Even though he has been associated with a different company, Pat McAfee gave a shoutout to new AEW World Champion MJF during his ESPN/YouTube show on Monday. During their broadcast from Kansas...",
-      "link": "https://www.f4wonline.com/news/aew/mjf-pat-mcafee-show-shoutout-aew-worlds-end/",
-      "t": "6h",
-      "dt": "2026-12-22T04:30:31+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Mike Bailey calls AEW match with Kevin Knight the best of his career",
-      "p": "Just a few days before AEW Worlds End, Mike Bailey and Kevin Knight clashed in a time-limit draw on AEW Collision in the Continental Classic Gold League Match. While the match finished in a...",
-      "link": "https://www.f4wonline.com/news/aew/mike-bailey-calls-aew-match-with-kevin-knight-the-best-of-his-career/",
-      "t": "7h",
-      "dt": "2026-12-22T04:25:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Darby Allin announced for Andy Williams memorial show",
-      "p": "Darby Allin is set to take part in a show honoring the life of Andy “The Butcher” Williams. The organizers of Andy Williams Forever announced that the AEW star will appear at the March 12, 2027...",
-      "link": "https://www.f4wonline.com/news/aew/darby-allin-announced-for-andy-williams-memorial-show/",
-      "t": "7h",
-      "dt": "2026-12-22T03:52:04+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Revolution distributed ticket estimate after public on-sale kicks off",
-      "p": "Ticket sales are officially off and running following Monday’s official public on-sale launching for this April’s AEW Revolution from SoFi Stadium in Los Angeles, California. On Monday night,...",
-      "link": "https://www.f4wonline.com/news/aew/aew-revolution-2026-ticket-sales-after-first-day/",
-      "t": "7h",
-      "dt": "2026-12-22T03:51:14+00:00"
+      "src": "Wrestling Inc",
+      "h": "Dave Meltzer Assesses First Day Of Ticket Sales For AEW Revolution 2027",
+      "p": "Dave Meltzer assesses the first day of ticket sales for AEW Revolution 2027, believing that the gate number is good but the overall sales are disappointing",
+      "link": "https://www.wrestlinginc.com/2354420/aew-revolution-2027-dave-meltzer-assesses-first-day-ticket-sales/",
+      "t": "23m",
+      "dt": "2026-12-22T18:51:57+00:00"
     },
     {
       "src": "Fightful",
-      "h": "Report: 12,100+ Tickets Currently Distributed For AEW Revolution 2027",
-      "p": "An update on AEW Revolution ticket sales. WrestleTix took to social media on Monday, December 21 to reveal their first ticket count for AEW Revolution in April 2027. With a current setup of...",
-      "link": "https://www.fightful.com/wrestling-news/report-12100-tickets-currently-distributed-for-aew-revolution-2027/",
-      "t": "8h",
-      "dt": "2026-12-22T03:13:01+00:00"
+      "h": "NJPW Wrestle Kingdom 21 To Air On MyAEW PPV",
+      "p": "NJPW Wrestle Kingdom 21 is coming to MyAEW. MyAEW announced that Wrestle Kingdom 21 will air as a standalone pay-per-view on January 4. The event will cost $39.99. Fans can purchase the event...",
+      "link": "https://www.fightful.com/wrestling-news/njpw-wrestle-kingdom-21-to-air-on-myaew-ppv/",
+      "t": "23m",
+      "dt": "2026-12-22T18:51:42+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "AEW RISING AND FADING STARS: Is it time to reconsider Moxley as the centerpiece babyface? Are the Young Bucks introducing more ring psychology? Did the MJF vs. Fletcher ladder match deliver?",
+      "p": "Welcome everyone! The Worlds End edition of my column starts like a broken record. I wrote it last week, said it on the Dynamite post-show, and will say it again. Jon Moxley is a star. [...]",
+      "link": "https://www.pwtorch.com/site/2026/12/22/aew-rising-and-fading-stars-is-it-time-to-reconsider-moxley-as-the-centerpiece-babyface-are-the-young-bucks-introducing-more-ring-psychology-did-the-mjf-vs-fletcher-ladder-match-deliver/",
+      "t": "27m",
+      "dt": "2026-12-22T18:47:50+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Will Ospreay apologizes for having to miss NJPW Wrestle Kingdom 21",
+      "p": "Will Ospreay is apologizing to everyone who was hoping to see him compete at NJPW Wrestle Kingdom 21. Though he was determined to get cleared in time, that clock has run out and Ospreay is now...",
+      "link": "https://www.f4wonline.com/news/aew/will-ospreay-apologizes-for-having-to-miss-njpw-wrestle-kingdom-21/",
+      "t": "33m",
+      "dt": "2026-12-22T18:41:55+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Samoa Joe Reveals 2026 Gaming Yearbook, Praises Games Like ‘Grand Theft Auto VI’, ‘Pragmata’, ‘Hades II’, & More",
+      "p": "Samoa Joe has kept his love for gaming alive in 2026. Despite spending most of his year filming ‘Twisted Metal’ and wrestling for AEW, Joe still found time to play some great games. Speaking to...",
+      "link": "https://www.fightful.com/wrestling-news/samoa-joe-reveals-2026-gaming-yearbook-praises-games-like-grand-theft-auto-vi-pragmata-hades-ii-more/",
+      "t": "42m",
+      "dt": "2026-12-22T18:32:48+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "GCW Highest In The Room 5 Results (12/19)",
+      "p": "Game Changer Wrestling held its GCW Highest In The Room 5 event on December 19 from the Ukrainian Cultural Center in Los Angeles, California. The event aired on MyAEW. Full results are below....",
+      "link": "https://www.fightful.com/wrestling-news/gcw-highest-in-the-room-5-results-12-19/",
+      "t": "54m",
+      "dt": "2026-12-22T18:20:42+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Speedball Mike Bailey Believes Their Continental Classic Match With Kevin Knight Is The Best Match Of Their Career",
+      "p": "Speedball Mike Bailey believes their Continental Classic match with Kevin Knight is the best match of their career so far. Bailey and Knight would meet in the final bout of the Continental Classic...",
+      "link": "https://www.fightful.com/wrestling-news/speedball-mike-bailey-believes-their-continental-classic-match-with-kevin-knight-is-the-best-match-of-their-career/",
+      "t": "1h",
+      "dt": "2026-12-22T18:01:55+00:00"
     },
     {
       "src": "POST Wrestling",
-      "h": "First ticket estimate for AEW Revolution at SoFi Stadium",
-      "p": "The first ticket estimate for AEW Revolution has been released as the promotion prepares for its biggest U.S. event in its history. The post First ticket estimate for AEW Revolution at SoFi...",
-      "link": "https://www.postwrestling.com/2026/12/21/first-ticket-estimate-for-aew-revolution-at-sofi-stadium/",
-      "t": "8h",
-      "dt": "2026-12-22T02:30:00+00:00"
+      "h": "Will Ospreay taking “baby steps” towards getting cleared: “We’re getting better”",
+      "p": "Will Ospreay commented on his recovery when he appeared on Speedball Mike Bailey's vlog while backstage at AEW Dynamite. The post Will Ospreay taking “baby steps” towards getting cleared: “We’re...",
+      "link": "https://www.postwrestling.com/2026/12/22/will-ospreay-taking-baby-steps-towards-getting-cleared-were-getting-better/",
+      "t": "1h",
+      "dt": "2026-12-22T18:01:49+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Will Ospreay Officially Removed From NJPW Wrestle Kingdom 21 Amid Injury",
+      "p": "New Japan Pro Wrestling announces that AEW's Will Ospreay has been officially removed from Wrestle Kingdom 21 due to injury, with Henare taking his place",
+      "link": "https://www.wrestlinginc.com/2354262/aew-njpw-wrestle-kingdom-21-will-ospreay-officially-removed-injury/",
+      "t": "1h",
+      "dt": "2026-12-22T17:39:44+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "NJPW Wrestle Kingdom 21 to be available as MyAEW pay-per-view",
+      "p": "Update — The price of NJPW Wrestle Kingdom 21 on MyAEW is $39.99 (compared to $9.99 for a one-month NJPW World subscription). ********** NJPW and AEW are teaming up to offer fans an additional way...",
+      "link": "https://www.f4wonline.com/news/new-japan/njpw-wrestle-kingdom-21-to-be-available-as-myaew-pay-per-view/",
+      "t": "1h",
+      "dt": "2026-12-22T17:36:28+00:00"
     },
     {
       "src": "Fightful",
-      "h": "MJF To Appear On 12/23 AEW Dynamite Holiday Bash",
-      "p": "MJF is coming to Chicago. All Elite Wrestling announced that new AEW World Champion Maxwell Jacbo Friedman will be live on Wednesday’s AEW Dynamite Holiday Bash. “The One True Champion” became the...",
-      "link": "https://www.fightful.com/wrestling-news/mjf-to-appear-on-12-23-aew-dynamite-holiday-bash/",
-      "t": "9h",
-      "dt": "2026-12-22T02:25:42+00:00"
+      "h": "Will Ospreay Provides An Update On Trying To Get Cleared: Baby Steps, We’re Getting Better",
+      "p": "Will Ospreay has provided an update during Speedball Mike Bailey’s vlog on trying to get cleared, noting that he’s getting better. Over the course of the past few weeks, a lot has gone down...",
+      "link": "https://www.fightful.com/wrestling-news/will-ospreay-provides-an-update-on-trying-to-get-cleared-baby-steps-were-getting-better/",
+      "t": "1h",
+      "dt": "2026-12-22T17:16:34+00:00"
     },
     {
-      "src": "Fightful",
-      "h": "WWE, AEW, TNA, NJPW Wrestler Injury Report List: Expected Returns, Inactives | Fightful",
-      "p": "Fightful.com will keep a running injury report and inactive list and update each accordingly. You can also see our updated contract expiration list at this link. WWE RAW Asuka: Inactive; last...",
-      "link": "https://www.fightful.com/wrestling-news/wwe-impact-njpw-roh-injury-report-expected-returns-more/",
-      "t": "9h",
-      "dt": "2026-12-22T01:51:00+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "Powell’s AEW Worlds End Hit List: An in-person perspective on MJF winning the AEW World Championship, Jon Moxley winning another Continental Classic tournament",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post Powell’s AEW Worlds End Hit List: An in-person perspective on MJF winning the AEW World Championship, Jon Moxley winning another Continental...",
-      "link": "https://prowrestling.net/site/2026/12/21/powells-aew-worlds-end-hit-list-an-in-person-perspective-on-mjf-winning-the-aew-world-championship-jon-moxley-winning-another-continental-classic-tournament/",
-      "t": "13h",
-      "dt": "2026-12-21T22:14:40+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "12/21 PW Boom Podcast With Jason Powell (Episode 439): AEW Worlds End with Jonny Fairplay",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post 12/21 PW Boom Podcast With Jason Powell (Episode 439): AEW Worlds End with Jonny Fairplay appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/21/12-21-pw-boom-podcast-with-jason-powell-episode-439-aew-worlds-end-with-jonny-fairplay/",
-      "t": "14h",
-      "dt": "2026-12-21T21:16:53+00:00"
+      "src": "Wrestling Observer",
+      "h": "Mistico to main event Christmas Day CMLL Funcion Especial de Navidad",
+      "p": "Mistico will be in the main event of this year’s Christmas Day CMLL Funcion Especial de Navidad, which takes place on December 25 from Arena Mexico in Mexico City, Distrito Federal. The CMLL/AEW...",
+      "link": "https://www.f4wonline.com/news/mexico/mistico-main-event-christmas-day-cmll-funcion-especial-de-navidad/",
+      "t": "2h",
+      "dt": "2026-12-22T16:52:58+00:00"
     }
   ]
 }

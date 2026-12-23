@@ -1,22 +1,78 @@
 {
-  "updated": "2026-12-23T05:53:05.117863+00:00",
+  "updated": "2026-12-23T13:38:38.496160+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (0 AEW items)",
+    "Fightful": "ok (2 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (5 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (6 AEW items)",
+    "Wrestling Inc": "ok (4 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
+    {
+      "src": "Fightful",
+      "h": "Tony Khan: It Would Be Putting It Mildly To Say SoFi Stadium Is One Of The Greatest Stadiums In All Of Sports",
+      "p": "Tony Khan has spoken about the upcoming AEW Revolution event, noting SoFi Stadium is one of the greatest stadiums in the world. In April of next year, AEW Revolution is to take place in Los...",
+      "link": "https://www.fightful.com/wrestling-news/tony-khan-it-would-be-putting-it-mildly-to-say-sofi-stadium-is-one-of-the-greatest-stadiums-in-all-of-sports/",
+      "t": "21m",
+      "dt": "2026-12-23T13:16:54+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "AEW Dynamite Holiday Bash, Collision taping (reports needed), WWE Evolve, WWE Main Event, last week’s Dynamite and Collision block grade, Great Muta, Jamie Noble, Mima Shimoda, Nanae Takahashi, Arik Cannon",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite Holiday Bash, Collision taping (reports needed), WWE Evolve, WWE Main Event, last week’s Dynamite and Collision block grade, Great...",
+      "link": "https://prowrestling.net/site/2026/12/23/aew-dynamite-holiday-bash-collision-taping-reports-needed-wwe-evolve-wwe-main-event-last-weeks-dynamite-and-collision-block-grade-great-muta-jamie-noble-mima-shimoda-nanae-takahashi-arik/",
+      "t": "38m",
+      "dt": "2026-12-23T13:00:21+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "AEW Dynamite Holiday Bash Preview, Start Time, How To Watch, Location (12/23)",
+      "p": "Viewing information and lineup for AEW Dynamite Holiday Bash on December 23, 2026. AEW Dynamite Holiday Bash (December 23, 2026) Venue: Wintrust Arena City: Chicago, IL Time: 8pm ET Channel: TBS,...",
+      "link": "https://www.fightful.com/wrestling-news/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23/",
+      "t": "38m",
+      "dt": "2026-12-23T13:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "STARDOM President talks sense of ‘crisis’ for wrestling in Japan",
+      "p": "STARDOM President Taro Okada recently discussed the company’s ongoing work overseas with the likes of AEW and CMLL, as well as his ‘worry’ about domestic Japanese wrestling. Okada recently spoke...",
+      "link": "https://www.f4wonline.com/news/japan/stardom-president-crisis-domestic-wrestling-japan/",
+      "t": "45m",
+      "dt": "2026-12-23T12:53:24+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Kaval/Low Ki gets released – WWE December 23 2010 | WON Flashback",
+      "p": "December 23 2010 was the date that Kaval, also known as Low Ki on the indies, was released from his contract with WWE. Kaval, the first ever ROH Champion, won the second season of NXT (when the...",
+      "link": "https://www.f4wonline.com/news/wwe/kaval-low-ki-released-wwe-december-23-2010-won-flashback/",
+      "t": "2h",
+      "dt": "2026-12-23T11:28:11+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Dynamite Start Time Tonight (12-23-2026)",
+      "p": "AEW Dynamite takes place tonight from the Wintrust Arena in Chicago, IL with a start time of 8pm Eastern, 7pm Central and 5pm Pacific. AEW Champion MJF will be appearing on the and speaking for...",
+      "link": "https://www.f4wonline.com/event-guides/aew-dynamite-start-time-tonight-12-23-2026/",
+      "t": "4h",
+      "dt": "2026-12-23T08:47:08+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Dynamite Preview: Confirmed matches and segments (12-23-2026)",
+      "p": "AEW Dynamite takes place tonight from the Wintrust Arena in Chicago, IL, and a couple of matches and segments have been confirmed for the broadcast. The company will also be taping this week’s...",
+      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-preview-confirmed-matches-segments-12-23-2026/",
+      "t": "4h",
+      "dt": "2026-12-23T08:41:21+00:00"
+    },
     {
       "src": "PWTorch",
       "h": "FREE PODCAST 12/22 – WKPWP Tuesday Flagship: Keller & Fann react to early AEW Revolution ticket sales, Ethan Page, Will Ospreay-WrestleKingdom, Bayley, The 946, Iyo Sky, more (118 min.)",
       "p": "SHOW SUMMARY: PWTorch editor Wade Keller presents the Tuesday Flagship edition of the Wade Keller Pro Wrestling Podcast with PWTorch analyst Rich Fann. They discuss AEW Revolution’s early ticket...",
       "link": "https://www.pwtorch.com/site/2026/12/22/free-podcast-12-22-wkpwp-tuesday-flagship-keller-fann-react-to-early-aew-revolution-ticket-sales-ethan-page-will-ospreay-wrestlekingdom-bayley-the-946-iyo-sky-more-118-min/",
-      "t": "1h",
+      "t": "9h",
       "dt": "2026-12-23T04:00:11+00:00"
     },
     {
@@ -24,7 +80,7 @@
       "h": "Samoa Joe discusses differences between working for AEW and WWE",
       "p": "A former WWE Superstar and a current member of the AEW roster, Samoa Joe has now opened up about the differences between working for both promotions. Speaking to D-Von Dudley on YouTube, Joe...",
       "link": "https://www.f4wonline.com/news/aew/samoa-joe-discusses-differences-between-working-for-aew-and-wwe/",
-      "t": "2h",
+      "t": "10h",
       "dt": "2026-12-23T03:21:46+00:00"
     },
     {
@@ -32,7 +88,7 @@
       "h": "Updated estimate of tickets distributed for AEW Revolution at SoFi Stadium",
       "p": "An updated estimate of tickets distributed for the AEW Revolution show has placed the show at over 16,000 tickets out for the April event. The post Updated estimate of tickets distributed for AEW...",
       "link": "https://www.postwrestling.com/2026/12/22/updated-estimate-for-tickets-distributed-for-aew-revolution-at-sofi-stadium/",
-      "t": "2h",
+      "t": "10h",
       "dt": "2026-12-23T03:09:52+00:00"
     },
     {
@@ -40,7 +96,7 @@
       "h": "December 22, 2026 Figure Four Weekly: AEW Revolution tickets go on sale, Worlds End review",
       "p": "Tickets went on sale to the general public Monday for AEW Revolution on April 10 at SoFi Stadium in Inglewood, CA, and Tony Khan announced at the on-sale rally that the show had already broken the...",
       "link": "https://www.f4wonline.com/newsletters/figure-four-weekly/december-22-2026-figure-four-weekly-aew-revolution-tickets-go-on-sale-worlds-end-review/",
-      "t": "4h",
+      "t": "12h",
       "dt": "2026-12-23T00:53:18+00:00"
     },
     {
@@ -48,64 +104,8 @@
       "h": "VIP PODCAST 12/22 – WKH – The News: AEW Revolution early ticket sales, John Cena Classic viewership, Ospreay off WrestleKingdom, wrong segment aired on Raw, Bayley’s future, more (21 min.)",
       "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller covers these topics: AEW Revolution early ticket sales and how to interpret them Will Ospreay off...",
       "link": "https://www.pwtorch.com/site/2026/12/22/vip-podcast-12-22-wkh-the-news-aew-revolution-early-ticket-sales-john-cena-classic-viewership-ospreay-off-wrestlekingdom-wrong-segment-aired-on-raw-bayleys-future-more-21-min/",
-      "t": "5h",
+      "t": "12h",
       "dt": "2026-12-23T00:48:46+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Daily Update: The Miz, Anthony Bowens, Adam Cole & Samoa Joe",
-      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Tuesday Update WWE AEW/Other Wrestling",
-      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-the-miz-anthony-bowens-adam-cole-samoa-joe/",
-      "t": "6h",
-      "dt": "2026-12-22T23:17:11+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Dave Meltzer Speculates On Leon Slater's Future Ahead Of Reported TNA Exit",
-      "p": "Dave Meltzer speculates on Leon Slater's future ahead of a reported his reported TNA exit, with Meltzer saying WWE, and maybe AEW, are the likely landing spots",
-      "link": "https://www.wrestlinginc.com/2354869/tna-wwe-aew-leon-slater-dave-meltzer-speculates-future-exit/",
-      "t": "6h",
-      "dt": "2026-12-22T22:54:36+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF expresses interest in two possible NJPW opponents",
-      "p": "In addition to Ryohei Oiwa, AEW World Champion MJF has a couple of NJPW names in mind that he’d be interested in facing. MJF is set to make his official NJPW debut on January 4, bringing the AEW...",
-      "link": "https://www.f4wonline.com/news/aew/mjf-expresses-interest-in-two-possible-njpw-opponents/",
-      "t": "7h",
-      "dt": "2026-12-22T22:14:47+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "POST NEWS: Will Ospreay pulled from Wrestle Kingdom, Bayley’s contract nearing end & IYO SKY vacates title",
-      "p": "John Kleinchester recaps the news, including Henare replacing Will Ospreay at Wrestle Kingdom, Bayley's contract, and IYO SKY vacates belt. Available for Double Double & Espresso members at...",
-      "link": "https://www.postwrestling.com/2026/12/22/post-news-will-ospreay-pulled-from-wrestle-kingdom-bayleys-contract-nearing-end-iyo-sky-vacates-title/",
-      "t": "8h",
-      "dt": "2026-12-22T21:27:42+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "WOL: AEW Revolution ticket sales, backstage reaction, Will Ospreay off the Tokyo Dome",
-      "p": "Wrestling Observer Live with Bryan Alvarez and Filthy Tom Lawlor is back and we have a ton to talk about including all the details on AEW’s rally yesterday and first-day ticket sales for AEW...",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-aew-revolution-ticket-sales-backstage-reaction-will-ospreay-off-the-tokyo-dome/",
-      "t": "8h",
-      "dt": "2026-12-22T21:03:53+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Dave Meltzer Assesses First Day Of Ticket Sales For AEW Revolution 2027",
-      "p": "Dave Meltzer assesses the first day of ticket sales for AEW Revolution 2027, believing that the gate number is good but the overall sales are disappointing",
-      "link": "https://www.wrestlinginc.com/2354420/aew-revolution-2027-dave-meltzer-assesses-first-day-ticket-sales/",
-      "t": "11h",
-      "dt": "2026-12-22T18:51:57+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "AEW RISING AND FADING STARS: Is it time to reconsider Moxley as the centerpiece babyface? Are the Young Bucks introducing more ring psychology? Did the MJF vs. Fletcher ladder match deliver?",
-      "p": "Welcome everyone! The Worlds End edition of my column starts like a broken record. I wrote it last week, said it on the Dynamite post-show, and will say it again. Jon Moxley is a star. [...]",
-      "link": "https://www.pwtorch.com/site/2026/12/22/aew-rising-and-fading-stars-is-it-time-to-reconsider-moxley-as-the-centerpiece-babyface-are-the-young-bucks-introducing-more-ring-psychology-did-the-mjf-vs-fletcher-ladder-match-deliver/",
-      "t": "11h",
-      "dt": "2026-12-22T18:47:50+00:00"
     }
   ]
 }

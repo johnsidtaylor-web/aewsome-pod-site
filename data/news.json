@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:09:29.360168+00:00",
+  "updated": "2026-12-24T13:43:42.416580+00:00",
   "count": 12,
   "sources": {
     "Fightful": "ok (6 AEW items)",
@@ -12,11 +12,67 @@
   },
   "items": [
     {
+      "src": "Wrestling Inc",
+      "h": "AEW's Kyle Fletcher Comments On Highly Physical Wrestling Style",
+      "p": "One of AEW's breakout stars of this year, Kyle Fletcher describes the origins of his highly physical wrestling style.",
+      "link": "https://www.wrestlinginc.com/2351710/aew-kyle-fletcher-comments-highly-physical-wrestling-style/",
+      "t": "13m",
+      "dt": "2026-12-24T13:30:00+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "AEW Collision Holiday Bash Spoilers (Taped On 12/23)",
+      "p": "AEW taped Collision Holiday Bash at the Wintrust Arena in Chicago, Illinois on Wednesday, December 23. The show was filmed after the living airing of Dynamite Holiday Bash. Fans can find full...",
+      "link": "https://www.fightful.com/wrestling-news/aew-collision-holiday-bash-spoilers-taped-on-12-23/",
+      "t": "27m",
+      "dt": "2026-12-24T13:15:56+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW’s Thekla opens up on hostile fan reactions and death threats during time in Japan",
+      "p": "Thekla recalled the criticism and death threats received during her time wrestling in Japan before joining AEW. Speaking on What Happened When with Tony Schiavone, Thekla compared wrestling in...",
+      "link": "https://www.f4wonline.com/news/aew/aews-thekla-opens-up-on-hostile-fan-reactions-and-death-threats-during-time-in-japan/",
+      "t": "34m",
+      "dt": "2026-12-24T13:09:14+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Mustafa Ali addresses AEW arrival: ‘I earned my spot’",
+      "p": "Mustafa Ali had a message following his surprise AEW debut on Dynamite. AEW shared a video on X featuring the newest member of the roster addressing everyone after his arrival. He reflected on his...",
+      "link": "https://www.f4wonline.com/news/aew/mustafa-ali-addresses-aew-arrival-i-earned-my-spot/",
+      "t": "2h",
+      "dt": "2026-12-24T11:09:36+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW Collision Holiday Bash Spoilers",
+      "p": "The following are full spoilers for this Saturday’s AEW Collision Holiday Bash from the Wintrust Arena in Chicago, Illinois. The Collision Holiday Bash episode was taped after the Dec. 23, 2026,...",
+      "link": "https://www.f4wonline.com/news/aew/aew-collision-holiday-bash-spoilers/",
+      "t": "6h",
+      "dt": "2026-12-24T07:29:34+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "FREE PODCAST 12/23 – WKPWP after Dynamite: Keller & Lansdell talk Mustafa Ali’s AEW potential, MJF-Sister dynamic, Revolution ticket prices, on-site report (130 min.)",
+      "p": "SHOW SUMMARY: PWTorch editor Wade Keller was joined by PWTorch’s Chris Lansdell to discuss AEW Dynamite including the fallout from AEW World’s End, Mustafa Ali’s surprise debut and what his upside...",
+      "link": "https://www.pwtorch.com/site/2026/12/24/free-podcast-12-23-wkpwp-after-dynamite-keller-lansdell-talk-mustafa-alis-aew-potential-mjf-sister-dynamic-revolution-ticket-prices-on-site-report-130-min/",
+      "t": "6h",
+      "dt": "2026-12-24T06:46:26+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "VIP PODCAST 12/23 – WKH – AEW Dynamite: Mustafa Ali debuts, MJF’s sister returns, Darby vs. Ricochet for TNT Title, Wardlow vs. Wayne vs. Takeshita, more (24 min.)",
+      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller reviews the Dec. 23 episode of AEW Dynamite start to finish including the return of MJF’s sister and hype for...",
+      "link": "https://www.pwtorch.com/site/2026/12/24/vip-podcast-12-23-wkh-aew-dynamite-mustafa-ali-debuts-mjfs-sister-returns-darby-vs-ricochet-for-tnt-title-wardlow-vs-wayne-vs-takeshita-more-24-min/",
+      "t": "7h",
+      "dt": "2026-12-24T06:32:30+00:00"
+    },
+    {
       "src": "ProWrestling.net",
       "h": "12/23 Powell’s AEW Dynamite audio review: Holiday Bash with Konosuke Takeshita vs. Wardlow vs. Nick Wayne in a three-way, Darby Allin vs. Ricochet for the TNT Title",
       "p": "By Jason Powell, ProWrestling.net Editor... The post 12/23 Powell’s AEW Dynamite audio review: Holiday Bash with Konosuke Takeshita vs. Wardlow vs. Nick Wayne in a three-way, Darby Allin vs....",
       "link": "https://prowrestling.net/site/2026/12/23/12-23-powells-aew-dynamite-audio-review-holiday-bash-with-konosuke-takeshita-vs-wardlow-vs-nick-wayne-in-a-three-way-darby-allin-vs-ricochet-for-the-tnt-title/",
-      "t": "10m",
+      "t": "7h",
       "dt": "2026-12-24T05:59:03+00:00"
     },
     {
@@ -24,7 +80,7 @@
       "h": "AEW’s Wardlow Scheduled For GCW Bloodsport Reborn",
       "p": "Wardlow set for Bloodsport. All Elite Wrestling’s Wardlow has been announced for Game Changer Wrestling’s Bloodsport Reborn. He is set for the February 28th show. “*BLOODSPORT UPDATE* Just Signed...",
       "link": "https://www.fightful.com/wrestling-news/aews-wardlow-scheduled-for-gcw-bloodsport-reborn/",
-      "t": "56m",
+      "t": "8h",
       "dt": "2026-12-24T05:13:07+00:00"
     },
     {
@@ -32,7 +88,7 @@
       "h": "Title Matches Announced For AEW Dynamite New Year's Smash",
       "p": "AEW will kick 2027 off with the New Year's Smash edition of \"AEW Dynamite\" that will feature some huge title matches.",
       "link": "https://www.wrestlinginc.com/2356087/aew-dynamite-new-years-smash-title-matches-announced/",
-      "t": "1h",
+      "t": "9h",
       "dt": "2026-12-24T04:32:19+00:00"
     },
     {
@@ -40,7 +96,7 @@
       "h": "AEW Dynamite Holiday Bash 12/23/2026: 3 Things We Hated & 3 Things We Loved",
       "p": "Coming hot off the heels of AEW Worlds End, the company presented a special Holiday Bash edition of \"Dynamite,\" marking the final episode of 2026.",
       "link": "https://www.wrestlinginc.com/2356086/aew-dynamite-holiday-bash-december-23-2026-hated-loved-opinion-review/",
-      "t": "1h",
+      "t": "9h",
       "dt": "2026-12-24T04:28:51+00:00"
     },
     {
@@ -48,64 +104,8 @@
       "h": "FREE PODCAST 12/23 – WKPWP Flagship from 5 Yrs Ago: Keller & Parks discuss whether AEW was underperforming after signing Punk & Danielson & Cole, TK’s reaction to criticism, Lesnar and Reigns futures (131 min.)",
       "p": "SHOW SUMMARY: In this week’s 5 Yrs Ago Flashback episode of the Wade Keller Pro Wrestling Podcast “Flagship” episode (12-21-2021), PWTorch editor Wade Keller was joined by co-host Greg Parks from...",
       "link": "https://www.pwtorch.com/site/2026/12/23/free-podcast-12-23-wkpwp-flagship-from-5-yrs-ago-keller-parks-discuss-whether-aew-was-underperforming-after-signing-punk-danielson-cole-tks-reaction-to-criticism-lesnar-and-reigns/",
-      "t": "2h",
+      "t": "9h",
       "dt": "2026-12-24T04:00:28+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Darby Allin vs. Kyle Fletcher & AEW title eliminator added to New Year’s Smash Dynamite",
-      "p": "AEW's first event of 2027 will feature three championship showdowns, it was confirmed on this week's epsiode of Dynamite. The post Darby Allin vs. Kyle Fletcher & AEW title eliminator added to New...",
-      "link": "https://www.postwrestling.com/2026/12/23/darby-allin-vs-kyle-fletcher-aew-title-eliminator-added-to-new-years-smash-dynamite/",
-      "t": "2h",
-      "dt": "2026-12-24T03:41:13+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Death Riders Trio Bout, The Conglomeration vs. The Dogs, More Set For AEW Collision Holiday Bash",
-      "p": "Here’s what’s on tap for AEW Collision Holiday Bash. First, in trios action, the Death Riders (Jon Moxley, Wheeler Yuta, & Claudio Castagnoli) will take on The Cut (Ace Austin & The Gunns). This...",
-      "link": "https://www.fightful.com/wrestling-news/death-riders-trio-bout-the-conglomeration-vs-the-dogs-more-set-for-aew-collision-holiday-bash/",
-      "t": "2h",
-      "dt": "2026-12-24T03:40:18+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW announces Grand Slam London to kick off pre-Revolution tour",
-      "p": "AEW will head to The O2 in London, England, this February for the first-ever Grand Slam London event. The show will take place on Wednesday, February 10 in London. It’s assumed it will take the...",
-      "link": "https://www.f4wonline.com/news/aew/aew-announces-grand-slam-london-2027/",
-      "t": "2h",
-      "dt": "2026-12-24T03:37:43+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Ilja Dragunov vs. Brody King, TNT Title Bout Set For AEW Dynamite New Year’s Smash",
-      "p": "Here’s what’s on tap for the first AEW Dynamite of 2027. First, Ilja Dragunov will put up the AEW National Championship against Brody King. The winner of the match will also become the number one...",
-      "link": "https://www.fightful.com/wrestling-news/ilja-dragunov-vs-brody-king-tnt-title-bout-set-for-aew-dynamite-new-years-smash/",
-      "t": "2h",
-      "dt": "2026-12-24T03:30:12+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "TNT & National title defenses part of AEW New Year’s Smash Dynamite additions",
-      "p": "What promises to be a hard-hitting first time ever match is official for next Friday’s special New Year’s Smash afternoon edition of AEW Dynamite. Following Ilja Dragunov’s successful National...",
-      "link": "https://www.f4wonline.com/news/aew/ilja-dragunov-vs-brody-king-updated-aew-dynamite-new-years-smash-card/",
-      "t": "2h",
-      "dt": "2026-12-24T03:27:14+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "AEW Adds Grand Slam Branding To London Taping On February 10",
-      "p": "AEW is bringing Grand Slam to London. On this week’s episode of AEW Dynamite, commentary took a moment to promote the upcoming event schedule for AEW. During this time, Excalibur revealed that the...",
-      "link": "https://www.fightful.com/wrestling-news/aew-adds-grand-slam-branding-to-london-taping-on-february-10/",
-      "t": "2h",
-      "dt": "2026-12-24T03:25:03+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "New Level appearance, Death Riders trios match part of AEW Collision Holiday Bash lineup",
-      "p": "Two thirds of the AEW Trios Champions will be on this Saturday’s Holiday Bash edition of AEW Collision. After confronting the Young Bucks at Worlds End and at the Revolution on-sale rally this...",
-      "link": "https://www.f4wonline.com/news/aew/new-level-appearance-death-riders-aew-collision-holiday-bash-lineup/",
-      "t": "2h",
-      "dt": "2026-12-24T03:24:54+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:55:42.790691+00:00",
+  "updated": "2026-12-24T00:14:48.904739+00:00",
   "count": 12,
   "sources": {
     "Fightful": "ok (4 AEW items)",
@@ -7,105 +7,105 @@
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (3 AEW items)",
+    "Wrestling Inc": "ok (5 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
     {
-      "src": "Wrestling Observer",
-      "h": "Report: Bayley ‘well aware’ a lucrative deal could await her if she leaves WWE",
-      "p": "According to a new report, Bayley has been on AEW’s radar for years and she is well aware that a “lucrative” deal would likely await her should she enter free agency upon the expiration of her WWE...",
-      "link": "https://www.f4wonline.com/news/bayley-lucrative-deal-could-await-her-if-she-leaves-wwe/",
-      "t": "1m",
-      "dt": "2026-12-23T19:53:33+00:00"
+      "src": "ProWrestling.net",
+      "h": "AEW Worlds End poll results for best match and the overall grade",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Worlds End poll results for best match and the overall grade appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/23/aew-worlds-end-poll-results-for-best-match-and-the-overall-grade/",
+      "t": "11m",
+      "dt": "2026-12-24T00:02:57+00:00"
     },
     {
       "src": "Fightful",
-      "h": "Details On Bayley-WWE-AEW",
-      "p": "More details on where things stand with Bayley. Fightful Select reports, “Bayley has been on AEW’s radar for years, and sources familiar with the situation tell @FightfulSelect that she’s well...",
-      "link": "https://www.fightful.com/wrestling-news/details-on-bayley-wwe-aew/",
-      "t": "14m",
-      "dt": "2026-12-23T19:40:33+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "POST NEWS: Centella dies in bus accident, Revolution tickets & GLEAT suspending operations",
-      "p": "John Pollock recaps the news, including the death of Centella in Mexico, an updated estimate for Revolution, and GLEAT suspending operations. Available for Double Double & Espresso members at...",
-      "link": "https://www.postwrestling.com/2026/12/23/post-news-centella-dies-in-bus-accident-revolution-tickets-gleat-suspending-operations/",
-      "t": "27m",
-      "dt": "2026-12-23T19:27:44+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Tony Khan Gives Update On AEW Dynamite Holiday Bash Card; Could Be Affected Due To Injuries And Flu",
-      "p": "Tony Khan gives fans an update on AEW Dynamite Holiday Bash. AEW is set to hold its latest episode of Dynamite on Wednesday, but only two things have been announced. New AEW World Champion MJF...",
-      "link": "https://www.fightful.com/wrestling-news/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu/",
-      "t": "32m",
-      "dt": "2026-12-23T19:22:54+00:00"
+      "h": "MJF: No Matter How High A Wrestler’s Standing Is In NJPW, If They’re Not In AEW, They’re At An Independent Level",
+      "p": "MJF continues to take aim at New Japan Pro-Wrestling. MJF will make his NJPW debut at Wrestle Kingdom 21 when he faces Ryohei Oiwa. “The One True Champion” will put the AEW World Title on the line...",
+      "link": "https://www.fightful.com/wrestling-news/mjf-no-matter-how-high-a-wrestlers-standing-is-in-njpw-if-theyre-not-in-aew-theyre-at-an-independent-level/",
+      "t": "1h",
+      "dt": "2026-12-23T23:01:46+00:00"
     },
     {
       "src": "Wrestling Inc",
-      "h": "Tony Khan Says Tonight's AEW Dynamite Will Need A New Card Due To Injuries, Illness",
-      "p": "Tony Khan reveals that tonight's AEW Dynamite episode will have a new card announced later today due to various injuries and illnesses afflicting AEW talent",
-      "link": "https://www.wrestlinginc.com/2355729/aew-dynamite-tony-khan-injuries-illness/",
-      "t": "42m",
-      "dt": "2026-12-23T19:13:37+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "12/23 Dot Net Weekly audio show: Barnett and Powell on Bayley’s WWE contract expiring soon, AEW Revolution ticket sales, Matt Hardy and Jeff Hardy re-signing with TNA",
-      "p": "By Jake Barnett (@jakebarnett) and... The post 12/23 Dot Net Weekly audio show: Barnett and Powell on Bayley’s WWE contract expiring soon, AEW Revolution ticket sales, Matt Hardy and Jeff Hardy...",
-      "link": "https://prowrestling.net/site/2026/12/23/12-23-dot-net-weekly-audio-show-barnett-and-powell-on-bayleys-wwe-contract-expiring-soon-aew-revolution-ticket-sales-matt-hardy-and-jeff-hardy-re-signing-with-tna/",
+      "h": "AEW Kicks Off Multi-Year Physical Media Distribution Agreement",
+      "p": "AEW is getting wrestling back into the physical media business, having agreed to a multi-year distribution agreement with MVD Entertainment Group",
+      "link": "https://www.wrestlinginc.com/2356012/aew-multi-year-physical-media-distribution-blu-ray-roh/",
       "t": "1h",
-      "dt": "2026-12-23T18:32:53+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "MJF ‘Pays Respect’ To Hiroshi Tanahashi",
-      "p": "MJF made a surprise appearance on the December 21 NJPW Road to Tokyo Dome event, attacking Ryohei Oiwa ahead of their Wrestle Kingdom 21 bout. After the attack, MJF went into the office of NJPW...",
-      "link": "https://www.fightful.com/wrestling-news/mjf-pays-respect-to-hiroshi-tanahashi/",
-      "t": "1h",
-      "dt": "2026-12-23T18:12:38+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "GCW was already planning to host The Collective in a different location before AEW announcement",
-      "p": "Game Changer Wrestling was already planning to host The Collective in 2027 before the announcement of AEW Revolution in Los Angeles. The post GCW was already planning to host The Collective in a...",
-      "link": "https://www.postwrestling.com/2026/12/23/gcw-was-already-planning-to-host-the-collective-in-a-different-location-before-aew-announcement/",
-      "t": "2h",
-      "dt": "2026-12-23T17:54:20+00:00"
+      "dt": "2026-12-23T22:53:45+00:00"
     },
     {
       "src": "Wrestling Observer",
-      "h": "AEW Dynamite Holiday Bash card affected by injuries, flu",
-      "p": "With injuries and the flu impacting AEW’s roster, the planned lineup for Dynamite Holiday Bash 2026 will have to undergo some changes. AEW is in Chicago tonight (December 23) with Wintrust Arena...",
-      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-holiday-bash-card-affected-by-injuries-flu/",
-      "t": "2h",
-      "dt": "2026-12-23T17:41:42+00:00"
+      "h": "Daily Update: WWE notes, NJPW Concurso, MJF",
+      "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Wednesday Update WWE Other Wrestling",
+      "link": "https://www.f4wonline.com/news/daily-updates/daily-update-wwe-notes-njpw-concurso-mjf/",
+      "t": "1h",
+      "dt": "2026-12-23T22:47:03+00:00"
     },
     {
-      "src": "ProWrestling.net",
-      "h": "Mike Bailey reveals whether he will take independent dates during AEW Revolution weekend",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post Mike Bailey reveals whether he will take independent dates during AEW Revolution weekend appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/23/mike-bailey-reveals-whether-he-will-take-independent-dates-during-aew-revolution-weekend/",
-      "t": "2h",
-      "dt": "2026-12-23T17:15:57+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF visits NJPW office, insults Hiroshi Tanahashi in pre-Wrestle Kingdom 21 angle",
-      "p": "AEW World Champion MJF stopped by NJPW’s office this week as part of the build to Wrestle Kingdom 21. On Monday, MJF made a surprise appearance in Japan as he attacked his Wrestle Kingdom opponent...",
-      "link": "https://www.f4wonline.com/news/new-japan/mjf-visits-njpw-office-insults-hiroshi-tanahashi-in-pre-wrestle-kingdom-21-angle/",
-      "t": "2h",
-      "dt": "2026-12-23T17:14:11+00:00"
+      "src": "PWTorch",
+      "h": "VIP PODCAST 12/23 – Alan4L’s ProWres Paradise – Christmas Party, Pt. 1: “What’s on the Telly?” Live from the Dr. Keith Christmas Mansion! 2019 AEW featuring infamous Dark Order angle, and Christmas Day 1995 WCW Prime on this special Days of Thunder invasion! (161 min.)",
+      "p": "SHOW SUMMARY: In our latest episode of Alan4L’s ProWres Paradise, PWTorch columnist Alan4L welcomes everyone to the 2026 ProWres Paradise Christmas Party, and is joined (invaded) by the Days of...",
+      "link": "https://www.pwtorch.com/site/2026/12/23/vip-podcast-12-23-alan4ls-prowres-paradise-christmas-party-pt-1-whats-on-the-telly-2019-aew-featuring-infamous-dark-order-angle-and-christmas-day-1995-wcw/",
+      "t": "1h",
+      "dt": "2026-12-23T22:38:41+00:00"
     },
     {
       "src": "Fightful",
-      "h": "Orange Cassidy Says He Tries To ‘Stay Away From The Insanity’ Of AEW",
-      "p": "Orange Cassidy speaks on the insanity of things that happen in All Elite Wrestling, noting that he tries to stay away from that sort of thing. Cassidy has been involved in many matches in All...",
-      "link": "https://www.fightful.com/wrestling-news/orange-cassidy-says-he-tries-to-stay-away-from-the-insanity-of-aew/",
+      "h": "MJF Says ‘Violent Night 2′ Producer High-Fived Him After Tables N’ Tacks Match With Mark Briscoe",
+      "p": "MJF had people talking on the set of ‘Violent Night 2’. In the back half of 2025, Friedman balanced the movie’s filming schedule with his wrestling commitments. In a new interview with Men’s...",
+      "link": "https://www.fightful.com/wrestling-news/mjf-says-violent-night-2-producer-high-fived-him-after-tables-n-tacks-match-with-mark-briscoe/",
+      "t": "1h",
+      "dt": "2026-12-23T22:21:12+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "ROH World Six-Man Tag Team title match to air on HonorClub this week",
+      "p": "Ring of Honor has announced the lineup for Thursday’s edition of its weekly show on HonorClub. The Lethal Twist (Jay Lethal, Blake Christian & Lee Johnson) will defend the ROH World Six-Man Tag...",
+      "link": "https://www.f4wonline.com/news/ring-of-honor/roh-world-six-man-tag-team-title-match-to-air-on-honorclub-this-week/",
       "t": "2h",
-      "dt": "2026-12-23T17:05:24+00:00"
+      "dt": "2026-12-23T22:09:31+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Backstage Report On AEW Interest In Bayley As WWE Contract Nears Expiration",
+      "p": "A new backstage report reveals that AEW has significant interest in bringing WWE's Bayley as her contract is reportedly set to expire imminently",
+      "link": "https://www.wrestlinginc.com/2355956/aew-wwe-bayley-backstage-report-interest-contract-nears-expiration/",
+      "t": "2h",
+      "dt": "2026-12-23T22:05:27+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Which AEW stars will break out in 2027? | Big Vinny V",
+      "p": "AEW came out of its Worlds End pay per view with familiar names holding its top men’s, tag team, and women’s championships. Are there any new stars on the roster ready to break out? Before we...",
+      "link": "https://www.f4wonline.com/opinion/which-aew-stars-will-break-out-in-2027/",
+      "t": "2h",
+      "dt": "2026-12-23T22:05:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW Dynamite Holiday Bash Results 12/23/26 W/ Live Updates",
+      "p": "This is Wrestling Inc.'s live blog for \"AEW Dynamite\" Holiday Bash on December 23, with a Three-Way Match between Wardlow, Nick Wayne, and Konosuke Takeshita!",
+      "link": "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results/",
+      "t": "2h",
+      "dt": "2026-12-23T22:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "MJF says AEW’s partnership with NJPW is too generous to New Japan",
+      "p": "In an in-character interview with Tokyo Sports, MJF said that if the working relationship between AEW and NJPW is unequal, it is NJPW that is getting the better end of the deal. In the second part...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-says-aew-partnership-with-njpw-is-too-generous-to-new-japan/",
+      "t": "2h",
+      "dt": "2026-12-23T21:23:45+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "WOL: Tragic bus crash in Mexico, Centella’s death, AEW SoFi ticket sales rebound",
+      "p": "Wrestling Observer Live with Bryan Alvarez and Filthy Tom Lawlor is back with tons to talk about including a tragic bus crash in Mexico and what we know and don’t know about a story with a lot of...",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-tragic-bus-crash-in-mexico-centellas-death-aew-sofi-ticket-sales-rebound/",
+      "t": "3h",
+      "dt": "2026-12-23T21:03:21+00:00"
     }
   ]
 }

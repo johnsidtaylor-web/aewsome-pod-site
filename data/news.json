@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-25T19:47:10.971236+00:00",
+  "updated": "2026-12-25T23:55:59.153781+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (2 AEW items)",
+    "Fightful": "ok (3 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -12,11 +12,27 @@
   },
   "items": [
     {
+      "src": "Fightful",
+      "h": "Watch: The Toni Storm Tapes | Episode 5: DEATH",
+      "p": "The fifth and final tape is labeled “DEATH”. 📼💋 Since March 18, 2026, no one has seen or heard from Toni Storm. Last Wednesday, a package arrived at AEW’s offices in Jacksonville, Florida. A brown...",
+      "link": "https://www.fightful.com/wrestling-news/watch-the-toni-storm-tapes-episode-5-death/",
+      "t": "4h",
+      "dt": "2026-12-25T19:55:04+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Report: TNA production team unaware Mustafa Ali was departing company",
+      "p": "There were apparently some people within TNA Wrestling who were unaware that Mustafa Ali would be departing the company. In his hometown of Chicago this Wednesday, Ali made his AEW debut at...",
+      "link": "https://www.f4wonline.com/news/report-tna-production-team-unaware-mustafa-ali-was-departing-company/",
+      "t": "4h",
+      "dt": "2026-12-25T19:52:19+00:00"
+    },
+    {
       "src": "Wrestling Observer",
       "h": "Blake Monroe wants to make WWE women’s wrestling must-see again",
       "p": "Blake Monroe recently opened up about the current state of women’s wrestling and hopes to spark another women’s revolution. Appearing on HUGE POP! with Donnie DaSilva and Jimmy Korderas, Monroe...",
       "link": "https://www.f4wonline.com/news/wwe/blake-monroe-wants-to-make-wwe-womens-wrestling-must-see-again/",
-      "t": "1h",
+      "t": "5h",
       "dt": "2026-12-25T18:07:00+00:00"
     },
     {
@@ -24,7 +40,7 @@
       "h": "AEW Collision taping spoilers: Hermanstyne’s in-person report on the taping for Saturday’s television show (spoilers)",
       "p": "By Marv Hermanstyne, ProWrestling.net Contributor... The post AEW Collision taping spoilers: Hermanstyne’s in-person report on the taping for Saturday’s television show (spoilers) appeared first...",
       "link": "https://prowrestling.net/site/2026/12/25/aew-collision-taping-spoilers-hermanstynes-in-person-report-on-the-taping-for-saturdays-television-show-spoilers/",
-      "t": "2h",
+      "t": "6h",
       "dt": "2026-12-25T17:22:51+00:00"
     },
     {
@@ -32,7 +48,7 @@
       "h": "Kyle Fletcher believes AEW forced WWE ‘into a corner’ with Revolution announcement",
       "p": "Kyle Fletcher believes AEW forced WWE into a corner by announcing Revolution 2027 for April 10 at SoFi Stadium before WWE officially announced the dates for WrestleMania 43. Speaking to KRON 4...",
       "link": "https://www.f4wonline.com/news/aew/kyle-fletcher-believes-aew-forced-wwe-into-a-corner-with-revolution-announcement/",
-      "t": "2h",
+      "t": "6h",
       "dt": "2026-12-25T17:20:00+00:00"
     },
     {
@@ -40,7 +56,7 @@
       "h": "AEW releases final episode of ‘The Toni Storm Tapes’",
       "p": "AEW has released the final episode of “The Toni Storm Tapes” — with still no answers about what happened to Storm or when she’ll be back on television. The five-part series premiered on AEW’s...",
       "link": "https://www.f4wonline.com/news/aew/aew-releases-final-episode-of-the-toni-storm-tapes/",
-      "t": "3h",
+      "t": "7h",
       "dt": "2026-12-25T16:31:32+00:00"
     },
     {
@@ -48,7 +64,7 @@
       "h": "Harley Cameron & Kris Statlander address criticism of AEW Blood & Guts",
       "p": "Former AEW Women’s Tag Team Champions Harley Cameron and Kris Statlander believe the AEW Blood & Guts matches haven’t gone too far with their violence. Speaking to Rick Ucchino of Sports...",
       "link": "https://www.f4wonline.com/news/aew/harley-cameron-kris-statlander-address-criticism-of-aew-blood-guts/",
-      "t": "3h",
+      "t": "7h",
       "dt": "2026-12-25T16:28:00+00:00"
     },
     {
@@ -56,7 +72,7 @@
       "h": "December 28, 2026 Observer Newsletter: AEW Revolution ticket sales, Worlds End review, GLEAT shutting down",
       "p": "Here’s a preview of what’s inside this week’s Wrestling Observer Newsletter. A subscription is needed to read the full stories. Top Stories AEW Revolution Tickets on Sale, Danielson Hints at...",
       "link": "https://www.f4wonline.com/newsletters/wrestling-observer-newsletter/december-28-2026-observer-newsletter-aew-revolution-ticket-sales-worlds-end-review-gleat-shutting-down/",
-      "t": "3h",
+      "t": "7h",
       "dt": "2026-12-25T16:00:00+00:00"
     },
     {
@@ -64,23 +80,15 @@
       "h": "ROH on HonorClub results (12/24): Jay Lethal, Blake Christian, and Lee Johnson vs. Johnny TV, Mason Madden, and Mansoor for the ROH Six-Man Tag Team Titles, Ace Austin vs. 1 Called Manders",
       "p": "By Jason Powell, ProWrestling.net Editor... The post ROH on HonorClub results (12/24): Jay Lethal, Blake Christian, and Lee Johnson vs. Johnny TV, Mason Madden, and Mansoor for the ROH Six-Man Tag...",
       "link": "https://prowrestling.net/site/2026/12/25/roh-on-honorclub-results-12-24-jay-lethal-blake-christian-and-lee-johnson-vs-johnny-tv-mason-madden-and-mansoor-for-the-roh-six-man-tag-team-titles-ace-austin-vs-1-called-manders/",
-      "t": "4h",
+      "t": "8h",
       "dt": "2026-12-25T15:45:20+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Kyle Fletcher recalls working warehouse job after NJPW plans were derailed",
-      "p": "A pro-wrestler’s life is not always gold and glitter. Current AEW star Kyle Fletcher recently opened up about working a warehouse job when his NJPW plans were derailed. Speaking on Sactown Sports...",
-      "link": "https://www.f4wonline.com/news/aew/kyle-fletcher-recalls-working-warehouse-job-after-njpw-plans-were-derailed/",
-      "t": "4h",
-      "dt": "2026-12-25T15:10:00+00:00"
     },
     {
       "src": "Wrestling Inc",
       "h": "AEW's MVP Details Issues With Court Bauer And MLW",
       "p": "According to MVP, he and MLW's Court Bauer had a falling out over the way Bauer was handling talent contracts.",
       "link": "https://www.wrestlinginc.com/2352587/aew-mvp-details-issues-court-bauer-mlw/",
-      "t": "6h",
+      "t": "10h",
       "dt": "2026-12-25T13:30:00+00:00"
     },
     {
@@ -88,7 +96,7 @@
       "h": "Tyler Breeze Makes ROH Debut",
       "p": "Tyler Breeze made his Ring of Honor debut on the December 24 episode of ROH TV. Breeze appeared in a vignette, first with his back towards the camera, and then turning around to reveal himself....",
       "link": "https://www.fightful.com/wrestling-news/tyler-breeze-makes-roh-debut/",
-      "t": "17h",
+      "t": "21h",
       "dt": "2026-12-25T02:39:16+00:00"
     },
     {
@@ -96,16 +104,8 @@
       "h": "ROH TV Results (12/24): ROH Six-Man Title Bout Headlines",
       "p": "Ring of Honor aired the latest episode of ROH TV on December 24. The event aired on HonorClub. Full results are below. ROH TV Results (12/24) Ace Austin def. 1 Called Manders The Von Erichs...",
       "link": "https://www.fightful.com/wrestling-news/roh-tv-results-12-24-roh-six-man-title-bout-headlines/",
-      "t": "17h",
+      "t": "21h",
       "dt": "2026-12-25T02:33:23+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Kofi Explains Why The Deathmatch Stipulation Was Necessary For The New Level",
-      "p": "AEW star Kofi explains why The New Level's venture into the deathmatch stipulation was a necessary one.",
-      "link": "https://www.wrestlinginc.com/2356504/aew-kofi-new-level-deathmatch-needed/",
-      "t": "18h",
-      "dt": "2026-12-25T01:33:17+00:00"
     }
   ]
 }

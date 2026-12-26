@@ -1,22 +1,46 @@
 {
-  "updated": "2026-12-26T18:01:27.903277+00:00",
+  "updated": "2026-12-26T21:43:35.883486+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (5 AEW items)",
+    "Fightful": "ok (1 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (5 AEW items)",
+    "Wrestling Inc": "ok (6 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
+    {
+      "src": "PWTorch",
+      "h": "FREE PODCAST 12/26 – PWTorch Dailycast – All Elite Conversation Club with Dehnel & Kanner: Joel’s in-person perspective of Worlds End, Revolution ticket sales, injury updates, more (98 min.)",
+      "p": "SHOW SUMMARY: In this week’s episode of All Elite Conversation Club, PWTorch contributors Joel Dehnel and Gregg Kanner discuss Joel’s in-person perspective of Worlds End from Target Center,...",
+      "link": "https://www.pwtorch.com/site/2026/12/26/free-podcast-12-26-pwtorch-dailycast-all-elite-conversation-club-with-dehnel-kanner-joels-in-person-perspective-of-worlds-end-revolution-ticket-sales-injury-updates-more-9/",
+      "t": "5m",
+      "dt": "2026-12-26T21:38:15+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "New Level Share Excitement For AEW Revolution 2027",
+      "p": "New Level appeared at AEW's Revolution Rally on December 21 and share their excitement for Revolution 2027 as well as being part of the AEW roster.",
+      "link": "https://www.wrestlinginc.com/2354477/new-level-share-excitement-aew-revolution-2027/",
+      "t": "1h",
+      "dt": "2026-12-26T20:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Jeff Jarrett Questions Logic Of WWE Survivor Series 2026 Pacing, Rock Appearance",
+      "p": "The former multi-time Intercontinental Champion has some questions about WWE's most recent Big Four event.",
+      "link": "https://www.wrestlinginc.com/2355782/aew-jeff-jarrett-logic-wwe-survivor-series-2026-pacing-rock-appearance/",
+      "t": "2h",
+      "dt": "2026-12-26T19:30:00+00:00"
+    },
     {
       "src": "Wrestling Observer",
       "h": "Five dream opponents for Mustafa Ali in AEW | Big Vinny V",
       "p": "Mustafa Ali, a former X-Division and International Champion in TNA, debuted in AEW on Dynamite this week. What can we expect to see from the long-time member of WWE? Here’s a look at five...",
       "link": "https://www.f4wonline.com/opinion/five-dream-opponents-for-mustafa-ali-in-aew-big-vinny-v/",
-      "t": "1m",
+      "t": "3h",
       "dt": "2026-12-26T18:00:00+00:00"
     },
     {
@@ -24,55 +48,23 @@
       "h": "Callum Newman To HENARE: You’ve Got No Mana In You",
       "p": "Callum Newman has spoken about his upcoming match with HENARE at NJPW Wrestle Kingdom 21 at the beginning of next year. Originally, Newman was scheduled to take on Will Ospreay in a singles match...",
       "link": "https://www.fightful.com/wrestling-news/callum-newman-to-henare-youve-got-no-mana-in-you/",
-      "t": "1h",
+      "t": "4h",
       "dt": "2026-12-26T17:00:37+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Callum Newman Believes He Has Surpassed Other NJPW Gaijins Like Will Ospreay, Kenny Omega, AJ Styles And More",
-      "p": "Callum Newman believes he has surpassed the other famous examples of gaijins succeeding in New Japan Pro Wrestling. Over the years, there have been a litany of pro wrestlers who have traveled to...",
-      "link": "https://www.fightful.com/wrestling-news/callum-newman-believes-he-has-surpassed-other-njpw-gaijins-like-will-ospreay-kenny-omega-aj-styles-and-more/",
-      "t": "1h",
-      "dt": "2026-12-26T16:16:43+00:00"
     },
     {
       "src": "Wrestling Inc",
       "h": "AEW's Kyle Fletcher Explains How Injury To Will Ospreay Changed His Plans",
       "p": "When Will Ospreay was injured at AEW Full Gear, it meant that Kyle Fletcher would have to prepare himself for another pay-per-view main event match.",
       "link": "https://www.wrestlinginc.com/2354360/aew-kyle-fletcher-will-ospreay-explains-injury-changed-plans/",
-      "t": "2h",
+      "t": "5h",
       "dt": "2026-12-26T16:00:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Callum Newman: If I See MJF Backstage At The Tokyo Dome I’m Going To Kick His Teeth In",
-      "p": "Callum Newman speaks about Wrestle Kingdom 21, noting that he will kick MJF’s teeth in if he sees him backstage at the event. Originally at the event, Newman was scheduled to take on Will Ospreay...",
-      "link": "https://www.fightful.com/wrestling-news/callum-newman-if-i-see-mjf-backstage-at-the-tokyo-dome-im-going-to-kick-his-teeth-in/",
-      "t": "2h",
-      "dt": "2026-12-26T15:51:09+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "MJF: Konosuke Takeshita Has A Lot Of Fire, He’s An Incredible Japanese Professional Wrestler",
-      "p": "MJF discusses Konosuke Takeshita in a recent interview, noting that he has a lot of fire and is an incredible professional wrestler. At AEW New Year’s Smash, Max is set to defend the AEW World...",
-      "link": "https://www.fightful.com/wrestling-news/mjf-konosuke-takeshita-has-a-lot-of-fire-hes-an-incredible-japanese-professional-wrestler/",
-      "t": "2h",
-      "dt": "2026-12-26T15:21:32+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "MJF: Kazuchika Okada Is Pretty Much A Wrestling God",
-      "p": "MJF has spoken about Kazuchika Okada, noting that he has been ‘pretty much a wrestling god’ throughout his wrestling career. Throughout Okada’s time in All Elite Wrestling, he has yet to face off...",
-      "link": "https://www.fightful.com/wrestling-news/mjf-kazuchika-okada-is-pretty-much-a-wrestling-god/",
-      "t": "3h",
-      "dt": "2026-12-26T14:54:33+00:00"
     },
     {
       "src": "Wrestling Observer",
       "h": "MJF praises Kazuchika Okada as an ‘incredible professional wrestler,’ ‘pretty much a wrestling god’",
       "p": "MJF praised Kazuchika Okada in a promotional video published by Hulu Japan on Saturday. The AEW World Champion responded to a question about Japanese wrestlers in the AEW locker room and said that...",
       "link": "https://www.f4wonline.com/news/aew/mjf-praises-kazuchika-okada/",
-      "t": "3h",
+      "t": "7h",
       "dt": "2026-12-26T14:18:02+00:00"
     },
     {
@@ -80,7 +72,7 @@
       "h": "Samoa Joe’s 21-month title reign ends – ROH Final Battle 2004 | WON Flashback",
       "p": "December 26 2004 was the date of ROH Final Battle 2004, and the main event saw Austin Aries defeat Samoa Joe to end the latter’s 21-month reign as Ring of Honor Champion. You can find Dave’s...",
       "link": "https://www.f4wonline.com/news/ring-of-honor/samoa-joe-21-month-title-reign-ends-roh-final-battle-2004-won-flashback/",
-      "t": "4h",
+      "t": "7h",
       "dt": "2026-12-26T14:00:00+00:00"
     },
     {
@@ -88,7 +80,7 @@
       "h": "Harely Cameron Looks Back On Inaugural Women's AEW Blood & Guts Match",
       "p": "AEW's Harley Cameron believes the second women's Blood & Guts match topped the first, while Kris Statlander teased more ideas to come.",
       "link": "https://www.wrestlinginc.com/2354151/harley-cameron-looks-back-inaugural-womens-aew-blood-guts-match/",
-      "t": "4h",
+      "t": "7h",
       "dt": "2026-12-26T14:00:00+00:00"
     },
     {
@@ -96,7 +88,7 @@
       "h": "AEW Collision lineup: Tonight’s Holiday Bash show",
       "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Collision lineup: Tonight’s Holiday Bash show appeared first on Pro Wrestling Dot Net.",
       "link": "https://prowrestling.net/site/2026/12/26/aew-collision-lineup-tonights-holiday-bash-show/",
-      "t": "6h",
+      "t": "9h",
       "dt": "2026-12-26T12:00:00+00:00"
     },
     {
@@ -104,8 +96,16 @@
       "h": "Report: TNA production team unaware Mustafa Ali was departing company",
       "p": "There were apparently some people within TNA Wrestling who were unaware that Mustafa Ali would be departing the company. In his hometown of Chicago this Wednesday, Ali made his AEW debut at...",
       "link": "https://www.f4wonline.com/news/report-tna-production-team-unaware-mustafa-ali-was-departing-company/",
-      "t": "22h",
+      "t": "1d",
       "dt": "2026-12-25T19:52:19+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Blake Monroe wants to make WWE women’s wrestling must-see again",
+      "p": "Blake Monroe recently opened up about the current state of women’s wrestling and hopes to spark another women’s revolution. Appearing on HUGE POP! with Donnie DaSilva and Jimmy Korderas, Monroe...",
+      "link": "https://www.f4wonline.com/news/wwe/blake-monroe-wants-to-make-wwe-womens-wrestling-must-see-again/",
+      "t": "1d",
+      "dt": "2026-12-25T18:07:00+00:00"
     }
   ]
 }

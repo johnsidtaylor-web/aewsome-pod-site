@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-28T00:59:47.524176+00:00",
+  "updated": "2026-12-28T08:01:07.790031+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (1 AEW items)",
+    "Fightful": "ok (2 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -12,27 +12,75 @@
   },
   "items": [
     {
+      "src": "PWTorch",
+      "h": "VIP PODCAST 12/27 – WKH – The News: Preview of the week including four prospects to be TV Match of the Week, WWE MSG report, DDP talks Dom and Zilla, Chelsea Green update (21 min.)",
+      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller covers these topics: WWE MSG report Chelsea Green update Raw preview Dynamite preview Smackdown preview Four...",
+      "link": "https://www.pwtorch.com/site/2026/12/28/vip-podcast-12-27-wkh-the-news-preview-of-the-week-including-four-prospects-to-be-tv-match-of-the-week-wwe-msg-report-ddp-talks-dom-and-zilla-chelsea-green-update-21-min/",
+      "t": "52m",
+      "dt": "2026-12-28T07:08:43+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "FREE PODCAST 12/27 – WKPWP AEW Dynamite Post-Show – 5 Yrs Ago: Keller & Krol discuss Brandi bringing it against Lambert, MJF-Wardlow-Punk, Hangman-Danielson, Cody’s struggles (143 min.)",
+      "p": "SHOW SUMMARY: In this week’s 5 Yrs Ago Flashback episode of the Wade Keller Pro Wrestling Post-show (12-29-2021), PWTorch editor Wade Keller is joined by former Pro Wrestling Torch columnist Eric...",
+      "link": "https://www.pwtorch.com/site/2026/12/27/free-podcast-12-27-wkpwp-aew-dynamite-post-show-5-yrs-ago-keller-krol-discuss-brandi-bringing-it-against-lambert-mjf-wardlow-punk-hangman-danielson-codys-struggles-143-min/",
+      "t": "3h",
+      "dt": "2026-12-28T05:00:40+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Paige On Winning AEW Women’s World Title: ‘Having That Moment At Wembley, With My Family By My Side… I Cried My Eyes Out. Very Emotional’",
+      "p": "Paige comments on her title wins. Over the course of her wrestling career, Paige won numerous title belts. When she made her WWE return at WrestleMania this year, she became the Women’s Tag Team...",
+      "link": "https://www.fightful.com/wrestling-news/paige-on-winning-aew-womens-world-title-having-that-moment-at-wembley-with-my-family-by-my-side-i-cried-my-eyes-out-very-emotional/",
+      "t": "3h",
+      "dt": "2026-12-28T04:22:47+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Callum Newman says MJF robbed him of dream NJPW Wrestle Kingdom 21 match against Will Ospreay",
+      "p": "Callum Newman is accusing MJF of ruining his planned Wrestle Kingdom 21 match. In an in-character interview with NJPW, Newman was asked about Will Ospreay having to pull out of their match at the...",
+      "link": "https://www.f4wonline.com/news/new-japan/callum-newman-says-mjf-robbed-him-of-dream-wrestle-kingdom-match-against-will-ospreay/",
+      "t": "5h",
+      "dt": "2026-12-28T02:38:41+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "AEW Collision: Holiday Bash Review 12/26/26",
+      "p": "Kate from Montreal & John Kleinchester review AEW Collision: Holiday Bash w/ Death Riders vs. The Cut and Divine Dominion vs. Thunder Rosa & Queen Aminata. The post AEW Collision: Holiday Bash...",
+      "link": "https://www.postwrestling.com/2026/12/27/aew-collision-holiday-bash-review-12-26-26/",
+      "t": "5h",
+      "dt": "2026-12-28T02:32:39+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "Tim Heidecker to join commentary for AEW Halftime Havoc, match to air on YouTube and MyAEW",
+      "p": "Comedian Tim Heidecker will make his AEW commentary debut as part of the promotion’s collaboration with satirical publication The Onion. The post Tim Heidecker to join commentary for AEW Halftime...",
+      "link": "https://www.postwrestling.com/2026/12/27/tim-heidecker-to-join-commentary-for-aew-halftime-havoc-match-to-air-on-youtube-and-myaew/",
+      "t": "5h",
+      "dt": "2026-12-28T02:18:58+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Tim Heidecker set for AEW Halftime Havoc, streaming details announced",
+      "p": "Streaming details have been released for AEW’s upcoming Halftime Havoc event. It was announced on Sunday that comedian Tim Heidecker will serve as a special guest commentator for Halftime Havoc,...",
+      "link": "https://www.f4wonline.com/news/aew/tim-heidecker-set-for-aew-halftime-havoc-streaming-details-announced/",
+      "t": "6h",
+      "dt": "2026-12-28T01:50:00+00:00"
+    },
+    {
       "src": "ProWrestling.net",
       "h": "12/27 Pruett’s AEW Collision audio review: Jon Moxley, Claudio Castagnoli, and Wheeler Yuta vs. Ace Austin and The Gunns, Divine Dominion vs. Queen Aminata and Thunder Rosa",
       "p": "By Will Pruett, ProWrestling.net Co-Senior... The post 12/27 Pruett’s AEW Collision audio review: Jon Moxley, Claudio Castagnoli, and Wheeler Yuta vs. Ace Austin and The Gunns, Divine Dominion vs....",
       "link": "https://prowrestling.net/site/2026/12/27/12-27-pruetts-aew-collision-audio-review-jon-moxley-claudio-castagnoli-and-wheeler-yuta-vs-ace-austin-and-the-gunns-divine-dominion-vs-queen-aminata-and-thunder-rosa/",
-      "t": "54m",
+      "t": "7h",
       "dt": "2026-12-28T00:05:35+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Sami Callihan Working Backstage At AEW",
-      "p": "Details on Sami Callihan and AEW. Fightful Select reports, “Sami Callihan is working backstage at AEW on a permanent basis.” Full details are available for subscribers. In July, it was reported...",
-      "link": "https://www.fightful.com/wrestling-news/sami-callihan-working-backstage-at-aew/",
-      "t": "1h",
-      "dt": "2026-12-27T23:40:05+00:00"
     },
     {
       "src": "Wrestling Inc",
       "h": "MJF Explains Why Revolution 2027 Is The 'Most Important' Show AEW Will Ever Run",
       "p": "The reigning AEW world champ detailed why its 2027 installment of Revolution will be the biggest show of the promotion's existence.",
       "link": "https://www.wrestlinginc.com/2355695/aew-revolution-2027-mjf-most-important-show-ever-run/",
-      "t": "2h",
+      "t": "10h",
       "dt": "2026-12-27T22:00:00+00:00"
     },
     {
@@ -40,7 +88,7 @@
       "h": "AEW's Speedball Mike Bailey Calls This CMLL Star The 'Greatest Wrestler Of All Time'",
       "p": "Having partnered with Kevin Knight, Speedball says this other tag partner of his is the GOAT.",
       "link": "https://www.wrestlinginc.com/2355679/aew-speedball-mike-bailey-cmll-greatest-wrestler-all-time-mistico/",
-      "t": "3h",
+      "t": "10h",
       "dt": "2026-12-27T21:59:20+00:00"
     },
     {
@@ -48,7 +96,7 @@
       "h": "Queen Aminata reveals she learned of grandmother’s death hours before AEW Collision match",
       "p": "Queen Aminata has revealed that she learned of her grandmother’s death just hours before wrestling a match taped for Saturday’s episode of AEW Collision. In a post to social media on Sunday,...",
       "link": "https://www.f4wonline.com/news/aew/queen-aminata-grandmother-death-aew-collision/",
-      "t": "5h",
+      "t": "12h",
       "dt": "2026-12-27T19:57:00+00:00"
     },
     {
@@ -56,56 +104,8 @@
       "h": "Bryan Alvarez’s AEW Collision Holiday Bash report for subscribers",
       "p": "Bryan Alvarez’s report on the December 26 edition of AEW Collision is now available for subscribers.",
       "link": "https://www.f4wonline.com/news/aew/bryan-alvarezs-aew-collision-december-26-report-for-subscribers/",
-      "t": "5h",
-      "dt": "2026-12-27T19:30:54+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's MJF Says Tony Khan Suggested He Should Get Into Acting",
-      "p": "AEW World Champion MJF says that his acting career was not only supported, but suggested by Tony Khan.",
-      "link": "https://www.wrestlinginc.com/2356461/aew-mjf-tony-khan-suggested-acting/",
-      "t": "5h",
-      "dt": "2026-12-27T19:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW, CMLL wrestler Persephone files to trademark ring name",
-      "p": "Persephone, real name Priscilla Miranda, has filed to trademark her ring name for wrestling purposes. According to documents publicly available on the USPTO website, she filed to trademark the...",
-      "link": "https://www.f4wonline.com/news/aew/aew-cmll-persephone-trademark-ring-name/",
-      "t": "6h",
-      "dt": "2026-12-27T18:07:08+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "MJF Is Focused On AEW But 'Never Say Never' To WWE Run",
-      "p": "The reigning AEW world champ has seemingly softened on the idea of one day working for his current competition.",
-      "link": "https://www.wrestlinginc.com/2355721/aew-wwe-mjf-focused-never-say/",
-      "t": "6h",
-      "dt": "2026-12-27T18:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Tony Khan Calls This Current AEW Champ The MVP Of 2026",
-      "p": "The AEW president named one of his reigning champions as the promotion's Most Valuable Player for 2026.",
-      "link": "https://www.wrestlinginc.com/2355639/aew-tony-khan-mvp-2026-mercedes-mone/",
-      "t": "10h",
-      "dt": "2026-12-27T14:00:00+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "AEW reveals lineup for ‘Halftime Havoc’ match at The Onion Holiday Bowl",
-      "p": "The Death Riders & The Conglomeration will join forces for a ‘Halftime Havoc’ match against The Cut & Shane Taylor Promotions at Monday’s college football Holiday Bowl. The post AEW reveals lineup...",
-      "link": "https://www.postwrestling.com/2026/12/27/aew-reveals-lineup-for-halftime-havoc-match-at-the-onion-holiday-bowl/",
-      "t": "11h",
-      "dt": "2026-12-27T13:12:51+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "AEW Collision Holiday Bash: TBS title match set for New Year’s Smash, New Level targets Young Bucks",
-      "p": "Megan Bayne will challenge Queen Aminata for the TBS Championship at AEW Dynamite New Year’s Smash after pinning the champion on Saturday’s episode of Collision. The post AEW Collision Holiday...",
-      "link": "https://www.postwrestling.com/2026/12/27/aew-collision-holiday-bash-tbs-title-match-set-for-new-years-smash-new-level-targets-young-bucks/",
       "t": "12h",
-      "dt": "2026-12-27T12:57:15+00:00"
+      "dt": "2026-12-27T19:30:54+00:00"
     }
   ]
 }

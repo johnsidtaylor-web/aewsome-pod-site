@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-27T20:37:45.411556+00:00",
+  "updated": "2026-12-28T00:59:47.524176+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (0 AEW items)",
+    "Fightful": "ok (1 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -12,11 +12,43 @@
   },
   "items": [
     {
+      "src": "ProWrestling.net",
+      "h": "12/27 Pruett’s AEW Collision audio review: Jon Moxley, Claudio Castagnoli, and Wheeler Yuta vs. Ace Austin and The Gunns, Divine Dominion vs. Queen Aminata and Thunder Rosa",
+      "p": "By Will Pruett, ProWrestling.net Co-Senior... The post 12/27 Pruett’s AEW Collision audio review: Jon Moxley, Claudio Castagnoli, and Wheeler Yuta vs. Ace Austin and The Gunns, Divine Dominion vs....",
+      "link": "https://prowrestling.net/site/2026/12/27/12-27-pruetts-aew-collision-audio-review-jon-moxley-claudio-castagnoli-and-wheeler-yuta-vs-ace-austin-and-the-gunns-divine-dominion-vs-queen-aminata-and-thunder-rosa/",
+      "t": "54m",
+      "dt": "2026-12-28T00:05:35+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Sami Callihan Working Backstage At AEW",
+      "p": "Details on Sami Callihan and AEW. Fightful Select reports, “Sami Callihan is working backstage at AEW on a permanent basis.” Full details are available for subscribers. In July, it was reported...",
+      "link": "https://www.fightful.com/wrestling-news/sami-callihan-working-backstage-at-aew/",
+      "t": "1h",
+      "dt": "2026-12-27T23:40:05+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "MJF Explains Why Revolution 2027 Is The 'Most Important' Show AEW Will Ever Run",
+      "p": "The reigning AEW world champ detailed why its 2027 installment of Revolution will be the biggest show of the promotion's existence.",
+      "link": "https://www.wrestlinginc.com/2355695/aew-revolution-2027-mjf-most-important-show-ever-run/",
+      "t": "2h",
+      "dt": "2026-12-27T22:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's Speedball Mike Bailey Calls This CMLL Star The 'Greatest Wrestler Of All Time'",
+      "p": "Having partnered with Kevin Knight, Speedball says this other tag partner of his is the GOAT.",
+      "link": "https://www.wrestlinginc.com/2355679/aew-speedball-mike-bailey-cmll-greatest-wrestler-all-time-mistico/",
+      "t": "3h",
+      "dt": "2026-12-27T21:59:20+00:00"
+    },
+    {
       "src": "Wrestling Observer",
       "h": "Queen Aminata reveals she learned of grandmother’s death hours before AEW Collision match",
       "p": "Queen Aminata has revealed that she learned of her grandmother’s death just hours before wrestling a match taped for Saturday’s episode of AEW Collision. In a post to social media on Sunday,...",
       "link": "https://www.f4wonline.com/news/aew/queen-aminata-grandmother-death-aew-collision/",
-      "t": "40m",
+      "t": "5h",
       "dt": "2026-12-27T19:57:00+00:00"
     },
     {
@@ -24,7 +56,7 @@
       "h": "Bryan Alvarez’s AEW Collision Holiday Bash report for subscribers",
       "p": "Bryan Alvarez’s report on the December 26 edition of AEW Collision is now available for subscribers.",
       "link": "https://www.f4wonline.com/news/aew/bryan-alvarezs-aew-collision-december-26-report-for-subscribers/",
-      "t": "1h",
+      "t": "5h",
       "dt": "2026-12-27T19:30:54+00:00"
     },
     {
@@ -32,7 +64,7 @@
       "h": "AEW's MJF Says Tony Khan Suggested He Should Get Into Acting",
       "p": "AEW World Champion MJF says that his acting career was not only supported, but suggested by Tony Khan.",
       "link": "https://www.wrestlinginc.com/2356461/aew-mjf-tony-khan-suggested-acting/",
-      "t": "1h",
+      "t": "5h",
       "dt": "2026-12-27T19:30:00+00:00"
     },
     {
@@ -40,7 +72,7 @@
       "h": "AEW, CMLL wrestler Persephone files to trademark ring name",
       "p": "Persephone, real name Priscilla Miranda, has filed to trademark her ring name for wrestling purposes. According to documents publicly available on the USPTO website, she filed to trademark the...",
       "link": "https://www.f4wonline.com/news/aew/aew-cmll-persephone-trademark-ring-name/",
-      "t": "2h",
+      "t": "6h",
       "dt": "2026-12-27T18:07:08+00:00"
     },
     {
@@ -48,7 +80,7 @@
       "h": "MJF Is Focused On AEW But 'Never Say Never' To WWE Run",
       "p": "The reigning AEW world champ has seemingly softened on the idea of one day working for his current competition.",
       "link": "https://www.wrestlinginc.com/2355721/aew-wwe-mjf-focused-never-say/",
-      "t": "2h",
+      "t": "6h",
       "dt": "2026-12-27T18:00:00+00:00"
     },
     {
@@ -56,7 +88,7 @@
       "h": "Tony Khan Calls This Current AEW Champ The MVP Of 2026",
       "p": "The AEW president named one of his reigning champions as the promotion's Most Valuable Player for 2026.",
       "link": "https://www.wrestlinginc.com/2355639/aew-tony-khan-mvp-2026-mercedes-mone/",
-      "t": "6h",
+      "t": "10h",
       "dt": "2026-12-27T14:00:00+00:00"
     },
     {
@@ -64,7 +96,7 @@
       "h": "AEW reveals lineup for ‘Halftime Havoc’ match at The Onion Holiday Bowl",
       "p": "The Death Riders & The Conglomeration will join forces for a ‘Halftime Havoc’ match against The Cut & Shane Taylor Promotions at Monday’s college football Holiday Bowl. The post AEW reveals lineup...",
       "link": "https://www.postwrestling.com/2026/12/27/aew-reveals-lineup-for-halftime-havoc-match-at-the-onion-holiday-bowl/",
-      "t": "7h",
+      "t": "11h",
       "dt": "2026-12-27T13:12:51+00:00"
     },
     {
@@ -72,40 +104,8 @@
       "h": "AEW Collision Holiday Bash: TBS title match set for New Year’s Smash, New Level targets Young Bucks",
       "p": "Megan Bayne will challenge Queen Aminata for the TBS Championship at AEW Dynamite New Year’s Smash after pinning the champion on Saturday’s episode of Collision. The post AEW Collision Holiday...",
       "link": "https://www.postwrestling.com/2026/12/27/aew-collision-holiday-bash-tbs-title-match-set-for-new-years-smash-new-level-targets-young-bucks/",
-      "t": "7h",
+      "t": "12h",
       "dt": "2026-12-27T12:57:15+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW announces participants for Stadium Stampede match at The Onion Holiday Bowl",
-      "p": "The participants have been revealed for Monday’s Stadium Stampede match. AEW announced following Saturday’s Collision that Shane Taylor Promotions & The Cut will take on the Death Riders & The...",
-      "link": "https://www.f4wonline.com/news/aew/aew-announces-participants-for-stadium-stampede-match-at-the-onion-holiday-bowl/",
-      "t": "16h",
-      "dt": "2026-12-27T04:17:56+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Collision results (12/26): Murphy’s review of Jon Moxley, Claudio Castagnoli, and Wheeler Yuta vs. Ace Austin and The Gunns, Divine Dominion vs. Queen Aminata and Thunder Rosa",
-      "p": "By Don Murphy, ProWrestling.net Contributor... The post AEW Collision results (12/26): Murphy’s review of Jon Moxley, Claudio Castagnoli, and Wheeler Yuta vs. Ace Austin and The Gunns, Divine...",
-      "link": "https://prowrestling.net/site/2026/12/26/aew-collision-results-12-26-murphys-review-of-jon-moxley-claudio-castagnoli-and-wheeler-yuta-vs-ace-austin-and-the-gunns-divine-dominion-vs-queen-aminata-and-thunder-rosa/",
-      "t": "16h",
-      "dt": "2026-12-27T03:57:15+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "AEW COLLISION RESULTS (12/26): Death Riders vs. The Cut, Darius Martin vs. Kevin Knight, Divine Dominion vs. Queen Aminata & Thunder Rosa, and more",
-      "p": "AEW COLLISION REPORT “HOLIDAY BASH” DECEMBER 26, 2026 (recorded 12/23) CHICAGO, ILL. AT WINTRUST ARENA AIRED ON TNT & HBO MAX REPORT BY JOSHUA WHITE, PWTORCH CONTRIBUTOR Commentators: Excalibur,...",
-      "link": "https://www.pwtorch.com/site/2026/12/26/aew-collision-results-12-26-deaths-riders-vs-the-cut-darius-martin-vs-kevin-knight-divine-dominion-vs-queen-aminata-thunder-rosa-and-more/",
-      "t": "17h",
-      "dt": "2026-12-27T03:33:53+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "New title match added to AEW Dynamite New Year’s Smash",
-      "p": "A fourth title match is set for the first AEW Dynamite of 2027. Queen Aminata will defend the TBS title against Megan Bayne next Friday afternoon at New Year’s Smash in Atlanta, Georgia. The two...",
-      "link": "https://www.f4wonline.com/news/aew/new-title-match-added-to-aew-dynamite-new-years-smash/",
-      "t": "17h",
-      "dt": "2026-12-27T03:27:02+00:00"
     }
   ]
 }

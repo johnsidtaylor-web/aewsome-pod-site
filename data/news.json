@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T02:21:31.464674+00:00",
+  "updated": "2026-12-29T10:50:38.933065+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (2 AEW items)",
+    "Fightful": "ok (1 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
     "POST Wrestling": "ok (6 AEW items)",
@@ -12,27 +12,43 @@
   },
   "items": [
     {
-      "src": "Fightful",
-      "h": "Onion CEO Says Holiday Bowl Was Supposed To Be The Sickos Bowl",
-      "p": "The Onion Holiday Bowl got a flavor of AEW as the halftime entertainment featured a Halftime Havoc match with the Death Riders taking on Shane Taylor Promotions. The Onion is a parody news site,...",
-      "link": "https://www.fightful.com/wrestling-news/onion-ceo-says-holiday-bowl-was-supposed-to-be-the-sickos-bowl/",
-      "t": "1h",
-      "dt": "2026-12-29T00:24:23+00:00"
+      "src": "Wrestling Observer",
+      "h": "HENARE discusses replacing Will Ospreay at NJPW Wrestle Kingdom 21",
+      "p": "Will Ospreay is out of NJPW Wrestle Kingdom 21 and has been replaced by HENARE for the match against Callum Newman. Ospreay was long scheduled to face Newman at WK 21. However, a recent concussion...",
+      "link": "https://www.f4wonline.com/news/new-japan/henare-discusses-replacing-will-ospreay-at-njpw-wrestle-kingdom-21/",
+      "t": "4h",
+      "dt": "2026-12-29T06:00:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Report: Details on aftermath of Will Ospreay’s absence from Wrestle Kingdom",
+      "p": "Originally scheduled to wrestle Callum Newman at NJPW Wrestle Kingdom 21, Will Ospreay was moved out of the match due to his recent injury. Ospreay will now miss NJPW Wrestle Kingdom 21 after a...",
+      "link": "https://www.f4wonline.com/news/new-japan/report-details-on-aftermath-of-will-ospreays-absence-from-wrestle-kingdom/",
+      "t": "7h",
+      "dt": "2026-12-29T03:45:07+00:00"
     },
     {
       "src": "Fightful",
-      "h": "AEW TV Schedule Announced For January",
-      "p": "Warner Bros Discovery announced the AEW TV lineup for the month of January. The one notable change is AEW Dynamite airing on Friday, January 1 at 3:45 PM ET and AEW Redemption 2026 being added to...",
-      "link": "https://www.fightful.com/wrestling-news/aew-tv-schedule-announced-for-january/",
-      "t": "2h",
-      "dt": "2026-12-28T23:36:09+00:00"
+      "h": "Mike Bailey: Mustafa Ali Was Never Going To Reach His Full Potential Until He Came To AEW",
+      "p": "Mike Bailey is fired up to see Mustafa Ali in AEW. Ali shocked fans around the world by signing with the company and aligning with Top Guy Enterprises on the December 23 episode of AEW Dynamite....",
+      "link": "https://www.fightful.com/wrestling-news/mike-bailey-mustafa-ali-was-never-going-to-reach-his-full-potential-until-he-came-to-aew/",
+      "t": "7h",
+      "dt": "2026-12-29T03:26:30+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Mike Bailey comments on Mustafa Ali joining AEW",
+      "p": "Mike Bailey and Mustafa Ali once had a heated rivalry in TNA. Now that both are in AEW, Bailey is eager to reignite that rivalry once again. Bailey talked about Ali’s arrival in the latest edition...",
+      "link": "https://www.f4wonline.com/news/aew/mike-bailey-comments-on-mustafa-ali-joining-aew/",
+      "t": "8h",
+      "dt": "2026-12-29T02:34:15+00:00"
     },
     {
       "src": "Wrestling Inc",
       "h": "Dave Meltzer & Bryan Alvarez Talk Swerve Strickland's Status For AEW Revolution",
       "p": "Dave Meltzer and Bryan Alvarez discuss whether or not Swerve Strickland will be healthy enough to compete at AEW Revolution.",
       "link": "https://www.wrestlinginc.com/2358307/aew-revolution-2027-swerve-strickland-dave-meltzer-bryan-alvarez-talk-status-injury/",
-      "t": "4h",
+      "t": "13h",
       "dt": "2026-12-28T21:22:03+00:00"
     },
     {
@@ -40,7 +56,7 @@
       "h": "WOL: AEW Revolution ticket sales, Chelsea Green’s injury update, Bayley’s future",
       "p": "Wrestling Observer Live with Bryan Alvarez and Lance Storm is back with tons to talk about today including AEW Revolution ticket sales at over four months out, a laundry list of Chelsea Green...",
       "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-aew-revolution-ticket-sales-chelsea-greens-injury-update-bayleys-future/",
-      "t": "5h",
+      "t": "13h",
       "dt": "2026-12-28T21:04:00+00:00"
     },
     {
@@ -48,7 +64,7 @@
       "h": "AEW COLLISION HITS & MISSES (12/26): Hangman questions his future, New Level sets its sights on Young Bucks, Death Riders vs. The Cut",
       "p": "For context, my “Hits” are ordered from best to worst. With that said, let’s move into the high points of this week’s episode. HITS NEW LEVEL OPENING PROMO – HIT I liked how New Level [...]",
       "link": "https://www.pwtorch.com/site/2026/12/28/aew-collision-hits-misses-12-26-hangman-questions-his-future-new-level-sets-its-sights-on-young-bucks-death-riders-vs-the-cut/",
-      "t": "5h",
+      "t": "13h",
       "dt": "2026-12-28T21:02:45+00:00"
     },
     {
@@ -56,7 +72,7 @@
       "h": "Additional Details On AEW's Will Ospreay Withdrawing From NJPW Wrestle Kingdom 21",
       "p": "Will Ospreay was reportedly set to drop the AEW World Title before NJPW Wrestle Kingdom 21, and others were considered to replace him before Henare was chosen",
       "link": "https://www.wrestlinginc.com/2358117/aew-njpw-wrestle-kingdom-21-will-ospreay-withdrawing-additional-details/",
-      "t": "6h",
+      "t": "14h",
       "dt": "2026-12-28T20:09:33+00:00"
     },
     {
@@ -64,7 +80,7 @@
       "h": "Mick Foley names his AEW dream opponents",
       "p": "MJF, Darby Allin, and Jon Moxley seem like the three most likely opponents if Mick Foley ever returns to the ring. In a newly uploaded video from his appearance at Comic Con Scotland this October,...",
       "link": "https://www.f4wonline.com/news/aew/mick-foley-names-his-aew-dream-opponents/",
-      "t": "6h",
+      "t": "15h",
       "dt": "2026-12-28T19:37:04+00:00"
     },
     {
@@ -72,7 +88,7 @@
       "h": "Update On AEW Revolution 2027 Ticket Sales",
       "p": "AEW Revolution ticket sales have continued to move slowly but steadily, with over 18K seats sold for the event one week after tickets were made available",
       "link": "https://www.wrestlinginc.com/2358042/aew-revolution-2027-sofi-stadium-ticket-sales-update/",
-      "t": "7h",
+      "t": "15h",
       "dt": "2026-12-28T19:19:30+00:00"
     },
     {
@@ -80,7 +96,7 @@
       "h": "Former WWE & AEW Tag Team Set For TNA Return",
       "p": "This world famous tag team duo are set for TNA return soon.",
       "link": "https://www.wrestlinginc.com/2358039/wwe-aew-tna-luke-gallows-karl-anderson-set-return-tag-team/",
-      "t": "7h",
+      "t": "15h",
       "dt": "2026-12-28T19:18:46+00:00"
     },
     {
@@ -88,24 +104,8 @@
       "h": "Kevin Nash criticizes MJF AEW Worlds End spot: ‘Obviously you’re still a mark’",
       "p": "Kevin Nash didn’t like seeing MJF take such high-level risks in his World Championship ladder match at AEW Worlds End 2026. At the December 19 pay-per-view, MJF defeated Kyle Fletcher to win the...",
       "link": "https://www.f4wonline.com/news/aew/kevin-nash-criticizes-mjf-aew-worlds-end-spot-obviously-youre-still-a-mark/",
-      "t": "7h",
+      "t": "16h",
       "dt": "2026-12-28T18:46:54+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "AEW Halftime Havoc today at the Holiday Bowl",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Halftime Havoc today at the Holiday Bowl appeared first on Pro Wrestling Dot Net.",
-      "link": "https://prowrestling.net/site/2026/12/28/aew-halftime-havoc-today-at-the-holiday-bowl/",
-      "t": "7h",
-      "dt": "2026-12-28T18:44:36+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Kazuchika Okada vs Will Ospreay – AEW Worlds End 2024 | WON Flashback",
-      "p": "December 28 2024 was the date of AEW World’s End 2024, a card that featured Kazuchika Okada vs Will Ospreay in the Continental Classic final. It was a critically lauded classic from the two former...",
-      "link": "https://www.f4wonline.com/news/aew/kazuchika-okada-vs-will-ospreay-aew-worlds-end-2024-won-flashback/",
-      "t": "8h",
-      "dt": "2026-12-28T18:20:01+00:00"
     }
   ]
 }

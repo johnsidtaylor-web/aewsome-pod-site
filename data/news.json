@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-30T16:00:53.563557+00:00",
+  "updated": "2026-12-30T22:01:12.838019+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (6 AEW items)",
+    "Fightful": "ok (2 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (4 AEW items)",
+    "POST Wrestling": "ok (5 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (2 AEW items)",
-    "ProWrestling.net": "ok (6 AEW items)"
+    "Wrestling Inc": "ok (4 AEW items)",
+    "ProWrestling.net": "FAILED (HTTP Error 403: Forbidden)"
   },
   "items": [
+    {
+      "src": "Fightful",
+      "h": "Dean Malenko Says Orange Cassidy Grew On Him After He Was Initially ‘A Little Embarrassed About Being In The Business’",
+      "p": "Dean Malenko wasn’t a fan of Orange Cassidy at first. When he arrived to AEW in 2019, some fans were apprehensive to get on board with Orange Cassidy’s character/gimmick. The tide really turned...",
+      "link": "https://www.fightful.com/wrestling-news/dean-malenko-says-orange-cassidy-grew-on-him-after-he-was-initially-a-little-embarrassed-about-being-in-the-business/",
+      "t": "1m",
+      "dt": "2026-12-30T21:59:54+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Hiroshi Tanahashi Wishes Kazuchika Okada & Tetsuya Naito Would’ve Passed The Baton To Next Generation Before Leaving NJPW",
+      "p": "Hiroshi Tanahashi wishes Kazuchika Okada and Tetsuya Naito had completed that process. There’s an extensive interview with NJPW President Hiroshi Tanahashi that was conducted by ABEMA Times. He...",
+      "link": "https://www.fightful.com/wrestling-news/hiroshi-tanahashi-wishes-kazuchika-okada-tetsuya-naito-wouldve-passed-the-baton-to-next-generation-before-leaving-njpw/",
+      "t": "26m",
+      "dt": "2026-12-30T21:34:57+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Stardom president addresses company’s relationship with NJPW",
+      "p": "No longer under the same parent company, Stardom and NJPW still have a good relationship while maintaining healthy competition. Stardom President Taro Okada spoke with the media about his goals...",
+      "link": "https://www.f4wonline.com/news/other-wrestling/stardom-president-addresses-companys-relationship-with-njpw/",
+      "t": "46m",
+      "dt": "2026-12-30T21:14:26+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "WOL: AEW and NJPW stars criticize main event wrestling style, Stardom lineup change",
+      "p": "Wrestling Observer Live with Bryan Alvarez and Lance Storm is back with tons to talk about including an update on Ricky Morton’s health issues, Marina Shafir no longer wrestling for Stardom on...",
+      "link": "https://www.f4wonline.com/news/wol-aew-and-njpw-stars-criticize-main-event-wrestling-style-stardom-lineup-change/",
+      "t": "55m",
+      "dt": "2026-12-30T21:05:41+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "POST NEWS: Stories to Watch in 2027 with John Pollock & Neal Flanagan",
+      "p": "John Pollock and Neal Flanagan take a break to chat about the major stories ahead in 2027, including Revolution versus WrestleMania. Available today for all members at POSTWrestlingCafe.com. The...",
+      "link": "https://www.postwrestling.com/2026/12/30/post-news-stories-to-watch-in-2027-with-john-pollock-neal-flanagan/",
+      "t": "1h",
+      "dt": "2026-12-30T20:26:14+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Marina Shafir To Be Replaced By Fellow AEW Star At STARDOM New Year Dream 2027",
+      "p": "Marina Shafir will not be able to make Stardom's New Year Dream 2027 event on January 3 due to travel issues, and will be replaced by a fellow AEW star",
+      "link": "https://www.wrestlinginc.com/2360344/aew-stardom-new-year-dream-2027-marina-shafir-jamie-hayter-replaced-travel-issues/",
+      "t": "2h",
+      "dt": "2026-12-30T19:59:59+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "AEW DYNAMITE NEW YEAR’S SMASH PREVIEW (1/1): Announced matches, location, ticket sales, how to watch",
+      "p": "When: FRIDAY, JANUARY 1, 2027 – 3:45 P.M. ET / 12:45 P.M. PT Where: COLLEGE PARK, GA. AT GATEWAY CENTER ARENA How To Watch: Live on TBS and on Max streaming service Attendance: WrestleTix reported...",
+      "link": "https://www.pwtorch.com/site/2026/12/30/aew-dynamite-new-years-smash-preview-1-1-announced-matches-location-ticket-sales-how-to-watch/",
+      "t": "2h",
+      "dt": "2026-12-30T19:32:35+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Kenny Omega Says Some People On AEW Roster Wanted All In Main Event To Fail",
+      "p": "Former AEW World Champion Kenny Omega says that some people on the AEW roster wanted the AEW All In match between himself and Will Ospreay to fail",
+      "link": "https://www.wrestlinginc.com/2360269/aew-all-in-2026-kenny-omega-will-ospreay-some-people-roster-wanted-main-event-fail/",
+      "t": "2h",
+      "dt": "2026-12-30T19:06:01+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "In memory of Brodie Lee – AEW Dynamite December 30 2020 | WON Flashback",
+      "p": "December 30 2020 was the date of AEW’s tribute show to Brodie Lee/Jon Huber on Dynamite. It’s quite incredible to think that it has been six years since this show aired, and our own Dave Meltzer...",
+      "link": "https://www.f4wonline.com/news/aew/in-memory-of-brodie-lee-aew-dynamite-december-30-2020-won-flashback/",
+      "t": "3h",
+      "dt": "2026-12-30T18:52:49+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Two title matches, Blackheart Circus in-ring debut set for ROH TV",
+      "p": "Ring of Honor has announced the lineup for its final episode of 2026. ROH Pure Champion Lee Moriarty is set to defend his title in the main event against “Main Man” Oro, formerly Oro Mensah in WWE...",
+      "link": "https://www.f4wonline.com/news/ring-of-honor/two-title-matches-blackheart-circus-debut-set-roh-tv/",
+      "t": "3h",
+      "dt": "2026-12-30T18:18:54+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "NJPW's Yuya Uemura: AEW House Style Is 'Destructive To True Professional Wrestling'",
+      "p": "NJPW's Yuya Uemura declares that AEW' house style is \"destructive to true professional wrestling\" ahead of his Wrestle Kingdom 21 match with AEW's Gabe Kidd",
+      "link": "https://www.wrestlinginc.com/2360021/aew-njpw-yuya-uemura-house-style-destructive-true-professional-wrestling/",
+      "t": "5h",
+      "dt": "2026-12-30T16:04:50+00:00"
+    },
     {
       "src": "Wrestling Observer",
       "h": "MJF says AEW’s wrestling style makes main eventing ‘close to impossible’",
       "p": "In response to comments by Kenny Omega, MJF says the style of wrestling in AEW makes main eventing shows “close to impossible.” Omega told our Dave Meltzer and Garrett Gonzales on the December 29...",
       "link": "https://www.f4wonline.com/news/aew/mjf-aew-wrestling-style-main-eventing-close-to-impossible/",
-      "t": "0m",
+      "t": "6h",
       "dt": "2026-12-30T15:59:57+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Darby Allin Recalls The Start Of His Partnership With Sting, Sting Telling Him To ‘Do What Brought You Here In The First Place’",
-      "p": "Darby Allin recalls the start of his partnership with Sting, noting that Sting told him to ‘do what brought you here in the first place.’ In December of 2020, at AEW Winter Is Coming, Sting and...",
-      "link": "https://www.fightful.com/wrestling-news/darby-allin-recalls-the-start-of-his-partnership-with-sting-sting-telling-him-to-do-what-brought-you-here-in-the-first-place/",
-      "t": "29m",
-      "dt": "2026-12-30T15:31:17+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW’s Kenny Omega talks Yota Tsuji match before NJPW Wrestle Kingdom 21: ‘Is there chemistry?’ | Exclusive",
-      "p": "AEW’s Kenny Omega is set to wrestle Yota Tsuji for the first time in a singles match at NJPW Wrestle Kingdom 21. Just a few months after wrestling Tsuji and Oleg Boltin at NJPW Power Struggle on...",
-      "link": "https://www.f4wonline.com/news/new-japan/aews-kenny-omega-talks-yota-tsuji-match-before-njpw-wrestle-kingdom-21-is-there-chemistry-exclusive/",
-      "t": "30m",
-      "dt": "2026-12-30T15:30:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Darby Allin Says Steven Borden’s Concussion At AEW All Out 2026 Was ‘Very Humbling’ For Borden",
-      "p": "Darby Allin says that Steven Borden’s concussion at AEW All Out 2026 was ‘a very humbling experience’ for Borden. Earlier this year, Allin and Borden would begin teaming together after Borden...",
-      "link": "https://www.fightful.com/wrestling-news/darby-allin-says-steven-bordens-concussion-at-aew-all-out-2026-was-very-humbling-for-borden/",
-      "t": "53m",
-      "dt": "2026-12-30T15:07:41+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Kenny Omega States That NJPW Was Initially Unsure About Him Wrestling Gabe Kidd: “They’re Like, ‘Why Gabe Kidd?’”",
-      "p": "Kenny Omega saw something in Gabe Kidd. The co-main event of the multi-promotional event Wrestle Dynasty (2025) at the Tokyo Dome was a singles bout between Kenny Omega and Gabe Kidd. While...",
-      "link": "https://www.fightful.com/wrestling-news/kenny-omega-states-that-njpw-was-initially-unsure-about-him-wrestling-gabe-kidd-theyre-like-why-gabe-kidd/",
-      "t": "1h",
-      "dt": "2026-12-30T15:00:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Darby Allin: I Still Feel Like Brody King Has Yet To Scratch The Surface Of What He’s Truly Capable Of",
-      "p": "Darby Allin names the most underrated wrestler in his opinion, noting that Brody King has yet to scratch the surface of what he’s capable of. Over the years since AEW was created in 2019, Darby...",
-      "link": "https://www.fightful.com/wrestling-news/darby-allin-i-still-feel-like-brody-king-has-yet-to-scratch-the-surface-of-what-hes-truly-capable-of/",
-      "t": "1h",
-      "dt": "2026-12-30T14:41:06+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Kenny Omega Reveals He Almost Missed AEW Best-Of-Seven Final Against Death Triangle Due To Visa Issue",
-      "p": "The best-of-seven series between The Elite and Death Triangle. As Kenny Omega was speaking with Dave Meltzer and Garrett Gonzales on Wrestling Observer Radio, he opened up about working with the...",
-      "link": "https://www.fightful.com/wrestling-news/kenny-omega-reveals-he-almost-missed-aew-best-of-seven-final-against-death-triangle-due-to-visa-issue/",
-      "t": "1h",
-      "dt": "2026-12-30T14:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "WWE HOFer Kevin Nash Calls AEW Star A 'F***ing Mark' For Worlds End Bump",
-      "p": "WWE legend Kevin Nash doesn't think it was a wise decision for a top AEW star to take a nasty fall during his match at the Worlds End pay-per-view.",
-      "link": "https://www.wrestlinginc.com/2359758/wwe-hofer-kevin-nash-aew-star-f-mark-worlds-end-bump/",
-      "t": "1h",
-      "dt": "2026-12-30T14:30:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Kenny Omega Says Opportunity To Headline Wrestle Kingdom 21 Came Out Of Nowhere, Feels He’ll Never Be Able To Repay NJPW For Trusting Him In Big Matches",
-      "p": "Kenny Omega doesn’t think he’ll ever be able to repay NJPW. January 4th, 2027, is the date of NJPW’s Wrestle Kingdom 21 at the Tokyo Dome. The headlining bout will be Yota Tsuji defending the IWGP...",
-      "link": "https://www.fightful.com/wrestling-news/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches/",
-      "t": "2h",
-      "dt": "2026-12-30T14:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Sendai Girls crossover event to air on MyAEW PPV",
-      "p": "Sendai Girls and Pro Wrestling EVE will be collaborating next March, with EVE x SENDAI set to air on MyAEW PPV. EVE confirmed earlier this week that they would be joined by Sendai on Sunday, March...",
-      "link": "https://www.f4wonline.com/news/aew/sendai-girls-pro-wrestling-eve-crossover-event-air-myaew-ppv/",
-      "t": "2h",
-      "dt": "2026-12-30T13:40:33+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "AEW Dynamite New Year’s Smash ticket update ahead of this week’s show (12-30-2026)",
-      "p": "AEW Dynamite New Year’s Smash 2027 takes place this Friday, January 1 from the Gateway Center Arena in College Park, GA. According to the latest update from WrestleTix, 2,832 tickets have been...",
-      "link": "https://www.f4wonline.com/news/aew/aew-dynamite-new-years-smash-ticket-update-this-weeks-show-12-30-2026/",
-      "t": "2h",
-      "dt": "2026-12-30T13:22:14+00:00"
-    },
-    {
-      "src": "ProWrestling.net",
-      "h": "WWE Main Event, no AEW Dynamite or WWE Evolve tonight, last week’s Dynamite and Collision grades, Bill Kazmaier, PCO, Eddie Edwards, Laredo Kid, Rey Fenix, Charlie Dempsey, Sam Muchnick",
-      "p": "By Jason Powell, ProWrestling.net Editor... The post WWE Main Event, no AEW Dynamite or WWE Evolve tonight, last week’s Dynamite and Collision grades, Bill Kazmaier, PCO, Eddie Edwards, Laredo...",
-      "link": "https://prowrestling.net/site/2026/12/30/wwe-main-event-no-aew-dynamite-or-wwe-evolve-tonight-last-weeks-dynamite-and-collision-grades-bill-kazmaier-pco-eddie-edwards-laredo-kid-rey-fenix-charlie-dempsey-sam-muchnick/",
-      "t": "3h",
-      "dt": "2026-12-30T13:00:12+00:00"
     }
   ]
 }

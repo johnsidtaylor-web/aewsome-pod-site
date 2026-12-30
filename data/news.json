@@ -1,22 +1,70 @@
 {
-  "updated": "2026-12-30T00:32:58.091538+00:00",
+  "updated": "2026-12-30T07:51:52.135783+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (3 AEW items)",
+    "Fightful": "ok (4 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (6 AEW items)",
+    "POST Wrestling": "ok (5 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (2 AEW items)",
-    "ProWrestling.net": "ok (6 AEW items)"
+    "Wrestling Inc": "ok (1 AEW items)",
+    "ProWrestling.net": "ok (5 AEW items)"
   },
   "items": [
+    {
+      "src": "Fightful",
+      "h": "Kenny Omega: “Imagine If We Could Do AEW vs. WWE, I Don’t Care If I Lose”",
+      "p": "The idea of a WWE versus AEW show was brought up by Kenny Omega. Heading into NJPW’s Wrestle Kingdom 21, Kenny Omega returned to Wrestling Observer Radio for an extensive interview. The New Level...",
+      "link": "https://www.fightful.com/wrestling-news/kenny-omega-imagine-if-we-could-do-aew-vs-wwe-i-dont-care-if-i-lose/",
+      "t": "2h",
+      "dt": "2026-12-30T05:32:33+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Kenny Omega thought NJPW match against Gabe Kidd might be his last | Exclusive",
+      "p": "AEW’s Kenny Omega has opened up about wrestling Gabe Kidd in his 2025 return match and his immediate thoughts about it. After missing almost a year of his wrestling career, Kenny Omega returned at...",
+      "link": "https://www.f4wonline.com/news/aew/kenny-omega-thought-njpw-match-against-gabe-kidd-might-be-his-last-exclusive/",
+      "t": "2h",
+      "dt": "2026-12-30T05:15:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Darby Allin says people who tried to use AEW as a stepping stone to WWE have been ‘washed out’",
+      "p": "Darby Allin is heavily critical of people who have tried to use AEW as a stepping stone to WWE. In a recent interview on 11Alive, Allin opened up about why AEW has thrived. He further praised Tony...",
+      "link": "https://www.f4wonline.com/news/aew/darby-allin-says-people-who-tried-to-use-aew-as-a-stepping-stone-to-wwe-have-been-washed-out/",
+      "t": "3h",
+      "dt": "2026-12-30T04:45:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Kenny Omega breaks down why AEW vs. WWE might never happen | Exclusive",
+      "p": "Ahead of his scheduled NJPW Wrestle Kingdom 21 appearance, AEW’s Kenny Omega appeared on our Wrestling Observer Radio with Garrett Gonzales and Dave Meltzer, where he talked about AEW vs. WWE....",
+      "link": "https://www.f4wonline.com/news/aew/kenny-omega-breaks-down-why-aew-vs-wwe-might-never-happen-exclusive/",
+      "t": "4h",
+      "dt": "2026-12-30T03:43:24+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "WOR: Kenny Omega on Wrestle Kingdom 21, Yota Tsuji, AEW 2026 run",
+      "p": "Dave Meltzer and I are back on a special episode of Wrestling Observer Radio with Kenny Omega. We talked about the following: Click here to listen or watch with a YouTube subscription.",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-kenny-omega-on-wrestle-kingdom-21-yota-tsuji-aew-2026-run/",
+      "t": "6h",
+      "dt": "2026-12-30T01:23:40+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "MJF: David Harbour Threw Me So Many Times On ‘Violent Night 2’ That My Tailbone Was In My Sphincter",
+      "p": "MJF took one of the craziest bumps of the yeat at AEW Worlds End when Kyle Fletcher hit a brainbuster off a ladder onto a propped up ladder in the corner. While there is no substitute or...",
+      "link": "https://www.fightful.com/wrestling-news/mjf-david-harbour-threw-me-so-many-times-on-violent-night-2-that-my-tailbone-was-in-my-sphincter/",
+      "t": "7h",
+      "dt": "2026-12-30T00:48:01+00:00"
+    },
     {
       "src": "Fightful",
       "h": "Queen Aminata Explains How She Balances Running A Million Dollar Business, Parenting Four Kids, And Wrestling",
       "p": "Inside the ring, Queen Aminata is the reigning AEW TBS Champion and one of the most hard-hitting women in the division. Outside the ring, Aminata is a businesswoman in real estate in West Afrcia...",
       "link": "https://www.fightful.com/wrestling-news/queen-aminata-explains-how-she-balances-running-a-million-dollar-business-parenting-four-kids-and-wrestling/",
-      "t": "22m",
+      "t": "7h",
       "dt": "2026-12-30T00:10:19+00:00"
     },
     {
@@ -24,7 +72,7 @@
       "h": "FREE PODCAST 12/29 – PWTorch Dailycast – Best of PWTorch Livecast: 5 Yrs Ago – Maitland & McClelland present ROH 2021 Awards, review final episode, thoughts on Gresham vs. Priest for ROH World Title, more (105 min.)",
       "p": "SHOW SUMMARY: Today we jump back five years to the Dec. 30, 2021 episode of the PWTorch Dailycast’s “Honor Speak.” Chris Maitland and Justin McClelland review that week’s television episode (Rok-C...",
       "link": "https://www.pwtorch.com/site/2026/12/29/free-podcast-12-29-pwtorch-dailycast-best-of-pwtorch-livecast-5-yrs-ago-maitland-mcclelland-present-roh-2021-awards-review-final-episode-thoughts-on-gresham-vs-priest-for-r/",
-      "t": "1h",
+      "t": "8h",
       "dt": "2026-12-29T23:24:45+00:00"
     },
     {
@@ -32,7 +80,7 @@
       "h": "Lance Storm Knew Mustafa Ali Was Leaving TNA Before El Paso Tapings: “It’s Not Like He Told Everybody He Was Staying & Then Surprised Us All”",
       "p": "Lance Storm speaks about Mustafa Ali’s exit. Mustafa Ali was part of TNA Wrestling’s television tapings in El Paso, Texas, on December 18th and 19th. Several days later, Ali debuted for All Elite...",
       "link": "https://www.fightful.com/wrestling-news/lance-storm-knew-mustafa-ali-was-leaving-tna-before-el-paso-tapings-its-not-like-he-told-everybody-he-was-staying-then-surprised-us-all/",
-      "t": "1h",
+      "t": "8h",
       "dt": "2026-12-29T23:22:25+00:00"
     },
     {
@@ -40,23 +88,15 @@
       "h": "Daily Update: Darby Allin, Chelsea Green, MJF",
       "p": "Daily Update Latest News Latest Audio Latest YouTube Video This Week’s Wrestling Observer Newsletter Among the topics covered: FIRST TIME SUBSCRIBERS GET 50% OFF YOUR FIRST MONTH Tuesday Update...",
       "link": "https://www.f4wonline.com/news/daily-updates/daily-update-darby-allin-chelsea-green-mjf/",
-      "t": "1h",
+      "t": "8h",
       "dt": "2026-12-29T23:20:42+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "KAIRI Responds To Taro Okada Wanting Her To Stick Around After STARDOM New Year Dream 2027",
-      "p": "KAIRI responds to Taro Okada. The first-ever IWGP Women’s Champion KAIRI is back in World Wonder Ring STARDOM. She will return to in-ring action at STARDOM New Year Dream on January 3rd, as part...",
-      "link": "https://www.fightful.com/wrestling-news/kairi-responds-to-taro-okada-wanting-her-to-stick-around-after-stardom-new-year-dream-2027/",
-      "t": "2h",
-      "dt": "2026-12-29T22:25:09+00:00"
     },
     {
       "src": "ProWrestling.net",
       "h": "Vetter’s Independent Wrestling Roundup: Road Dogg wrestles in a 12-man tag match with MJF as special referee, Eddie Edwards vs. Bobby Casale, Rhino vs. Bryce Hansen, Jay Lethal vs. Parker Li",
       "p": "By Chris Vetter, ProWrestling.net Contributor... The post Vetter’s Independent Wrestling Roundup: Road Dogg wrestles in a 12-man tag match with MJF as special referee, Eddie Edwards vs. Bobby...",
       "link": "https://prowrestling.net/site/2026/12/29/vetters-independent-wrestling-roundup-road-dogg-wrestles-in-a-12-man-tag-match-with-mjf-as-special-referee-eddie-edwards-vs-bobby-casale-rhino-vs-bryce-hansen-jay-lethal-vs-parker-li/",
-      "t": "3h",
+      "t": "10h",
       "dt": "2026-12-29T21:00:01+00:00"
     },
     {
@@ -64,48 +104,8 @@
       "h": "Willie Mack gives update on his AEW status, still hopes WWE dream comes true",
       "p": "Willie Mack is still with AEW, though he’s frustrated with the type of contract he’s on. After previously being bumped up to a full-time contract, it was revealed this April that Mack was now back...",
       "link": "https://www.f4wonline.com/news/aew/willie-mack-gives-update-on-his-aew-status-still-hopes-wwe-dream-comes-true/",
-      "t": "4h",
+      "t": "11h",
       "dt": "2026-12-29T19:55:54+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Ric Flair: 'I Don't Work For AEW'",
-      "p": "Ric Flair signed a multi-year contract with AEW in 2023. After posting photos backstage at WWE on Monday, Flair claimed he was no longer with AEW.",
-      "link": "https://www.wrestlinginc.com/2359094/aew-ric-flair-dont-work/",
-      "t": "6h",
-      "dt": "2026-12-29T17:42:05+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Ric Flair says he no longer works for AEW",
-      "p": "Ric Flair seems to have departed AEW, with the 77-year-old wrestling legend saying he no longer works for the company. With WWE in Tampa, Florida for last night’s Raw episode and SmackDown taping,...",
-      "link": "https://www.f4wonline.com/news/aew/ric-flair-says-he-no-longer-works-for-aew/",
-      "t": "9h",
-      "dt": "2026-12-29T15:14:28+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's MVP Calls These WWE Hall Of Famers The Definition Of 'Don't Meet Your Heroes'",
-      "p": "Looking up to them like superheroes as a kid, MVP says after meeting these Hall of Famers, they define the expression of, \"never meet your heroes.\"",
-      "link": "https://www.wrestlinginc.com/2356758/wwe-aew-mvp-tony-atlas-rocky-johnson-heroes/",
-      "t": "11h",
-      "dt": "2026-12-29T13:30:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "John Cena and The Rock backed by WWE legend to headline 2027 Hall of Fame",
-      "p": "Diamond Dallas Page believes John Cena could be a worthy candidate to headline the 2027 WWE Hall of Fame. In an interview with BetVictor Online Casino, Page discussed potential candidates to...",
-      "link": "https://www.f4wonline.com/news/wwe/john-cena-the-rock-backed-by-wwe-legend-to-headline-2027-hall-of-fame/",
-      "t": "11h",
-      "dt": "2026-12-29T12:33:36+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "HENARE discusses replacing Will Ospreay at NJPW Wrestle Kingdom 21",
-      "p": "Will Ospreay is out of NJPW Wrestle Kingdom 21 and has been replaced by HENARE for the match against Callum Newman. Ospreay was long scheduled to face Newman at WK 21. However, a recent concussion...",
-      "link": "https://www.f4wonline.com/news/new-japan/henare-discusses-replacing-will-ospreay-at-njpw-wrestle-kingdom-21/",
-      "t": "18h",
-      "dt": "2026-12-29T06:00:00+00:00"
     }
   ]
 }

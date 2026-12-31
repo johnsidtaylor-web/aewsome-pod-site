@@ -1,22 +1,46 @@
 {
-  "updated": "2026-12-31T02:35:31.646041+00:00",
+  "updated": "2026-12-31T10:42:09.747080+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (3 AEW items)",
+    "Fightful": "ok (2 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (4 AEW items)",
+    "POST Wrestling": "ok (3 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (5 AEW items)",
     "ProWrestling.net": "ok (5 AEW items)"
   },
   "items": [
     {
+      "src": "Wrestling Observer",
+      "h": "WOR: The Rock and Rocky Johnson’s falling out, AEW’s risk-taking debate, CMLL outdraws WWE",
+      "p": "Wrestling Observer Radio with Bryan Alvarez and Dave Meltzer is back with tons to talk about including Dave’s full review of yesterday’s Stardom show, the full story on why the Rock and Rocky...",
+      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-the-rock-and-rocky-johnsons-falling-out-aews-risk-taking-debate-cmll-outdraws-wwe/",
+      "t": "1h",
+      "dt": "2026-12-31T09:11:08+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "FREE PODCAST 12/30 – WKPWP AEW Dynamite Post-Show – 5 Yrs Ago: McMahon & Soucek discuss MJF to WWE possibility, Owens off the table, Cody’s big TNT Title win, Danielson-Hangman (130 min.)",
+      "p": "SHOW SUMMARY: In a special episode of the Wade Keller Pro Wrestling Post-show, since Dynamite is preempted to Friday this week, we are bringing you the late December episodes of the All Elite...",
+      "link": "https://www.pwtorch.com/site/2026/12/30/free-podcast-12-30-wkpwp-aew-dynamite-post-show-5-yrs-ago-mcmahon-soucek-discuss-mjf-to-wwe-possibility-owens-off-the-table-codys-big-tnt-title-win-danielson-hangman-130-m/",
+      "t": "5h",
+      "dt": "2026-12-31T05:00:58+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Update On Deonna Purrazzo And AEW",
+      "p": "New details on Deonna Purrazzo and her status with AEW. Fightful Select reports, “Deonna Purrazzo remains under contract with AEW, and it was claimed within AEW that there have been conversations...",
+      "link": "https://www.fightful.com/wrestling-news/update-on-deonna-purrazzo-and-aew/",
+      "t": "7h",
+      "dt": "2026-12-31T03:12:00+00:00"
+    },
+    {
       "src": "Fightful",
       "h": "HOG Wrestling Announces Hardy Party For AEW Revolution Weekend",
       "p": "The Hardy Party with Matt Hardy & Jeff Hardy is coming to AEW Revolution weekend. The party will be in conjunction with HOG Wrestling. The event will take place on Thursday, April 8 at the Globe...",
       "link": "https://www.fightful.com/wrestling-news/hog-wrestling-announces-hardy-party-for-aew-revolution-weekend/",
-      "t": "5m",
+      "t": "8h",
       "dt": "2026-12-31T02:29:52+00:00"
     },
     {
@@ -24,31 +48,15 @@
       "h": "VIP PODCAST 12/30 – Everything with Rich & Wade: Bayley’s potential in AEW or staying in WWE, AEW’s Holiday Bowl shenanigans, Variety’s look at TV landscape, Stardom’s festive shows (52 min.)",
       "p": "SHOW SUMMARY: In this week’s episode of “Everything with Rich Fann hosted by Wade Keller,” Wade and Rich discuss these topics: A look at Variety’s assessment of 2026 ratings changes for major...",
       "link": "https://www.pwtorch.com/site/2026/12/30/vip-podcast-12-30-everything-with-rich-wade-bayleys-potential-in-aew-or-staying-in-wwe-aews-holiday-bowl-shenanigans-varietys-look-at-tv-landscape-stardoms-festive-shows-52-min/",
-      "t": "13m",
+      "t": "8h",
       "dt": "2026-12-31T02:22:02+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "MJF’s Sister Alex Expected To Continue On AEW TV",
-      "p": "Details on Alex, the sister of MJF, and AEW. Fightful Select reports, “MJF’s sister, whom many on the internet say is hot, is expected to continue on AEW TV for the foreseeable future.” Full...",
-      "link": "https://www.fightful.com/wrestling-news/mjfs-sister-alex-expected-to-continue-on-aew-tv/",
-      "t": "2h",
-      "dt": "2026-12-30T23:39:56+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Mustafa Ali Expected To Remain On TNA TV For A Number Of Weeks, Despite Move To AEW",
-      "p": "Mustafa Ali will still be featured on TNA programming. Mustafa Ali wrapped up with TNA Wrestling at the promotion’s television tapings in El Paso, Texas. Days after the taping, Ali debuted for All...",
-      "link": "https://www.fightful.com/wrestling-news/mustafa-ali-expected-to-remain-on-tna-tv-for-a-number-of-weeks-despite-move-to-aew/",
-      "t": "2h",
-      "dt": "2026-12-30T23:37:33+00:00"
     },
     {
       "src": "Wrestling Inc",
       "h": "AEW's Kenny Omega Says He Previously Reached Out To WWE About Wrestling New Day",
       "p": "AEW's Kenny Omega admits that he had previously reached out to WWE about wrestling Austin Creed and Kofi of New Day/New Level, with no success",
       "link": "https://www.wrestlinginc.com/2360594/aew-wwe-kenny-omega-new-day-previously-reached-out-wrestling/",
-      "t": "3h",
+      "t": "11h",
       "dt": "2026-12-30T22:54:19+00:00"
     },
     {
@@ -56,7 +64,7 @@
       "h": "Stardom president addresses company’s relationship with NJPW",
       "p": "No longer under the same parent company, Stardom and NJPW still have a good relationship while maintaining healthy competition. Stardom President Taro Okada spoke with the media about his goals...",
       "link": "https://www.f4wonline.com/news/other-wrestling/stardom-president-addresses-companys-relationship-with-njpw/",
-      "t": "5h",
+      "t": "13h",
       "dt": "2026-12-30T21:14:26+00:00"
     },
     {
@@ -64,7 +72,7 @@
       "h": "WOL: AEW and NJPW stars criticize main event wrestling style, Stardom lineup change",
       "p": "Wrestling Observer Live with Bryan Alvarez and Lance Storm is back with tons to talk about including an update on Ricky Morton’s health issues, Marina Shafir no longer wrestling for Stardom on...",
       "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-aew-and-njpw-stars-criticize-main-event-wrestling-style-stardom-lineup-change/",
-      "t": "5h",
+      "t": "13h",
       "dt": "2026-12-30T21:05:41+00:00"
     },
     {
@@ -72,7 +80,7 @@
       "h": "POST NEWS: Stories to Watch in 2027 with John Pollock & Neal Flanagan",
       "p": "John Pollock and Neal Flanagan take a break to chat about the major stories ahead in 2027, including Revolution versus WrestleMania. Available today for all members at POSTWrestlingCafe.com. The...",
       "link": "https://www.postwrestling.com/2026/12/30/post-news-stories-to-watch-in-2027-with-john-pollock-neal-flanagan/",
-      "t": "6h",
+      "t": "14h",
       "dt": "2026-12-30T20:26:14+00:00"
     },
     {
@@ -80,7 +88,7 @@
       "h": "Marina Shafir To Be Replaced By Fellow AEW Star At STARDOM New Year Dream 2027",
       "p": "Marina Shafir will not be able to make Stardom's New Year Dream 2027 event on January 3 due to travel issues, and will be replaced by a fellow AEW star",
       "link": "https://www.wrestlinginc.com/2360344/aew-stardom-new-year-dream-2027-marina-shafir-jamie-hayter-replaced-travel-issues/",
-      "t": "6h",
+      "t": "14h",
       "dt": "2026-12-30T19:59:59+00:00"
     },
     {
@@ -88,7 +96,7 @@
       "h": "AEW DYNAMITE NEW YEAR’S SMASH PREVIEW (1/1): Announced matches, location, ticket sales, how to watch",
       "p": "When: FRIDAY, JANUARY 1, 2027 – 3:45 P.M. ET / 12:45 P.M. PT Where: COLLEGE PARK, GA. AT GATEWAY CENTER ARENA How To Watch: Live on TBS and on Max streaming service Attendance: WrestleTix reported...",
       "link": "https://www.pwtorch.com/site/2026/12/30/aew-dynamite-new-years-smash-preview-1-1-announced-matches-location-ticket-sales-how-to-watch/",
-      "t": "7h",
+      "t": "15h",
       "dt": "2026-12-30T19:32:35+00:00"
     },
     {
@@ -96,16 +104,8 @@
       "h": "Kenny Omega Says Some People On AEW Roster Wanted All In Main Event To Fail",
       "p": "Former AEW World Champion Kenny Omega says that some people on the AEW roster wanted the AEW All In match between himself and Will Ospreay to fail",
       "link": "https://www.wrestlinginc.com/2360269/aew-all-in-2026-kenny-omega-will-ospreay-some-people-roster-wanted-main-event-fail/",
-      "t": "7h",
+      "t": "15h",
       "dt": "2026-12-30T19:06:01+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "In memory of Brodie Lee – AEW Dynamite December 30 2020 | WON Flashback",
-      "p": "December 30 2020 was the date of AEW’s tribute show to Brodie Lee/Jon Huber on Dynamite. It’s quite incredible to think that it has been six years since this show aired, and our own Dave Meltzer...",
-      "link": "https://www.f4wonline.com/news/aew/in-memory-of-brodie-lee-aew-dynamite-december-30-2020-won-flashback/",
-      "t": "7h",
-      "dt": "2026-12-30T18:52:49+00:00"
     }
   ]
 }

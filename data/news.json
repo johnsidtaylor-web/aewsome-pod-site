@@ -1,22 +1,102 @@
 {
-  "updated": "2026-12-31T10:42:09.747080+00:00",
+  "updated": "2026-12-31T18:39:56.273526+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (2 AEW items)",
+    "Fightful": "ok (3 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (3 AEW items)",
+    "POST Wrestling": "ok (1 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
-    "Wrestling Inc": "ok (5 AEW items)",
-    "ProWrestling.net": "ok (5 AEW items)"
+    "Wrestling Inc": "ok (6 AEW items)",
+    "ProWrestling.net": "ok (6 AEW items)"
   },
   "items": [
+    {
+      "src": "Wrestling Observer",
+      "h": "Is NJPW Wrestle Kingdom on MyAEW? How to watch",
+      "p": "NJPW Wrestle Kingdom 21 takes place on Monday, January 4 2027 from the Tokyo Dome in Japan. and while it is available to purchase and watch on MyAEW, you’re better off watching on NJPWWorld....",
+      "link": "https://www.f4wonline.com/event-guides/is-njpw-wrestle-kingdom-on-myaew-how-to-watch/",
+      "t": "1h",
+      "dt": "2026-12-31T17:33:00+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "Lio Rush on his Blackheart character over a decade ago, how he pitched the character to Tony Khan, whether he’s interested in doing more with Bobby Lashley in AEW",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post Lio Rush on his Blackheart character over a decade ago, how he pitched the character to Tony Khan, whether he’s interested in doing more with...",
+      "link": "https://prowrestling.net/site/2026/12/31/lio-rush-on-his-blackheart-character-over-a-decade-ago-how-he-pitched-the-character-to-tony-khan-whether-hes-interested-in-doing-more-with-bobby-lashley-in-aew/",
+      "t": "1h",
+      "dt": "2026-12-31T17:30:19+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AAA's La Catalina Involved In Auto Collision, Shares Warning About Seat Belts",
+      "p": "AAA Reina de Reinas Champion La Catalina reveals that she was involved in an auto accident, and advises people to always be wearing seatbelts",
+      "link": "https://www.wrestlinginc.com/2361068/wwe-aaa-la-catalina-involved-auto-collision-shares-warning-seat-belts/",
+      "t": "2h",
+      "dt": "2026-12-31T16:26:02+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "ROH on HonorClub lineup: ROH Pure Championship match headlines tonight’s show",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post ROH on HonorClub lineup: ROH Pure Championship match headlines tonight’s show appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2026/12/31/roh-on-honorclub-lineup-roh-pure-championship-match-headlines-tonights-show-2/",
+      "t": "2h",
+      "dt": "2026-12-31T15:55:18+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Ryohei Oiwa: The Impression I Get Watching AEW Is It’s A Lot Of Flash, The Fans Are Conditioned To See Something Dangerous And Chant ‘Holy Shit’",
+      "p": "Ryohei Oiwa gives his take on AEW. NJPW and AEW will clash multiple times at NJPW Wrestle Kingdom 21 as Kenny Omega will face Yota Tsuji, Gabe Kidd will face Yuya Uemura, Jon Moxley will face...",
+      "link": "https://www.fightful.com/wrestling-news/ryohei-oiwa-the-impression-i-get-watching-aew-is-its-a-lot-of-flash-the-fans-are-conditioned-to-see-something-dangerous-and-chant-holy-shit/",
+      "t": "2h",
+      "dt": "2026-12-31T15:40:01+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Lio Rush Immediately Requested ROH TV Title Color Change After Winning The Belt",
+      "p": "Lio Rush knew that he needed a custom title. Rush made a bit of history earlier this year when he won the ROH World Television Championship from AR Fox at the Global Wars Cincinnati event. Action...",
+      "link": "https://www.fightful.com/wrestling-news/346322-lio-rush/",
+      "t": "4h",
+      "dt": "2026-12-31T14:07:58+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Ryohei Oiwa explains why NJPW is ‘better professional wrestling’ than AEW",
+      "p": "A few days out from Wrestle Kingdom 21, a common theme has developed in the build. The January 4 Tokyo Dome show isn’t an outright NJPW vs. AEW event, but several of the top matches do pit NJPW...",
+      "link": "https://www.f4wonline.com/news/new-japan/ryohei-oiwa-explains-why-njpw-is-better-professional-wrestling-than-aew/",
+      "t": "4h",
+      "dt": "2026-12-31T13:49:46+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "AEW star addresses reason for wrestling return after announcing retirement",
+      "p": "AEW star Lio Rush reflected on his decision to return to wrestling after announcing retirement in 2021. The AEW star told Chris Van Vliet on the Insight Podcast that following his WWE release in...",
+      "link": "https://www.f4wonline.com/news/aew/aew-star-addresses-reason-for-wrestling-return-after-announcing-retirement/",
+      "t": "4h",
+      "dt": "2026-12-31T13:45:17+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Lio Rush Thinks He’d Be ‘Lost In Life’ If He Wasn’t Doing The Blackheart Character",
+      "p": "Lio Rush was ready for a change in AEW. Earlier this year, Rush added a bit of buzz to his name when he debuted his Blackheart character in both AEW and ROH. The gimmick was previously exclusive...",
+      "link": "https://www.fightful.com/wrestling-news/lio-rush-thinks-hed-be-lost-in-life-if-he-wasnt-doing-the-blackheart-character/",
+      "t": "5h",
+      "dt": "2026-12-31T13:29:22+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Report: ROH titleholder’s AEW contract set to expire",
+      "p": "According to a new report, Deonna Purrazzo’s contract with AEW is set to expire soon. Fightful Select reported on Wednesday evening that the current ROH Women’s Pure Champion’s contract was...",
+      "link": "https://www.f4wonline.com/news/aew/roh-titleholder-aew-contract-set-to-expire/",
+      "t": "7h",
+      "dt": "2026-12-31T11:18:05+00:00"
+    },
     {
       "src": "Wrestling Observer",
       "h": "WOR: The Rock and Rocky Johnson’s falling out, AEW’s risk-taking debate, CMLL outdraws WWE",
       "p": "Wrestling Observer Radio with Bryan Alvarez and Dave Meltzer is back with tons to talk about including Dave’s full review of yesterday’s Stardom show, the full story on why the Rock and Rocky...",
       "link": "https://www.f4wonline.com/podcasts/wrestling-observer-radio/wor-the-rock-and-rocky-johnsons-falling-out-aews-risk-taking-debate-cmll-outdraws-wwe/",
-      "t": "1h",
+      "t": "9h",
       "dt": "2026-12-31T09:11:08+00:00"
     },
     {
@@ -24,88 +104,8 @@
       "h": "FREE PODCAST 12/30 – WKPWP AEW Dynamite Post-Show – 5 Yrs Ago: McMahon & Soucek discuss MJF to WWE possibility, Owens off the table, Cody’s big TNT Title win, Danielson-Hangman (130 min.)",
       "p": "SHOW SUMMARY: In a special episode of the Wade Keller Pro Wrestling Post-show, since Dynamite is preempted to Friday this week, we are bringing you the late December episodes of the All Elite...",
       "link": "https://www.pwtorch.com/site/2026/12/30/free-podcast-12-30-wkpwp-aew-dynamite-post-show-5-yrs-ago-mcmahon-soucek-discuss-mjf-to-wwe-possibility-owens-off-the-table-codys-big-tnt-title-win-danielson-hangman-130-m/",
-      "t": "5h",
+      "t": "13h",
       "dt": "2026-12-31T05:00:58+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Update On Deonna Purrazzo And AEW",
-      "p": "New details on Deonna Purrazzo and her status with AEW. Fightful Select reports, “Deonna Purrazzo remains under contract with AEW, and it was claimed within AEW that there have been conversations...",
-      "link": "https://www.fightful.com/wrestling-news/update-on-deonna-purrazzo-and-aew/",
-      "t": "7h",
-      "dt": "2026-12-31T03:12:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "HOG Wrestling Announces Hardy Party For AEW Revolution Weekend",
-      "p": "The Hardy Party with Matt Hardy & Jeff Hardy is coming to AEW Revolution weekend. The party will be in conjunction with HOG Wrestling. The event will take place on Thursday, April 8 at the Globe...",
-      "link": "https://www.fightful.com/wrestling-news/hog-wrestling-announces-hardy-party-for-aew-revolution-weekend/",
-      "t": "8h",
-      "dt": "2026-12-31T02:29:52+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "VIP PODCAST 12/30 – Everything with Rich & Wade: Bayley’s potential in AEW or staying in WWE, AEW’s Holiday Bowl shenanigans, Variety’s look at TV landscape, Stardom’s festive shows (52 min.)",
-      "p": "SHOW SUMMARY: In this week’s episode of “Everything with Rich Fann hosted by Wade Keller,” Wade and Rich discuss these topics: A look at Variety’s assessment of 2026 ratings changes for major...",
-      "link": "https://www.pwtorch.com/site/2026/12/30/vip-podcast-12-30-everything-with-rich-wade-bayleys-potential-in-aew-or-staying-in-wwe-aews-holiday-bowl-shenanigans-varietys-look-at-tv-landscape-stardoms-festive-shows-52-min/",
-      "t": "8h",
-      "dt": "2026-12-31T02:22:02+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Kenny Omega Says He Previously Reached Out To WWE About Wrestling New Day",
-      "p": "AEW's Kenny Omega admits that he had previously reached out to WWE about wrestling Austin Creed and Kofi of New Day/New Level, with no success",
-      "link": "https://www.wrestlinginc.com/2360594/aew-wwe-kenny-omega-new-day-previously-reached-out-wrestling/",
-      "t": "11h",
-      "dt": "2026-12-30T22:54:19+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Stardom president addresses company’s relationship with NJPW",
-      "p": "No longer under the same parent company, Stardom and NJPW still have a good relationship while maintaining healthy competition. Stardom President Taro Okada spoke with the media about his goals...",
-      "link": "https://www.f4wonline.com/news/other-wrestling/stardom-president-addresses-companys-relationship-with-njpw/",
-      "t": "13h",
-      "dt": "2026-12-30T21:14:26+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "WOL: AEW and NJPW stars criticize main event wrestling style, Stardom lineup change",
-      "p": "Wrestling Observer Live with Bryan Alvarez and Lance Storm is back with tons to talk about including an update on Ricky Morton’s health issues, Marina Shafir no longer wrestling for Stardom on...",
-      "link": "https://www.f4wonline.com/podcasts/wrestling-observer-live/wol-aew-and-njpw-stars-criticize-main-event-wrestling-style-stardom-lineup-change/",
-      "t": "13h",
-      "dt": "2026-12-30T21:05:41+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "POST NEWS: Stories to Watch in 2027 with John Pollock & Neal Flanagan",
-      "p": "John Pollock and Neal Flanagan take a break to chat about the major stories ahead in 2027, including Revolution versus WrestleMania. Available today for all members at POSTWrestlingCafe.com. The...",
-      "link": "https://www.postwrestling.com/2026/12/30/post-news-stories-to-watch-in-2027-with-john-pollock-neal-flanagan/",
-      "t": "14h",
-      "dt": "2026-12-30T20:26:14+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Marina Shafir To Be Replaced By Fellow AEW Star At STARDOM New Year Dream 2027",
-      "p": "Marina Shafir will not be able to make Stardom's New Year Dream 2027 event on January 3 due to travel issues, and will be replaced by a fellow AEW star",
-      "link": "https://www.wrestlinginc.com/2360344/aew-stardom-new-year-dream-2027-marina-shafir-jamie-hayter-replaced-travel-issues/",
-      "t": "14h",
-      "dt": "2026-12-30T19:59:59+00:00"
-    },
-    {
-      "src": "PWTorch",
-      "h": "AEW DYNAMITE NEW YEAR’S SMASH PREVIEW (1/1): Announced matches, location, ticket sales, how to watch",
-      "p": "When: FRIDAY, JANUARY 1, 2027 – 3:45 P.M. ET / 12:45 P.M. PT Where: COLLEGE PARK, GA. AT GATEWAY CENTER ARENA How To Watch: Live on TBS and on Max streaming service Attendance: WrestleTix reported...",
-      "link": "https://www.pwtorch.com/site/2026/12/30/aew-dynamite-new-years-smash-preview-1-1-announced-matches-location-ticket-sales-how-to-watch/",
-      "t": "15h",
-      "dt": "2026-12-30T19:32:35+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Kenny Omega Says Some People On AEW Roster Wanted All In Main Event To Fail",
-      "p": "Former AEW World Champion Kenny Omega says that some people on the AEW roster wanted the AEW All In match between himself and Will Ospreay to fail",
-      "link": "https://www.wrestlinginc.com/2360269/aew-all-in-2026-kenny-omega-will-ospreay-some-people-roster-wanted-main-event-fail/",
-      "t": "15h",
-      "dt": "2026-12-30T19:06:01+00:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:25:56.219101+00:00",
+  "updated": "2027-01-01T08:09:32.079098+00:00",
   "count": 12,
   "sources": {
     "Fightful": "ok (2 AEW items)",
@@ -13,10 +13,58 @@
   "items": [
     {
       "src": "Wrestling Observer",
+      "h": "Ricky Saints says he has yet to reach his goals in WWE",
+      "p": "After spending a few years in AEW, Ricky Saints joined WWE NXT in 2025 before moving on to the main roster. However, he feels he has yet to achieve his goals in WWE. Speaking on A Shot of Brandi...",
+      "link": "https://www.f4wonline.com/news/wwe/ricky-saints-says-he-has-yet-to-reach-his-goals-in-wwe/",
+      "t": "1h",
+      "dt": "2027-01-01T06:15:00+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "NJPW’s Aaron Wolf has no particular interest in AEW, open to Forbidden Door match",
+      "p": "NJPW’s Aaron Wolf has no particular interest in AEW, but is open to wrestling a Forbidden Door match. Ahead of his Winner Takes All NEVER Openweight Championship and Strong Openweight Championship...",
+      "link": "https://www.f4wonline.com/news/new-japan/njpws-aaron-wolf-has-no-particular-interest-in-aew-open-to-forbidden-door-match/",
+      "t": "3h",
+      "dt": "2027-01-01T04:30:00+00:00"
+    },
+    {
+      "src": "Fightful",
+      "h": "Karen Q (Wendy Choo) Returns To ROH",
+      "p": "Karen Q (Wendy Choo in WWE) is back in ROH. Karen made her return on the December 31 episode of the program, stating that her goal was to takeover the ROH women’s division. She noted that the last...",
+      "link": "https://www.fightful.com/wrestling-news/karen-q-wendy-choo-returns-to-roh/",
+      "t": "3h",
+      "dt": "2027-01-01T04:28:04+00:00"
+    },
+    {
+      "src": "PWTorch",
+      "h": "VIP PODCAST 12/31 – The Fix Mailbag w/Todd & Wade (pt. 2 of 2): Mustafa Ali, Jon Moxley, 2026 Award Picks, Mongo in the Horsemen, Kid Kash, Kurt Angle, XFL, boxing on DAZN (90 min.)",
+      "p": "SHOW SUMMARY: In this week’s The Fix Mailbag with PWTorch VIP analyst Todd Martin and host PWTorch editor Wade Keller, they answer emails from VIP members on the following topics: Did WWE leave...",
+      "link": "https://www.pwtorch.com/site/2026/12/31/vip-podcast-12-31-the-fix-mailbag-w-todd-wade-pt-2-of-2-mustafa-ali-jon-moxley-2026-award-picks-mongo-in-the-horsemen-kid-kash-kurt-angle-xfl-boxing-on-dazn-90-min/",
+      "t": "4h",
+      "dt": "2027-01-01T03:11:09+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Speedball Mike Bailey Comments On New AEW Signing",
+      "p": "\"Speedball\" Mike Bailey believes his recent in-ring encounter with a new AEW arrival will be the first of many still to come.",
+      "link": "https://www.wrestlinginc.com/2361510/speedball-mike-bailey-comments-new-aew-signing-mustafa-ali/",
+      "t": "5h",
+      "dt": "2027-01-01T02:44:26+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Darby Allin: AEW Has 'Washed Out' Wrestlers Who Saw Company As Stepping Stone To WWE",
+      "p": "TNT Champion Darby Allin says talents that viewed All Elite Wrestling as a stepping stone have since been washed out of the company.",
+      "link": "https://www.wrestlinginc.com/2361494/aew-wwe-darby-allin-washed-out-wrestlers-stepping-stone/",
+      "t": "6h",
+      "dt": "2027-01-01T01:34:12+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
       "h": "ROH on HonorClub live results: Lee Moriarty defends Pure title against Oro Annan",
       "p": "Ring of Honor is back on HonorClub tonight with its final episode of 2026. ROH Pure Champion Lee Moriarty is set to defend his title in the main event against “Main Man” Oro Annan, formerly known...",
       "link": "https://www.f4wonline.com/news/ring-of-honor/roh-results/roh-honorclub-live-results-lee-moriarty-vs-oro-annan/",
-      "t": "10m",
+      "t": "7h",
       "dt": "2027-01-01T00:15:00+00:00"
     },
     {
@@ -24,7 +72,7 @@
       "h": "Kenny Omega Talks Possibility Of Wrestling Bryan Danielson At AEW Revolution 2027",
       "p": "Kenny Omega weighs in on the possibility of facing fellow former AEW World Champion Bryan Danielson at Revolution 2027.",
       "link": "https://www.wrestlinginc.com/2361463/aew-revolution-2027-kenny-omega-bryan-danielson-talks-possibility-wrestling/",
-      "t": "1h",
+      "t": "8h",
       "dt": "2026-12-31T23:15:12+00:00"
     },
     {
@@ -32,7 +80,7 @@
       "h": "VIP PODCAST 12/31 – Everything with Rich & Wade: Omega speaks about Revolution and the toll of the New Japan/AEW style, Revolution ticket sales and was SoFi a mistake, WWE shuffling around advertised wrestlers (40 min.)",
       "p": "SHOW SUMMARY: In this week’s episode of “Everything with Rich Fann hosted by Wade Keller,” Wade and Rich discuss these topics: The latest on ticket sales for AEW Revolution at SoFi Stadium and...",
       "link": "https://www.pwtorch.com/site/2026/12/31/vip-podcast-12-31-everything-with-rich-wade-omega-speaks-about-revolution-and-the-toll-of-the-new-japan-aew-style-revolution-ticket-sales-and-was-sofi-a-mistake-wwe-shuffling-around-advertised/",
-      "t": "1h",
+      "t": "9h",
       "dt": "2026-12-31T22:51:50+00:00"
     },
     {
@@ -40,7 +88,7 @@
       "h": "Backstage Update On Kazuchika Okada's AEW Status",
       "p": "Is Kazuchika Okada expected to leave AEW? New reports shed light on the situation as his contract approaches its end.",
       "link": "https://www.wrestlinginc.com/2361428/aew-kazuchika-okada-backstage-update-status/",
-      "t": "2h",
+      "t": "10h",
       "dt": "2026-12-31T22:06:46+00:00"
     },
     {
@@ -48,7 +96,7 @@
       "h": "Kevin Owens Explains The Difference Between A Wrestler And A Worker, Believes Passion For Being A Good Worker Has Fallen Off",
       "p": "Kevin Owens spent years on the independent scene, becoming one of the top names in ROH before making it to NXT and then the main roster. A veteran of over two decades, Owens has seen it all in...",
       "link": "https://www.fightful.com/wrestling-news/kevin-owens-explains-the-difference-between-a-wrestler-and-a-worker-believes-passion-for-being-a-good-worker-has-fallen-off/",
-      "t": "3h",
+      "t": "10h",
       "dt": "2026-12-31T21:17:46+00:00"
     },
     {
@@ -56,56 +104,8 @@
       "h": "MyAEW announces impending price increase for new subscribers",
       "p": "MyAEW is raising its prices starting in February 2027, but those who already subscribe won’t be affected unless they change their plan. The subscription service, which offers AEW television and...",
       "link": "https://www.f4wonline.com/news/aew/myaew-announces-impending-price-increase-for-new-subscribers/",
-      "t": "3h",
+      "t": "11h",
       "dt": "2026-12-31T21:04:02+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "What those close to Kazuchika Okada say about his AEW future | Exclusive",
-      "p": "People close to Kazuchika Okada say they would be “very surprised” if he were to leave AEW when his contract expires. Reports surfaced last week that Okada is in the final months of his contract...",
-      "link": "https://www.f4wonline.com/news/aew/kazuchika-okada-aew-future/",
-      "t": "4h",
-      "dt": "2026-12-31T20:18:04+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "AR Fox Named ROH TV Ironman For 2026, Every TNA Title Change Of 2026, More | Fight Size",
-      "p": "Here is your fight size update for Thursday, December 31, 2026. – AR Fox is the ROH TV ironman for 2026: THE IRONMAN OF ROH TV! ⏱️ Across 19 matches, AR Fox accumulated an incredible 3 hours, 13...",
-      "link": "https://www.fightful.com/wrestling-news/ar-fox-named-roh-tv-ironman-for-2026-every-tna-title-change-of-2026-more-fight-size/",
-      "t": "4h",
-      "dt": "2026-12-31T20:00:00+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Report: How WWE views its chances of signing Kazuchika Okada",
-      "p": "According to a new report, some in WWE believe the company may not have a realistic shot at signing Kazuchika Okada. Reports surfaced last week that Okada has just months remaining on his contract...",
-      "link": "https://www.f4wonline.com/news/aew/wwe-chances-signing-kazuchika-okada/",
-      "t": "4h",
-      "dt": "2026-12-31T19:45:57+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "AEW's Kenny Omega Was Surprised NJPW Asked Him To Main Event Upcoming Wrestle Kingdom",
-      "p": "AEW's Kenny Omega will face IWGP Heavyweight Champion Yota Tsuji for the title in the main event of Wrestle Kingdom 21 on January 4, 2027.",
-      "link": "https://www.wrestlinginc.com/2361299/aew-njpw-wrestle-kingdom-21-kenny-omega-surprised-asked-main-event/",
-      "t": "4h",
-      "dt": "2026-12-31T19:43:01+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "Stories to Watch in 2027 | Year-End Wrap Up | Pollock & Thurston",
-      "p": "John Pollock and Brandon Thurston discuss the ticket figures for AEW Revolution and go over the top stories from 2026 and the upcoming year. The post Stories to Watch in 2027 | Year-End Wrap Up |...",
-      "link": "https://www.postwrestling.com/2026/12/31/stories-to-watch-in-2027-year-end-wrap-up-pollock-thurston-live-at-3-p-m-et/",
-      "t": "4h",
-      "dt": "2026-12-31T19:30:31+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Full card confirmed for Pro Wrestling EVE x Marvelous London on MyAEW PPV",
-      "p": "Pro Wrestling EVE x Marvelous London will be taking place on Saturday January 9 2027 from the Big Penny Social in Walthamstow, London, and the full card for the show has now been confirmed. The...",
-      "link": "https://www.f4wonline.com/news/other-wrestling/pro-wrestling-eve-x-marvelous-london-myaew-ppv-card/",
-      "t": "5h",
-      "dt": "2026-12-31T18:58:47+00:00"
     }
   ]
 }

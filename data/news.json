@@ -1,11 +1,11 @@
 {
-  "updated": "2027-01-01T22:41:36.532271+00:00",
+  "updated": "2027-01-02T03:24:40.511300+00:00",
   "count": 12,
   "sources": {
-    "Fightful": "ok (5 AEW items)",
+    "Fightful": "ok (1 AEW items)",
     "Wrestling Observer": "ok (6 AEW items)",
     "PWTorch": "ok (6 AEW items)",
-    "POST Wrestling": "ok (4 AEW items)",
+    "POST Wrestling": "ok (6 AEW items)",
     "PWInsider": "FAILED (HTTP Error 404: Not Found)",
     "Wrestling Inc": "ok (6 AEW items)",
     "ProWrestling.net": "ok (6 AEW items)"
@@ -13,99 +13,99 @@
   "items": [
     {
       "src": "Fightful",
-      "h": "Mercedes Mone Says She’s Signed A New Multi-Year Deal With AEW That Makes Her Highest Paid Woman In Wrestling History",
-      "p": "Mercedes Mone will remain All Elite. On AEW Dynamite New Year’s Smash, Mercedes Mone announced that she signed a new multi-year deal with AEW that makes her the highest paid female in the...",
-      "link": "https://www.fightful.com/wrestling-news/mercedes-mone-says-shes-signed-a-new-multi-year-deal-with-aew-that-makes-her-highest-paid-woman-in-wrestling-history/",
-      "t": "12m",
-      "dt": "2027-01-01T22:29:20+00:00"
+      "h": "MJF Confirms AEW World Title Will Be On The Line In Match Against Ryohei Oiwa At NJPW Wrestle Kingdom 21",
+      "p": "Ryohei Oiwa is getting a shot at the AEW World Title. Coming up on January 4th is NJPW’s Wrestle Kingdom 21 at the Tokyo Dome. One of the advertised bouts is MJF versus Ryohei Oiwa. After MJF...",
+      "link": "https://www.fightful.com/wrestling-news/mjf-confirms-aew-world-title-will-be-on-the-line-in-match-against-ryohei-oiwa-at-njpw-wrestle-kingdom-21/",
+      "t": "25m",
+      "dt": "2027-01-02T02:59:14+00:00"
     },
     {
-      "src": "Wrestling Observer",
-      "h": "Mercedes Mone says she has signed historic new AEW contract",
-      "p": "AEW Women’s World Champion Mercedes Mone said she is now the highest-paid women’s wrestler in history after signing a new multi-year contract. Mone appeared on Friday’s New Year’s Smash edition of...",
-      "link": "https://www.f4wonline.com/news/aew/mercedes-mone-says-she-has-signed-historic-new-aew-contract/",
-      "t": "12m",
-      "dt": "2027-01-01T22:28:36+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Ilja Dragunov Retains AEW National Title At New Year's Smash 2027",
-      "p": "Brody King challenged Ilja Dragunov for the National Title at AEW Dynamite: New Year's Smash. This was Dragunov's fifth title defense since winning at Full Gear",
-      "link": "https://www.wrestlinginc.com/2361783/ilja-dragunov-retains-aew-national-title-new-years-smash-2027/",
-      "t": "15m",
-      "dt": "2027-01-01T22:25:55+00:00"
-    },
-    {
-      "src": "POST Wrestling",
-      "h": "TNT Championship changes hands at AEW New Year’s Smash",
-      "p": "Kyle Fletcher kicked off AEW’s first show of 2027 by winning the TNT Championship for the third time. The post TNT Championship changes hands at AEW New Year’s Smash appeared first on POST...",
-      "link": "https://www.postwrestling.com/2027/01/01/tnt-championship-changes-hands-at-aew-new-years-smash/",
-      "t": "39m",
-      "dt": "2027-01-01T22:02:13+00:00"
-    },
-    {
-      "src": "Wrestling Inc",
-      "h": "Kyle Fletcher Kicks Off New Year's Smash By Winning AEW TNT Title",
-      "p": "Kyle Fletcher kicked off his 2027 in style by dethroning Darby Allin to become the new AEW TNT Champion.",
-      "link": "https://www.wrestlinginc.com/2361776/kyle-fletcher-kicks-off-new-year-smash-winning-aew-tnt-title/",
-      "t": "55m",
-      "dt": "2027-01-01T21:46:01+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "Result of Darby Allin vs. Kyle Fletcher TNT title match on AEW Dynamite",
-      "p": "AEW’s 2027 is off to a newsworthy start already as Kyle Fletcher defeated Darby Allin in the opener of Friday’s New Year’s Smash edition of Dynamite to win the TNT title for a third time. Fletcher...",
-      "link": "https://www.f4wonline.com/news/aew/result-of-darby-allin-vs-kyle-fletcher-tnt-title-match-aew-dynamite/",
-      "t": "1h",
-      "dt": "2027-01-01T21:38:19+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Kyle Fletcher Wins AEW TNT Title On AEW Dynamite New Year’s Smash",
-      "p": "Kyle Fletcher is once again the AEW TNT Champion. Kyle Fletcher won the title in the opening contest of AEW Dynamite New Year’s Smash, defeating Darby Allin. Darby was in control of the match...",
-      "link": "https://www.fightful.com/wrestling-news/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash/",
-      "t": "1h",
-      "dt": "2027-01-01T21:36:32+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "Nick Wayne Starts Countdown To Become Youngest AEW Champion In History",
-      "p": "The countdown is on for Nick Wayne. At AEW Dynamite New Year’s Smash, Nick Wayne said his resolution for 2027 is to be the youngest AEW World Champion in history. He debuted Nick Wayne’s Shot...",
-      "link": "https://www.fightful.com/wrestling-news/nick-wayne-starts-countdown-to-become-youngest-aew-champion-in-history/",
-      "t": "1h",
-      "dt": "2027-01-01T21:11:28+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "AEW Dynamite New Year’s Smash Results (1/1/2027): MJF vs. Konosuke Takeshita, Mercedes Mone Appears, More",
-      "p": "Full results for the January 11, 2027 edition of AEW Dynamite New Year’s Smash on TBS, live from Gateway Arena in Atlanta, Georgia. On January 1, 2027, All Elite Wrestling hosted a new episode of...",
-      "link": "https://www.fightful.com/wrestling-news/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more/",
-      "t": "1h",
-      "dt": "2027-01-01T21:10:00+00:00"
-    },
-    {
-      "src": "Fightful",
-      "h": "ROH TV Results (12/31)",
-      "p": "Ring of Honor aired the latest episode of ROH TV on December 31. The event aired on HonorClub. Fans can keep up with the promotion on social media here and purchase tickets here. Full results are...",
-      "link": "https://www.fightful.com/wrestling-news/roh-tv-results-12-31/",
-      "t": "1h",
-      "dt": "2027-01-01T21:00:49+00:00"
-    },
-    {
-      "src": "Wrestling Observer",
-      "h": "MJF praises AEW rival Bryan Danielson as greatest technical wrestler of all time",
-      "p": "Getting a compliment out of MJF can be difficult, but the AEW World Champion has plenty of respect for Bryan Danielson. MJF appeared on the latest episode of Tetragrammaton with legendary music...",
-      "link": "https://www.f4wonline.com/news/aew/mjf-praises-aew-rival-bryan-danielson-as-greatest-technical-wrestler-of-all-time/",
-      "t": "1h",
-      "dt": "2027-01-01T20:58:32+00:00"
+      "src": "ProWrestling.net",
+      "h": "AEW Dynamite preview: Steel cage match for Wednesday’s show",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post AEW Dynamite preview: Steel cage match for Wednesday’s show appeared first on Pro Wrestling Dot Net.",
+      "link": "https://prowrestling.net/site/2027/01/01/aew-dynamite-preview-steel-cage-match-for-wednesdays-show/",
+      "t": "34m",
+      "dt": "2027-01-02T02:49:53+00:00"
     },
     {
       "src": "PWTorch",
-      "h": "AEW DYNAMITE RESULTS (1/1): Keller’s report on MJF vs. Takeshita for AEW World Title, Darby vs. Fletcher for TNT Title, Mercedes Mone speaks",
-      "p": "AEW DYNAMITE REPORT “NEW YEAR’S SMASH” JANUARY 1, 2027 COLLEGE PARK, GA. AT GATEWAY CENTER ARENA AIRED ON DELAY ON TBS & HBO MAX REPORT BY WADE KELLER, PWTORCH EDITOR Commentators: Excalibur, Tony...",
-      "link": "https://www.pwtorch.com/site/2027/01/01/aew-dynamite-results-1-1-kellers-report-on-mjf-vs-takeshita-for-aew-world-title-darby-vs-fletcher-for-tnt-title-mercedes-mone-speaks/",
-      "t": "2h",
-      "dt": "2027-01-01T20:41:13+00:00"
+      "h": "VIP PODCAST 1/1 – WKH – AEW Dynamite: MJF vs. Takeshita for AEW World Title headlines New Year’s Smash, plus Darby vs. Fletcher for TNT Title, Mercedes announcement, more (29 min.)",
+      "p": "SHOW SUMMARY: In this edition of the Wade Keller Hotline, PWTorch editor Wade Keller reviews the Jan 1 episode of AEW Dynamite start to finish including MJF vs. Konosuke Takeshita for the AEW...",
+      "link": "https://www.pwtorch.com/site/2027/01/01/vip-podcast-1-1-wkh-aew-dynamite-mjf-vs-takeshita-for-aew-world-title-headlines-new-years-smash-plus-darby-vs-fletcher-for-tnt-title-mercedes-announcement-more-29-min/",
+      "t": "1h",
+      "dt": "2027-01-02T02:06:46+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "AEW Dynamite: New Year’s Smash Review 1/1/27 (Café Exclusive)",
+      "p": "John Pollock reviews AEW Dynamite: New Year’s Smash, featuring MJF vs. Konosuke Takeshita for the AEW World Championship and two title changes The post AEW Dynamite: New Year’s Smash Review 1/1/27...",
+      "link": "https://www.postwrestling.com/2027/01/01/aew-dynamite-new-years-smash-review-1-1-27-cafe-exclusive/",
+      "t": "1h",
+      "dt": "2027-01-02T02:00:56+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "AEW's MVP Assesses Potential Impact If Vince McMahon Returned To WWE",
+      "p": "AEW star MVP has discussed the possibility of Vince McMahon returning to WWE and how the talent would react to it.",
+      "link": "https://www.wrestlinginc.com/2357149/wwe-aew-mvp-impact-vince-mcmahon-return/",
+      "t": "1h",
+      "dt": "2027-01-02T02:00:00+00:00"
+    },
+    {
+      "src": "ProWrestling.net",
+      "h": "01/01 PW Boom with Jason Powell (Episode 440): AEW Dynamite “New Year’s Smash” review featuring MJF vs. Konosuke Takeshita for the AEW World Championship",
+      "p": "By Jason Powell, ProWrestling.net Editor... The post 01/01 PW Boom with Jason Powell (Episode 440): AEW Dynamite “New Year’s Smash” review featuring MJF vs. Konosuke Takeshita for the AEW World...",
+      "link": "https://prowrestling.net/site/2027/01/01/01-01-pw-boom-with-jason-powell-episode-440-aew-dynamite-new-years-smash-review-featuring-mjf-vs-konosuke-takeshita-for-the-aew-world-championship/",
+      "t": "1h",
+      "dt": "2027-01-02T01:28:47+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "Andrade El Idolo Signs Contract For AEW World Title Match",
+      "p": "Andrade El Idolo won a guaranteed opportunity to challenge for the AEW Men's World Championship at All In 2026. He signed the contract on Dynamite.",
+      "link": "https://www.wrestlinginc.com/2361806/andrade-el-idolo-signs-contract-aew-world-title-match/",
+      "t": "3h",
+      "dt": "2027-01-02T00:07:14+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Where WWE, AEW, and the wrestling industry stand entering 2027 | Opinion",
+      "p": "Welcome to the new year! As the holiday season ends, it’s time to take a look back at the year that was. I think 2026 can be summed up by three things: more wrestling than ever before, TKO’s...",
+      "link": "https://www.f4wonline.com/opinion/where-wwe-aew-and-the-wrestling-industry-stand-entering-2027-opinion/",
+      "t": "3h",
+      "dt": "2027-01-02T00:00:00+00:00"
+    },
+    {
+      "src": "POST Wrestling",
+      "h": "MJF retains AEW World Championship at New Year’s Smash, will defend against Andrade El Idolo at Dynasty",
+      "p": "MJF retained the AEW World Championship at New Year’s Smash and will defend the title at Dynasty next month in England. The post MJF retains AEW World Championship at New Year’s Smash, will defend...",
+      "link": "https://www.postwrestling.com/2027/01/01/mjf-retains-aew-world-championship-at-new-years-smash-will-defend-against-andrade-el-idolo-at-dynasty/",
+      "t": "3h",
+      "dt": "2027-01-01T23:55:10+00:00"
+    },
+    {
+      "src": "Wrestling Inc",
+      "h": "MJF Retains AEW World Championship To Close New Year's Smash",
+      "p": "The first event of the calendar year for AEW saw MJF make a successful defense of his World Title against Konosuke Takeshita.",
+      "link": "https://www.wrestlinginc.com/2361804/mjf-retains-aew-world-championship-close-new-years-smash-2027/",
+      "t": "3h",
+      "dt": "2027-01-01T23:53:23+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "World title main event official for AEW Dynasty",
+      "p": "AEW’s first pay-per-view of 2027 has its main event after the events of Friday’s New Year’s Smash edition of Dynamite. Following MJF’s successful title defense over Konosuke Takeshita, Andrade El...",
+      "link": "https://www.f4wonline.com/news/aew/mjf-vs-andrade-world-title-match-official-aew-dynasty-2027/",
+      "t": "3h",
+      "dt": "2027-01-01T23:52:31+00:00"
+    },
+    {
+      "src": "Wrestling Observer",
+      "h": "Steel cage title match signed for next AEW Dynamite",
+      "p": "The AEW Women’s World title will be on the line in a steel cage match as part of next Wednesday’s Dynamite. Mercedes Mone will put her title up against Marina Shafir who issued the challenge on...",
+      "link": "https://www.f4wonline.com/news/aew/mercedes-mone-marina-shafir-aew-dynamite-steel-cage-match/",
+      "t": "3h",
+      "dt": "2027-01-01T23:43:12+00:00"
     }
   ]
 }
